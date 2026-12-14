@@ -4,12 +4,14 @@
 const $ = selector => document.querySelector(selector);
 const main = $('#main');
 const dialog = $('#confirm');
-const letters = 'ABCDE';
+const letters = 'ABCDEF';
 const number = n => n.toLocaleString('vi-VN');
 const clean = value => String(value ?? '').trim();
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 })[ch]);
+// Nhận diện chỗ nhắc đến phương án bằng chữ cái
+const LETTER_REF = /(\b[cC]ả\s+[a-fA-F]\b)|(\b[a-fA-F]\s*,\s*[a-fA-F]\b)|(\(\s*[A-F]\s*\))|(\b[pP]hương án\s+[A-F]\b)|(\b[A-F]\s+(và|hay|hoặc)\s+[A-F]\b)|(\b[A-F]\s*,\s*[A-F]\b)|(\b[A-F]\s+(là|đúng|sai|thuộc|chỉ|nêu|mô tả|thiếu|quá)\b)/;
 const fold = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
   .replace(/đ/g, 'd').replace(/\s+/g, ' ').trim();
 
@@ -109,7 +111,7 @@ async function readSet(id) {
     const items = [];
     raw.cau.forEach((q, i) => {
       if (!q || !clean(q.hoi) || !Array.isArray(q.pa) || q.pa.length < 2 ||
-          q.pa.length > 5 || !Number.isInteger(q.dung) || q.dung < 0 || q.dung >= q.pa.length) {
+          q.pa.length > 6 || !Number.isInteger(q.dung) || q.dung < 0 || q.dung >= q.pa.length) {
         issues.push(`${name} · Bỏ qua câu ${i + 1} vì dữ liệu không hợp lệ.`);
         return;
       }
@@ -120,6 +122,8 @@ async function readSet(id) {
         id, pos: i, hoi, pa, dung: q.dung, muc: clean(q.muc),
         level: clean(q.mucDo), explanation: clean(q.giaiThich),
         proposed: q.deXuat === true,
+        // Không đảo phương án nếu phương án hoặc lời giải nhắc đến chữ cái ("Cả a, b, c", "phương án B"...)
+        fixedOrder: LETTER_REF.test([...pa, clean(q.giaiThich)].join('\n')),
         search: fold([hoi, ...pa].join('\n'))
       });
     });
@@ -227,7 +231,7 @@ function groupHTML(node, path, depth) {
   const code = node.code && !node.name.startsWith(node.code) && depth > 0
     ? `${escapeHTML(node.code)} · ` : '';
   const focus = node.focus ? '<span class="tag">Trọng tâm</span>' : '';
-  const open = opened.get(path) ?? (depth > 0 || path === '0');
+  const open = opened.get(path) ?? false; // Mặc định thu gọn, chỉ hiện các Phần
   return `<details class="group depth-${depth}" data-path="${path}" ${open ? 'open' : ''}>
     <summary>
       <span class="group-name">${code}${escapeHTML(node.name)} ${focus}</span>
@@ -248,10 +252,19 @@ function home() {
   const { done, percent } = stats(bank);
   const wrong = bank.filter(isWrong).length;
   const active = tree.filter(n => n.items.length);
-  main.innerHTML = `<div class="heading">
-    <div><h1>Mục lục ôn tập</h1><p>${active.length} phần · ${number(sets.size)} bộ đề · ${number(bank.length)} câu hỏi</p></div>
-    <a class="button primary" href="#kiemtra">${icon('exam')}Tạo bài kiểm tra</a>
-  </div>
+  main.innerHTML = `<section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Cùng ôn thi nào!</p>
+      <h1>Ôn tập Giáo dục học</h1>
+      <p>${active.length} phần · ${number(sets.size)} bộ đề · ${number(bank.length)} câu hỏi có đáp án và giải thích</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#kiemtra">${icon('exam')}Tạo bài kiểm tra</a>
+        <a class="button" href="#timkiem">${icon('search')}Tìm câu hỏi</a>
+      </div>
+    </div>
+    <img class="hero-art" src="./assets/hero.png" alt="" onerror="this.remove()">
+  </section>
+  <div class="heading"><h2 class="section-title">Mục lục</h2></div>
   <div class="layout">
     <section class="catalog" aria-label="Danh sách bộ đề">
       ${active.map((n, i) => groupHTML(n, String(i), 0)).join('')}
@@ -342,7 +355,7 @@ function shuffled(array) {
 }
 function prepare(q) {
   const indices = q.pa.map((_, i) => i);
-  const order = saved.mixOptions ? shuffled(indices) : indices;
+  const order = saved.mixOptions && !q.fixedOrder ? shuffled(indices) : indices;
   // Không so sánh nội dung văn bản vì có thể có hai phương án giống nhau.
   return { q, order, correct: order.indexOf(q.dung), answer: null };
 }
@@ -620,7 +633,7 @@ function navigate() {
     else message('Không có câu sai', 'Các câu bạn trả lời sai sẽ xuất hiện ở đây.');
   } else if (hash.startsWith('#de/')) openSet(hash);
   else message('Trang không tồn tại', 'Hãy kiểm tra lại đường dẫn.');
-  document.title = `${$('main h1')?.textContent || 'Ôn tập'} | Trắc nghiệm`;
+  { const t = $('main h1')?.textContent || ''; document.title = !t || t === 'Ôn tập Giáo dục học' ? 'Ôn tập Giáo dục học' : `${t} | Ôn tập Giáo dục học`; }
   window.scrollTo(0, 0);
 }
 
@@ -673,7 +686,7 @@ document.addEventListener('keydown', event => {
     if (event.target.closest('a, button:not([data-answer]), [data-answer][aria-pressed="false"]')) return;
     event.preventDefault();
     nextQuestion();
-  } else if (/^[1-5A-E]$/.test(key)) {
+  } else if (/^[1-6A-F]$/.test(key)) {
     event.preventDefault();
     choose(letters.includes(key) ? letters.indexOf(key) : Number(key) - 1);
   }
