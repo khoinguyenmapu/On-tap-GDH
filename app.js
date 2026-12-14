@@ -431,6 +431,16 @@ function questionMap() {
       ${i === session.index ? 'aria-current="step"' : ''}>${i + 1}</button>`;
   }).join('');
 }
+// Nhân vật minh họa: đang nghĩ (chưa chọn), vui (đúng), buồn (sai). Mỗi câu cố định một ảnh trong 4 ảnh của trạng thái.
+const MASCOT = { think: 'Đang suy nghĩ', ok: 'Chính xác', sai: 'Chưa đúng' };
+Object.keys(MASCOT).forEach(s => { for (let i = 1; i <= 4; i++) new Image().src = `./assets/mascot/${s}-${i}.webp`; });
+function mascotHTML(item, reveal) {
+  const state = reveal ? (correct(item) ? 'ok' : 'sai') : 'think';
+  let h = 0;
+  for (const ch of item.q.key + state) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return `<img class="mascot mascot-${state}" src="./assets/mascot/${state}-${h % 4 + 1}.webp"
+    alt="${MASCOT[state]}" width="110" height="120" onerror="this.remove()">`;
+}
 function showQuestion(scroll = true) {
   const { items, index, title, exam, deadline, mode, pool } = session;
   const item = items[index];
@@ -458,7 +468,8 @@ function showQuestion(scroll = true) {
       ${reveal ? feedback(item) : ''}
       <div class="between bottom">
         <button data-action="prev" ${!index ? 'disabled' : ''}>Câu trước</button>
-        <button class="primary" data-action="next" ${!exam && !reveal ? 'disabled' : ''}>${last ? endLabel : 'Câu tiếp'}</button>
+        <div class="next-group">${mascotHTML(item, reveal)}
+        <button class="primary" data-action="next" ${!exam && !reveal ? 'disabled' : ''}>${last ? endLabel : 'Câu tiếp'}</button></div>
       </div>
       <small class="keys">Chọn bằng 1–${q.pa.length} hoặc A–${letters[q.pa.length - 1]} · Enter để tiếp tục</small>
     </section>

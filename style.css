@@ -406,3 +406,13 @@ button, .button, .start { border-radius: 999px; }
 }
 :root[data-theme="dark"] .hero::after { background: rgb(255 255 255 / 6%); }
 .hero-actions .button { white-space: nowrap; }
+
+/* Nhân vật minh họa cạnh nút Câu tiếp */
+.question .bottom { align-items: flex-end; }
+.next-group { display: flex; align-items: flex-end; gap: 10px; }
+.mascot { height: 120px; width: auto; display: block; animation: mascot-pop .35s ease-out; filter: drop-shadow(0 4px 6px rgb(0 0 0 / 12%)); }
+.mascot-sai { animation: mascot-pop .35s ease-out, mascot-shake .4s .35s ease-in-out; }
+@keyframes mascot-pop { from { transform: scale(.6) translateY(10px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes mascot-shake { 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+@media (max-width: 640px) { .mascot { height: 84px; } }
+@media (prefers-reduced-motion: reduce) { .mascot { animation: none; } }
