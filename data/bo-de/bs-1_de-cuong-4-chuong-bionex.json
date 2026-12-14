@@ -1505,7 +1505,7 @@
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Theo quy định của Điều lệ trường tiểu học và trung học (2020), lớp học được xem là gì?",
    "pa": [
     "Một không gian học tập độc lập và không cần quản lý.",
@@ -1514,12 +1514,13 @@
     "Một nơi giáo viên chủ nhiệm kiểm tra bài tập."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo tài liệu Chương 4 (mục 4.2.5) dẫn Điều lệ trường tiểu học và trung học (2020), lớp học là một tổ chức giáo dục cơ sở của nhà trường, có kỉ luật và nguyên tắc hoạt động chặt chẽ. Các phương án A, C, D phủ nhận tính tổ chức hoặc thu hẹp chức năng của lớp học.",
+   "deXuat": false,
+   "mucGoc": "4.2.5"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Mục tiêu chính của việc xây dựng môi trường vật chất trong lớp học là gì?",
    "pa": [
     "Trang trí lớp học đẹp mắt và tiết kiệm chi phí.",
@@ -1528,25 +1529,29 @@
     "Đảm bảo lớp học có đầy đủ trang thiết bị theo tiêu chuẩn quy định."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.2.5, xây dựng môi trường vật chất lớp học nhằm tạo không gian thẩm mỹ, thân thiện, an toàn, linh hoạt, phục vụ trực tiếp cho việc học tập và rèn luyện của học sinh. Các phương án A, C, D chỉ đề cập khía cạnh hình thức, kiểm soát hay điều kiện tối thiểu.",
+   "deXuat": false,
+   "mucGoc": "4.2.5"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
-   "hoi": "Giáo viên chủ nhiệm nên ứng xử thế nào khi giao tiếp với học sinh để xây dựng môi trường tâm lý – xã hội an toàn? Giữ khoảng cách nghiêm túc, hạn chế giao lưu cá nhân.",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm nên ứng xử thế nào khi giao tiếp với học sinh để xây dựng môi trường tâm lý – xã hội an toàn?",
    "pa": [
+    "Giữ khoảng cách nghiêm túc, hạn chế giao lưu cá nhân.",
     "Thường xuyên nhắc nhở bằng cách chửi bới hoặc mắng phạt học sinh.",
     "Gần gũi, nhẹ nhàng, ân cần, và tôn trọng cảm xúc của học sinh.",
     "Chỉ giao tiếp với học sinh khi có vấn đề xảy ra."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Muốn xây dựng môi trường tâm lý – xã hội an toàn, thân thiện, giáo viên chủ nhiệm cần giao tiếp gần gũi, nhẹ nhàng, ân cần và tôn trọng cảm xúc, nhân cách học sinh. Giữ khoảng cách (A) và chỉ giao tiếp khi có sự cố (D) tạo ra khoảng cách lạnh nhạt. Chửi bới, mắng phạt (B) gây tổn thương tâm lí cho học sinh.",
+   "deXuat": false,
+   "mucGoc": "4.2.5",
+   "ghiChuSua": "Đáp án gốc ghi 2 (Chỉ giao tiếp với học sinh khi có vấn đề xảy ra) bị lệch chỉ số do phương án đầu bị gộp nhầm vào câu hỏi; phương án đúng là chỉ số 1 (Gần gũi, nhẹ nhàng, ân cần, và tôn trọng cảm xúc của học sinh)."
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Mục đích chính của việc phối hợp các lực lượng giáo dục trong và ngoài trường là gì?",
    "pa": [
     "Đảm bảo giáo viên chủ nhiệm có thể quản lý học sinh hiệu quả hơn.",
@@ -1555,12 +1560,13 @@
     "Tăng cường hoạt động vui chơi cho học sinh."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.2.6 (đối chiếu nguyên lí giáo dục, giáo trình tr. 57), phối hợp các lực lượng giáo dục trong và ngoài nhà trường tạo sức mạnh tổng hợp nhằm giáo dục toàn diện học sinh thành những công dân, người lao động đáp ứng yêu cầu phát triển xã hội. Các phương án A, C, D chỉ là kết quả phụ hoặc quá hẹp.",
+   "deXuat": false,
+   "mucGoc": "4.2.6"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Giáo viên chủ nhiệm có vai trò gì trong việc phối hợp với giáo viên bộ môn?",
    "pa": [
     "Tổ chức các buổi họp để chỉ đạo giáo viên bộ môn thực hiện giáo dục.",
@@ -1569,12 +1575,13 @@
     "Đánh giá độc lập tình hình học tập của học sinh mà không trao đổi với giáo viên bộ môn."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.2.6, khi phối hợp với giáo viên bộ môn, giáo viên chủ nhiệm có vai trò trao đổi thông tin, theo dõi thái độ, tình hình học tập của học sinh và đồng bộ hóa các yêu cầu giáo dục. Giáo viên chủ nhiệm không chỉ đạo giáo viên bộ môn (A) và không được tách rời, bỏ qua ý kiến giáo viên bộ môn (C, D).",
+   "deXuat": false,
+   "mucGoc": "4.2.6"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Khi phối hợp với gia đình học sinh, giáo viên chủ nhiệm nên sử dụng phương thức nào?",
    "pa": [
     "Chỉ tổ chức họp định kỳ và không trao đổi thêm.",
@@ -1583,12 +1590,13 @@
     "Đề nghị cha mẹ học sinh tham gia vào việc quản lý lớp học hàng ngày."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.2.6, để phối hợp hiệu quả với gia đình, giáo viên chủ nhiệm cần vận dụng linh hoạt nhiều phương thức: họp cha mẹ học sinh, sổ liên lạc (truyền thống/điện tử), trao đổi trực tiếp hoặc qua điện thoại. Phương án A và B quá đơn điệu, còn D không phù hợp vai trò quản lí lớp của giáo viên.",
+   "deXuat": false,
+   "mucGoc": "4.2.6"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Theo Thông tư 27/2020/TT-BGDĐT, giáo viên chủ nhiệm lớp tiểu học có trách nhiệm gì trong quá trình đánh giá học sinh?",
    "pa": [
     "Đánh giá và tổng hợp kết quả giáo dục học sinh trong lớp.",
@@ -1597,12 +1605,13 @@
     "Đánh giá học sinh dựa hoàn toàn vào ý kiến của cha mẹ học sinh."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Thông tư 27/2020/TT-BGDĐT (mục 4.2.7), giáo viên chủ nhiệm lớp tiểu học chịu trách nhiệm đánh giá và tổng hợp kết quả giáo dục của từng học sinh trong lớp vào cuối học kì và cuối năm học. Các phương án B, C, D đều trái quy định về tính khách quan, minh bạch và thẩm quyền đánh giá.",
+   "deXuat": false,
+   "mucGoc": "4.2.7"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trong Thông tư 22/2021/TT-BGDĐT, giáo viên chủ nhiệm ở trung học cơ sở và trung học phổ thông cần thực hiện điều gì?",
    "pa": [
     "Chỉ đánh giá kết quả học tập mà không đánh giá rèn luyện của học sinh.",
@@ -1611,12 +1620,13 @@
     "Không phối hợp với các tổ chức hoặc cá nhân bên ngoài trường học."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Thông tư 22/2021/TT-BGDĐT (mục 4.2.7), giáo viên chủ nhiệm THCS và THPT có nhiệm vụ tổng hợp kết quả rèn luyện và học tập của học sinh vào Sổ theo dõi, đánh giá và Học bạ học sinh. Các phương án A, B, D đều trái quy định đánh giá toàn diện, có kiểm tra xác nhận và có sự phối hợp.",
+   "deXuat": false,
+   "mucGoc": "4.2.7"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Một trong những nhiệm vụ của giáo viên chủ nhiệm khi đánh giá học sinh là gì?",
    "pa": [
     "Hướng dẫn học sinh tự nhận xét và nhận xét bạn bè.",
@@ -1625,12 +1635,13 @@
     "Tự ý quyết định điểm số mà không cần tham khảo ý kiến giáo viên bộ môn."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.2.7, giáo viên chủ nhiệm có nhiệm vụ hướng dẫn học sinh biết tự nhận xét, đánh giá bản thân và nhận xét bạn bè khách quan, công bằng. Các phương án B, C, D sai vì đánh giá phải theo tiêu chuẩn quy định và có sự phối hợp với giáo viên bộ môn.",
+   "deXuat": false,
+   "mucGoc": "4.2.7"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trong quá trình phối hợp đánh giá, giáo viên chủ nhiệm cần hợp tác với những đối tượng nào?",
    "pa": [
     "Chỉ với Ban giám hiệu và giáo viên bộ môn.",
@@ -1639,12 +1650,13 @@
     "Không cần phối hợp với ai khác ngoài học sinh."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.2.7 và Điều lệ trường phổ thông, để đánh giá kết quả rèn luyện của học sinh toàn diện và khách quan, giáo viên chủ nhiệm cần phối hợp với Đội, Đoàn, Ban đại diện cha mẹ học sinh cùng các tổ chức liên quan. Các phương án A, C, D thu hẹp hoặc phủ nhận sự phối hợp cần thiết này.",
+   "deXuat": false,
+   "mucGoc": "4.2.7"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Một trong những phẩm chất hàng đầu của giáo viên chủ nhiệm lớp là gì?",
    "pa": [
     "Có khả năng quản lý tài chính tốt.",
@@ -1652,13 +1664,15 @@
     "Thành thạo các kỹ năng công nghệ.",
     "Sở hữu khả năng giảng dạy nhiều môn học."
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Theo mục 4.3, phẩm chất đạo đức hàng đầu của giáo viên chủ nhiệm là lòng yêu thương học sinh, tâm huyết và tôn trọng nghề giáo. Quản lí tài chính (A) không phải yêu cầu nghề nghiệp cốt lõi, còn thành thạo công nghệ (C) và giảng dạy nhiều môn (D) thuộc nhóm kĩ năng/chuyên môn chứ không phải phẩm chất hàng đầu.",
+   "deXuat": false,
+   "mucGoc": "4.3",
+   "ghiChuSua": "Đáp án gốc ghi 0 (Có khả năng quản lý tài chính tốt) là sai rõ ràng; đối chiếu mục 4.3, phẩm chất hàng đầu của giáo viên chủ nhiệm là yêu thương học sinh và tôn trọng nghề giáo (phương án B, chỉ số 1)."
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Giáo viên chủ nhiệm cần làm gì để trở thành tấm gương cho học sinh?",
    "pa": [
     "Đề xuất nhiều ý tưởng sáng tạo nhưng không cần thực hiện.",
@@ -1667,12 +1681,13 @@
     "Chỉ thực hiện các nhiệm vụ được giao từ ban giám hiệu."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.3, tính mô phạm của giáo viên chủ nhiệm thể hiện ở việc lời nói đi đôi với việc làm, lối sống chuẩn mực và tinh thần khiêm tốn, không ngừng học hỏi. Các phương án A, B, D đều thiếu tính gương mẫu thực tiễn hoặc thụ động, phiến diện.",
+   "deXuat": false,
+   "mucGoc": "4.3"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Năng lực nào sau đây không được nhắc đến là cần thiết đối với giáo viên chủ nhiệm?",
    "pa": [
     "Năng lực giao tiếp và cảm hóa.",
@@ -1680,13 +1695,15 @@
     "Năng lực quản lý tài chính cá nhân.",
     "Năng lực xây dựng uy tín."
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Theo mục 4.3, giáo viên chủ nhiệm cần có năng lực giao tiếp và cảm hóa (A), năng lực giải quyết tình huống sư phạm (B) và năng lực xây dựng uy tín (D). Năng lực quản lý tài chính cá nhân (C) không nằm trong hệ thống năng lực nghề nghiệp của giáo viên chủ nhiệm.",
+   "deXuat": false,
+   "mucGoc": "4.3",
+   "ghiChuSua": "Đáp án gốc ghi 0 (Năng lực giao tiếp và cảm hóa) là sai vì đây là năng lực cốt lõi của giáo viên chủ nhiệm; phương án KHÔNG được nhắc đến là chỉ số 2 (Năng lực quản lý tài chính cá nhân)."
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên chủ nhiệm cần có hiểu biết sâu rộng về những lĩnh vực nào?",
    "pa": [
     "Chỉ cần nắm vững môn học phụ trách giảng dạy.",
@@ -1695,12 +1712,13 @@
     "Kỹ thuật số và công nghệ giáo dục."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.3, để giáo dục toàn diện học sinh, giáo viên chủ nhiệm cần hiểu biết sâu rộng về cả chuyên môn giảng dạy, lí luận sư phạm – tâm lí học và kiến thức xã hội. Các phương án A, C, D đều chỉ giới hạn ở một mảng kiến thức phiến diện.",
+   "deXuat": false,
+   "mucGoc": "4.3"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Những lĩnh vực nào không phải là nội dung của các hoạt động giáo dục ngoại khóa trong trường phổ thông?",
    "pa": [
     "Chính trị - xã hội",
@@ -1709,12 +1727,13 @@
     "Diễn kịch - sánh vài"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.2.4, nội dung các hoạt động giáo dục ngoại khóa gồm các lĩnh vực chính trị – xã hội, khoa học – kĩ thuật, văn hóa – nghệ thuật, thể dục thể thao... (A, B, C). \"Diễn kịch - sánh vài\" (D) chỉ là một hình thức tổ chức cụ thể (lại viết sai chính tả) chứ không phải tên lĩnh vực nội dung.",
+   "deXuat": false,
+   "mucGoc": "4.2.4"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên chủ nhiệm cần kết hợp với tổ chức nào để phát động các đợt thi đua trong lớp học?",
    "pa": [
     "Đoàn Thanh niên Cộng sản Hồ Chí Minh",
@@ -1723,12 +1742,13 @@
     "Hội đồng giáo dục"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.2.4 và 4.2.6, tùy theo cấp học phổ thông, giáo viên chủ nhiệm kết hợp chặt chẽ với Đội Thiếu niên Tiền phong Hồ Chí Minh (tiểu học, THCS) và Đoàn Thanh niên Cộng sản Hồ Chí Minh (THCS, THPT) để phát động các phong trào thi đua. Vì vậy A và B riêng lẻ đều chưa đầy đủ, còn D không phải tổ chức đoàn thể trực tiếp phát động thi đua học sinh.",
+   "deXuat": false,
+   "mucGoc": "4.2.4"
   },
   {
    "muc": "BS.1",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Hình thức khen thưởng nào được khuyến khích trong các đợt thi đua?",
    "pa": [
     "Khen thưởng định kì theo tuần, tháng, học kì, cuối năm",
@@ -1737,8 +1757,9 @@
     "Khen thưởng khi có thành tích nổi bật"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 4.2.4 và yêu cầu phương pháp thi đua (mục 3.2.3), cần sơ kết, tổng kết và khen thưởng định kì theo tuần, tháng, học kì, cuối năm để kịp thời động viên, duy trì động lực cho học sinh. Các phương án B, C, D đều quá chậm hoặc hạn hẹp phạm vi khích lệ.",
+   "deXuat": false,
+   "mucGoc": "4.2.4"
   }
  ]
 }

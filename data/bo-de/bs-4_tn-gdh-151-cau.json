@@ -5,7 +5,7 @@
  "cau": [
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nhân tố nào dưới đây đặc trưng cho tính chất hai mặt của quá trình giáo dục?",
    "pa": [
     "Mục đích, nhiệm vụ giáo dục",
@@ -14,12 +14,13 @@
     "Bao gồm những nhân tố trên."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 44–45), hoạt động giáo dục luôn có sự tương tác, phối hợp chặt chẽ, thống nhất giữa hai nhân tố trung tâm là nhà giáo dục (giữ vai trò chủ đạo) và người được giáo dục (vừa là đối tượng, vừa là chủ thể tự giáo dục), tạo nên tính chất hai mặt của quá trình giáo dục. Mục đích (A) và nội dung, phương pháp (B) là các thành tố khác không phản ánh trực tiếp quan hệ hai chủ thể này.",
+   "deXuat": false,
+   "mucGoc": "2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Ở góc độ nào khái niệm giáo dục được hiểu là quá trình truyền thụ và lĩnh hội kinh nghiệm lịch sử-xã hội ?",
    "pa": [
     "Bản chất",
@@ -28,12 +29,13 @@
     "Bao gồm các góc độ nói trên"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo trình Chương 2 (tr. 29–30, mục Bản chất của giáo dục) khẳng định nguyên văn: \"Bản chất của hiện tượng giáo dục là sự truyền thụ và lĩnh hội kinh nghiệm lịch sử – xã hội của các thế hệ loài người\". Các góc độ hoạt động (B) hay phạm vi (C) không phải góc độ định nghĩa bản chất này.",
+   "deXuat": false,
+   "mucGoc": "2.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Yếu tố nào dưới đây là đối tượng của Giáo dục học?",
    "pa": [
     "Con người",
@@ -42,12 +44,13 @@
     "Kết quả giáo dục"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 44), đối tượng nghiên cứu cụ thể của Giáo dục học là hoạt động/quá trình giáo dục tổng thể được tổ chức một cách có mục đích, có kế hoạch nhằm hình thành và phát triển toàn diện nhân cách con người. Con người (A) là đối tượng chung của nhiều khoa học, hoạt động giáo dục chung chung (B) chưa nhấn mạnh tính tổng thể có tổ chức, còn kết quả giáo dục (D) chỉ là một thành tố.",
+   "deXuat": false,
+   "mucGoc": "2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là tính chất nào của giáo dục: Giáo dục tồn tại ở mọi thời đại, mọi chế độ xã hội, gắn với nhu cầu đào tạo sức lao động cho xã hội?",
    "pa": [
     "Tính phổ biến",
@@ -56,12 +59,13 @@
     "Tính giai cấp"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 31), giáo dục hiện diện trong tất cả các chế độ, các giai đoạn lịch sử của nhân loại nhằm chuẩn bị cho thế hệ trẻ tham gia lao động và đời sống xã hội, đó là tính phổ biến (gắn với tính vĩnh hằng). Tính lịch sử (B) nhấn mạnh sự biến đổi theo từng thời kì, tính vĩnh hằng (C) nhấn mạnh sự tồn tại mãi mãi cùng xã hội loài người, còn tính giai cấp (D) phản ánh lợi ích giai cấp.",
+   "deXuat": false,
+   "mucGoc": "2.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trong các yếu tố sau đây, yếu tố nào đóng vai trò tiền đề cần thiết cho sự phát triển nhân cách ?",
    "pa": [
     "Môi trường",
@@ -70,12 +74,13 @@
     "Tất cả các yếu tố nói trên"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo quan điểm duy vật biện chứng (giáo trình Chương 2, tr. 38–39), bẩm sinh – di truyền cung cấp các tư chất sinh học, giữ vai trò là tiền đề vật chất cần thiết cho sự phát triển nhân cách. Môi trường (A) là điều kiện, còn giáo dục (C) giữ vai trò chủ đạo.",
+   "deXuat": false,
+   "mucGoc": "2.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Khi nào con người được xem là một nhân cách ?",
    "pa": [
     "Đại diện cho loài",
@@ -84,12 +89,13 @@
     "Những điều nói trên đều không đúng."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong Tâm lí học và Giáo dục học (liên hệ mục 2.2.2, tr. 40), con người chỉ được xem là một nhân cách khi trở thành chủ thể có ý thức của hoạt động và giao lưu xã hội. \"Đại diện cho loài\" (A) chỉ con người về mặt sinh học (cá thể), còn \"thành viên xã hội\" (C) chỉ khái niệm cá nhân nói chung.",
+   "deXuat": false,
+   "mucGoc": "2.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Những biến đổi về quá trình nhận thức, tình cảm, ý chí, nhu cầu được xem là sự phát triển về phương diện nào của nhân cách ?",
    "pa": [
     "Thể chất",
@@ -98,12 +104,13 @@
     "Bao gồm các mặt nói trên"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Sự phát triển nhân cách gồm ba mặt (thể chất, tâm lí, xã hội), trong đó những biến đổi về nhận thức, tình cảm, ý chí, nhu cầu, năng lực thuộc phương diện tâm lí. Phương diện thể chất (A) liên quan đến chiều cao, cân nặng, hệ thần kinh, còn xã hội (B) thể hiện ở thái độ, hành vi ứng xử và vai trò xã hội.",
+   "deXuat": false,
+   "mucGoc": "2.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là mục tiêu của đào tạo trình độ nào: giúp sinh viên có kiến thức chuyên môn cơ bản và kĩ năng thực hành thành thao để giải quyết những vấn đề thông thường thuộc chuyên ngành được đào tạo.",
    "pa": [
     "Cao đẳng",
@@ -113,11 +120,12 @@
    ],
    "dung": 0,
    "giaiThich": "Theo Luật Giáo dục, đào tạo trình độ cao đẳng giúp người học có kiến thức chuyên môn và kĩ năng thực hành cơ bản để giải quyết những vấn đề thông thường thuộc chuyên ngành đào tạo. Trình độ đại học yêu cầu kiến thức vững chắc và khả năng giải quyết những vấn đề thông thường lẫn phức tạp. Thạc sĩ và tiến sĩ đòi hỏi năng lực nghiên cứu, phát hiện vấn đề mới.",
-   "deXuat": false
+   "deXuat": false,
+   "mucGoc": "2.3.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong các yếu tố sau đây, yếu tố nào tạo nên nội dung giảng dạy, học tập của thầy và trò?",
    "pa": [
     "Mục đích, nhiệm vụ dạy học",
@@ -126,12 +134,13 @@
     "Không có yếu tố nào trong các yếu tố trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Nội dung giảng dạy, học tập được tạo nên từ hệ thống tri thức khoa học, kĩ năng, kĩ xảo, kinh nghiệm sáng tạo và chuẩn mực thái độ được chọn lọc từ kho tàng kinh nghiệm xã hội (giáo trình tr. 46). Ba phương án A, B, C đều là các thành tố khác của quá trình dạy học (định hướng, cách thức, sản phẩm) chứ không trực tiếp cấu thành nội dung.",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong các nhiệm vụ dạy học sau đây, nhiệm vụ nào vừa là mục đích, kết quả, vừa là cơ sở tư tưởng, động cơ thúc đẩy việc chiếm lĩnh tri thức, kỹ năng, kỹ xảo của học sinh.",
    "pa": [
     "Giáo dưỡng",
@@ -139,13 +148,15 @@
     "Phát triển",
     "Bao gồm những nhiệm vụ nói trên"
    ],
-   "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Trong ba nhiệm vụ dạy học, nhiệm vụ giáo dục (hình thành thế giới quan khoa học và phẩm chất đạo đức) vừa là mục đích, kết quả cuối cùng, vừa là cơ sở tư tưởng, động cơ thúc đẩy học sinh chiếm lĩnh tri thức, kĩ năng, kĩ xảo. Giáo dưỡng (A) là nhiệm vụ trang bị tri thức, kĩ năng, còn phát triển (C) là phát triển năng lực trí tuệ.",
+   "deXuat": false,
+   "mucGoc": "3.1.1",
+   "ghiChuSua": "Đáp án gốc ghi 2 (Phát triển) bị nhầm lẫn với câu stt 13; theo lí luận dạy học, nhiệm vụ vừa là mục đích, kết quả vừa là cơ sở tư tưởng, động cơ thúc đẩy học tập là nhiệm vụ Giáo dục (phương án B, chỉ số 1)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong các mối quan hệ sau đây, mối quan hệ nào giữ vai trò quan trọng nhất đối với quá trình dạy học?",
    "pa": [
     "Nội dung và phương pháp dạy học",
@@ -153,13 +164,15 @@
     "Người dạy và người học",
     "Tất cả những điều nói trên"
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Trong cấu trúc quá trình dạy học (đối chiếu giáo trình Chương 2, tr. 44–45 về tính chất hai mặt của hoạt động giáo dục), mối quan hệ giữa người dạy và người học giữ vai trò quan trọng nhất, quyết định sự vận động và hiệu quả của toàn bộ quá trình. Các mối quan hệ ở A và B đều được hiện thực hóa thông qua tương tác giữa người dạy và người học.",
+   "deXuat": false,
+   "mucGoc": "3.1.1",
+   "ghiChuSua": "Đáp án gốc ghi 3 (Tất cả những điều nói trên) chưa chuẩn vì câu hỏi xác định mối quan hệ quan trọng nhất; theo lí luận dạy học, đó là mối quan hệ giữa Người dạy và người học (phương án C, chỉ số 2)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong các mối quan hệ sau đây, mối quan hệ nào phản ánh bản chất của quá trình dạy hoc?",
    "pa": [
     "Mục đích, nhiệm vụ dạy học và Nội dung, phương pháp dạy học",
@@ -168,12 +181,13 @@
     "Mục đích, nhiệm vụ dạy học và kết quả dạy học"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Bản chất quá trình dạy học là quá trình nhận thức độc đáo của học sinh dưới vai trò tổ chức, định hướng của giáo viên, nên được phản ánh trực tiếp qua mối quan hệ giữa hoạt động dạy của giáo viên và hoạt động học của học sinh (C). Các mối quan hệ ở A, B, D phản ánh tính thống nhất giữa các thành tố khác.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Nhiệm vụ dạy học nào vừa là kết quả của việc lĩnh hội tri thức, vừa là điều kiện để lĩnh hội tri thức ở mức độ cao hơn?",
    "pa": [
     "Giáo dưỡng",
@@ -181,13 +195,15 @@
     "Phát triển",
     "Bao gồm những nhiệm vụ nói trên"
    ],
-   "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Nhiệm vụ phát triển (phát triển năng lực hoạt động trí tuệ) vừa là kết quả của quá trình lĩnh hội tri thức, vừa trở thành điều kiện để học sinh tiếp tục lĩnh hội tri thức mới ở trình độ cao hơn. Giáo dưỡng (A) là quá trình chiếm lĩnh tri thức, kĩ năng, còn giáo dục (B) là cơ sở tư tưởng và động cơ.",
+   "deXuat": false,
+   "mucGoc": "3.1.1",
+   "ghiChuSua": "Đáp án gốc ghi 1 (Giáo dục) bị tráo với câu stt 10; nhiệm vụ vừa là kết quả vừa là điều kiện để lĩnh hội tri thức ở mức độ cao hơn là nhiệm vụ Phát triển (phương án C, chỉ số 2)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trong các qui luật sau đây, đâu là qui luật cơ bản của quá trình dạy học?",
    "pa": [
     "Qui luật về tính qui định xã hội đối với quá trình dạy học",
@@ -196,12 +212,13 @@
     "Qui luật thống nhất giữa dạy học và giáo dục"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Quy luật cơ bản của quá trình dạy học là quy luật thống nhất biện chứng giữa hoạt động dạy (chủ đạo của giáo viên) và hoạt động học (tích cực, chủ động của học sinh). Ba quy luật ở A, C, D đều là quy luật quan trọng của quá trình dạy học nhưng không phải quy luật cơ bản nhất.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trong các mâu thuẫn sau đây, mâu thuẫn nào khi được giải quyết sẽ tạo ra động lực chủ yếu của quá trình dạy học?",
    "pa": [
     "Mâu thuẫn giữa mục đích, nhiệm vụ dạy học với kết quả dạy học",
@@ -210,12 +227,13 @@
     "Mâu thuẫn giữa yêu cầu nhiệm vụ học tập ngày càng cao và trình độ nhận thức, trình độ tự học, tự phát triển còn hạn chế của học sinh."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mâu thuẫn cơ bản tạo nên động lực chủ yếu của quá trình dạy học là mâu thuẫn bên trong giữa yêu cầu, nhiệm vụ học tập ngày càng cao với trình độ nhận thức, năng lực tự học còn hạn chế của học sinh (D). Các mâu thuẫn ở A, B, C là mâu thuẫn giữa các thành tố khác, chỉ trở thành động lực khi được chuyển hóa vào mâu thuẫn cơ bản ở D.",
+   "deXuat": false,
+   "mucGoc": "3.1.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trình tự vận động hợp quy luật của quá trình dạy học giúp cho người học chiếm lĩnh tri thức, kỹ năng, kỹ xảo được gọi là:",
    "pa": [
     "Bản chất của quá trình dạy học",
@@ -224,12 +242,13 @@
     "Quy luật của quá trình dạy học"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Lôgíc của quá trình dạy học được định nghĩa là trình tự vận động hợp quy luật (qua các khâu nối tiếp nhau) giúp người học chiếm lĩnh tri thức, kĩ năng, kĩ xảo. Bản chất (A) chỉ đặc trưng nhận thức độc đáo, động lực (C) gắn với giải quyết mâu thuẫn, còn quy luật (D) chỉ các mối liên hệ tất yếu.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Khâu nào của quá trình dạy học giúp cho giáo viên và học sinh thu được các thông tin ngược để tự hoàn thiện hoạt động của mình.",
    "pa": [
     "Tổ chức điều khiển người học lĩnh hội tri thức mới.",
@@ -238,12 +257,13 @@
     "Kiểm tra đánh giá tri thức, kỹ năng, kỹ xảo của người học"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Khâu kiểm tra, đánh giá tri thức, kĩ năng, kĩ xảo (mục 3.2.4) cung cấp thông tin phản hồi (thông tin ngược) để giáo viên điều chỉnh cách dạy và học sinh tự điều chỉnh cách học. Các khâu A, B, C tập trung vào tiếp thu, củng cố và luyện tập chứ chưa thực hiện chức năng phản hồi tổng thể.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Những luận điểm cơ bản có tính quy luật của lý luận dạy học được gọi là:",
    "pa": [
     "Mục đích, nhiệm vụ dạy học",
@@ -252,12 +272,13 @@
     "Hình thức tổ chức dạy học"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Nguyên tắc dạy học là những luận điểm cơ bản có tính quy luật của lí luận dạy học, có vai trò chỉ đạo toàn bộ tiến trình giảng dạy và học tập (tương đồng với khái niệm nguyên tắc giáo dục ở mục 3.1.3). Các phương án A, B, D là những phạm trù khác của lí luận dạy học.",
+   "deXuat": false,
+   "mucGoc": "3.1.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây là bản chất của nguyên tắc dạy học nào: kết hợp chặt chẽ giữa dạy chữ và dạy người?",
    "pa": [
     "Bảo đảm sự thống nhất giữa tính khoa học và tính giáo dục trong dạy học",
@@ -266,12 +287,13 @@
     "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Kết hợp chặt chẽ giữa \"dạy chữ\" (trang bị tri thức khoa học chân chính) và \"dạy người\" (hình thành phẩm chất đạo đức, thế giới quan) chính là bản chất của nguyên tắc đảm bảo sự thống nhất giữa tính khoa học và tính giáo dục (A). Các nguyên tắc ở B, C, D lần lượt đề cập quan hệ học – hành, trực quan – tư duy và phân hóa đối tượng.",
+   "deXuat": false,
+   "mucGoc": "3.1.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây là bản chất của nguyên tắc dạy học nào: kết hợp chặt chẽ giữa học với hành, giáo dục với lao động sản xuất?",
    "pa": [
     "Bảo đảm sự thống nhất giữa tính khoa họcvà tính giáo dục trong dạy học",
@@ -280,12 +302,13 @@
     "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Kết hợp học với hành, giáo dục với lao động sản xuất là sự thể hiện trực tiếp của nguyên tắc đảm bảo sự thống nhất giữa lí luận và thực tiễn trong dạy học (đối chiếu nguyên lí giáo dục, giáo trình tr. 56–57). Các phương án A, C, D thuộc các khía cạnh khoa học – giáo dục, nhận thức cảm tính – lí tính và vừa sức.",
+   "deXuat": false,
+   "mucGoc": "3.1.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Thành phần nào của nội dung dạy học giúp học sinh có phương thức ứng xử đúng đắn, thích hợp với mọi mối quan hệ?",
    "pa": [
     "Hệ thống trị thức khoa học về tự nhiên xã hội và tư duy",
@@ -294,12 +317,13 @@
     "Hệ thống chuẩn mực, thái độ đối với tự nhiên, xã hội, con người"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong 4 thành phần của nội dung dạy học, hệ thống chuẩn mực, thái độ đối với tự nhiên, xã hội và con người định hướng trực tiếp phương thức ứng xử đúng đắn của học sinh trong mọi mối quan hệ (D). Các thành phần A, B, C lần lượt trang bị vốn tri thức, kĩ năng thực hành và năng lực sáng tạo.",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là nguyên tắc nào trong việc xây dựng nội dung, chương trình dạy học: Nội dung chương trình dạy học phải thích ứng với đại đa số giáo viên và học sinh?",
    "pa": [
     "Nguyên tắc mục tiêu",
@@ -308,12 +332,13 @@
     "Nguyên tắc khả thi"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Nguyên tắc khả thi đòi hỏi nội dung, chương trình dạy học phải phù hợp với điều kiện thực tế và trình độ, khả năng tiếp thu của đại đa số giáo viên và học sinh (D). Nguyên tắc mục tiêu (A) đảm bảo bám sát đích đến; sư phạm – khoa học (B) đảm bảo chính xác, dễ hiểu; thống nhất (C) đảm bảo chuẩn chung toàn quốc.",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Ai là người đầu tiên trong lịch sử nhà trường đã đề xuất hệ thống các nguyên tắc dạy học tương đối hoàn chỉnh?",
    "pa": [
     "Arixtôt",
@@ -322,12 +347,13 @@
     "A.S. Macarencô"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "J.A. Cômenxki (1592–1670) – người tách Giáo dục học thành khoa học độc lập với tác phẩm *Phép giảng dạy vĩ đại* (giáo trình tr. 42) – là người đầu tiên đề xuất hệ thống các nguyên tắc dạy học tương đối hoàn chỉnh. Arixtôt (A) và Khổng Tử (C) chỉ mới dừng ở các tư tưởng giáo dục cổ đại; Macarencô (D) nổi tiếng về giáo dục tập thể ở thế kỉ XX.",
+   "deXuat": false,
+   "mucGoc": "2.1.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Thành phần nào của nội dung dạy học chuẩn bị cho học sinh tìm tòi, giải quyết những vấn đề mới nảy sinh từ lý luận và thực tiễn?",
    "pa": [
     "Hệ thống kinh nghiệm hoạt động sáng tạo.",
@@ -336,12 +362,13 @@
     "Hệ thống chuẩn mực về thái độ đối với tự nhiên, xã hội, con người."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hệ thống kinh nghiệm hoạt động sáng tạo (A) chuẩn bị cho học sinh khả năng tìm tòi, thích ứng và giải quyết độc lập các vấn đề mới nảy sinh trong lí luận và thực tiễn. Ba thành phần còn lại cung cấp nền tảng tri thức (C), thao tác thành thạo (B) và định hướng thái độ (D).",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Văn bản do nhà nước ban hành trong đó qui định các môn học và các hoạt động giáo dục, thời lượng cho từng môn học, từng hoạt động giáo dục qua từng năm học, số tiết dạy cho từng môn trong mỗi năm học, mỗi tuần và cách tổ chức năm học được gọi là gì?",
    "pa": [
     "Chương trình dạy học",
@@ -350,12 +377,13 @@
     "Bao gồm những điều trên"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Kế hoạch dạy học là văn bản do Nhà nước ban hành quy định danh mục môn học, hoạt động giáo dục, thời lượng (số tiết/tuần, năm học) và cách tổ chức năm học (C). Chương trình dạy học (A) quy định mục tiêu, nội dung cụ thể từng môn, còn sách giáo khoa (B) là tài liệu cụ thể hóa chương trình.",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Yếu tố nào dưới đây có ý nghĩa quan trọng nhất đối với việc phát huy hứng thú học tập, tiềm năng sáng tạo và tính tích cực nhận thức của học sinh?",
    "pa": [
     "Mục đích dạy học",
@@ -363,13 +391,15 @@
     "Nội dung dạy học",
     "Hình thức tổ chức dạy học"
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Phương pháp dạy học (B) là cách thức tổ chức hoạt động nhận thức trực tiếp của thầy và trò, do đó có ý nghĩa quan trọng nhất trong việc khơi gợi hứng thú, phát huy tính tích cực và tiềm năng sáng tạo của học sinh. Mục đích (A) đóng vai trò định hướng, nội dung (C) cung cấp chất liệu, còn hình thức tổ chức (D) là khuôn khổ triển khai.",
+   "deXuat": false,
+   "mucGoc": "3.2.3",
+   "ghiChuSua": "Đáp án gốc ghi 3 (Hình thức tổ chức dạy học) chưa chính xác; yếu tố trực tiếp và quan trọng nhất để phát huy hứng thú, tính tích cực và sáng tạo của học sinh là Phương pháp dạy học (phương án B, chỉ số 1)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là phương pháp dạy học nào: Giáo viên tổ chức cho học sinh lặp đi lặp lại một số hành động nhất định để hình thành và phát triển kỹ năng, kỹ xảo ?",
    "pa": [
     "Thuyết trình",
@@ -378,12 +408,13 @@
     "Luyện tập"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Phương pháp luyện tập (D) là cách thức tổ chức cho học sinh lặp đi lặp lại một cách có mục đích, có hệ thống những hành động nhất định để củng cố tri thức và hình thành kĩ năng, kĩ xảo. Thuyết trình (A) và vấn đáp (B) thuộc nhóm dùng lời, còn trực quan (C) dựa trên tri giác cảm tính.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây là tính chất nào của phương pháp dạy học: Các phương pháp dạy học chịu sự chi phối mạnh mẽ của đặc điểm lứa tuổi học sinh và trình độ, năng lực sư phạm của người giáo viên?",
    "pa": [
     "Tính mục đích",
@@ -392,12 +423,13 @@
     "Tính hiệu quả"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tính hiệu quả (D) của phương pháp dạy học phụ thuộc trực tiếp vào sự phù hợp với đặc điểm lứa tuổi, trình độ học sinh và năng lực, nghệ thuật sư phạm của giáo viên. Tính mục đích (A), tính nội dung (B) và tính hệ thống (C) lần lượt gắn với đích đến, bản chất kiến thức và lôgíc tiến trình dạy học.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là phương pháp dạy học nào: Dùng lời nói sinh động của giáo viên để trình bày tài liệu học tập một cách có hệ thống ?",
    "pa": [
     "Thuyết trình",
@@ -406,12 +438,13 @@
     "Trực quan"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 3.2.3, thuyết trình là phương pháp dùng lời nói sinh động, rõ ràng của giáo viên để trình bày, giải thích tài liệu học tập một cách có hệ thống. Phương án B dựa vào nguồn chữ viết tự đọc, C dựa vào hệ thống câu hỏi – trả lời, còn D dựa trên phương tiện trực quan.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây ưu điểm của của phương pháp dạy học nào: Học sinh dễ hiểu, dễ nhớ tài liệu, phát triển năng lực chú ý, năng lực quan sát, óc tò mò khoa học cho các em?",
    "pa": [
     "Phương pháp thí nghiệm",
@@ -420,12 +453,13 @@
     "Phương pháp trình bày trực quan"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Phương pháp trình bày trực quan (D) huy động trực tiếp các giác quan nên giúp học sinh dễ hiểu, dễ nhớ, phát triển năng lực chú ý, quan sát và óc tò mò khoa học. Thí nghiệm (A) thiên về kiểm chứng thao tác, còn thuyết trình (B) và đàm thoại (C) thuộc nhóm phương pháp ngôn ngữ.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây là ưu điểm của PPDH nào: phát triển năng lực hợp tác, năng lực giao tiếp, tăng cường sự tự tin cho học sinh?",
    "pa": [
     "Thảo luận nhóm",
@@ -434,12 +468,13 @@
     "Thuyết trình"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Thảo luận nhóm/hợp tác trong nhóm (mục 3.2.3) tạo môi trường tương tác trực tiếp giữa các thành viên, qua đó phát triển mạnh năng lực hợp tác, giao tiếp và sự tự tin của học sinh. Các phương pháp B, C, D không nhấn mạnh trực tiếp vào tương tác hợp tác giữa các học sinh như thảo luận nhóm.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Tổ chức cho học sinh tri giác tài liệu học tập để hình thành biểu tượng thuộc khẩu nào của quá trình dạy học?",
    "pa": [
     "Kích thích thái độ học tập tích cực của học sinh.",
@@ -448,12 +483,13 @@
     "Kiểm tra đánh giá tri thức, kỹ năng, kỹ xảo của học sinh."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tri giác tài liệu học tập để hình thành biểu tượng là giai đoạn đầu tiên (nhận thức cảm tính) của khâu tổ chức, điều khiển học sinh lĩnh hội tri thức mới (B). Khâu A là tạo động cơ, tâm thế trước đó, còn C và D diễn ra sau khi học sinh đã hình thành tri thức mới.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây là hạn chế của của phương pháp dạy học nào: Dễ làm cho học sinh thụ động trong quá trình lĩnh hội tri thức?",
    "pa": [
     "Phương pháp thuyết trình",
@@ -462,12 +498,13 @@
     "Phương pháp luyện tập"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hạn chế lớn nhất của phương pháp thuyết trình (A) là truyền đạt một chiều nên nếu không kết hợp tương tác dễ làm học sinh tiếp thu thụ động, chóng mệt mỏi. Ba phương pháp B, C, D đều đòi hỏi học sinh trả lời, quan sát hoặc thực hành tích cực hơn.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Việc lựa chọn phương pháp dạy học ở trường phổ thông cần căn cứ vào những cơ sở nào ?",
    "pa": [
     "Mục đích dạy học của từng chương, từng bài.",
@@ -476,12 +513,13 @@
     "Tất cả các cơ sở nói trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Lựa chọn phương pháp dạy học phải tổng hợp đầy đủ các căn cứ: mục tiêu/mục đích bài học (A), đặc thù nội dung môn học (B), đặc điểm học sinh và năng lực sư phạm của giáo viên (C), cùng điều kiện cơ sở vật chất. Vì vậy chọn riêng lẻ A, B hoặc C đều thiếu toàn diện.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Ai là người đầu tiên trong lịch sử nhà trường đã phát minh hình thức dạy học theo lớp- bài?",
    "pa": [
     "K.Ð Usinxki",
@@ -490,12 +528,13 @@
     "J.J. Rútxô"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "J.A. Cômenxki (I.A. Kômenxki) là nhà giáo dục đầu tiên hệ thống hóa và phát minh hình thức tổ chức dạy học theo lớp – bài vào đầu thế kỉ XVII (liên hệ giáo trình tr. 42). Các nhà giáo dục Usinxki (A), Xukhômlinxki (B) và Rútxô (D) sống ở các thế kỉ sau và có đóng góp ở những phương diện khác.",
+   "deXuat": false,
+   "mucGoc": "2.1.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trong các hình thức tổ chức dạy học sau đây, đâu là hình thức tổ chức dạy học cơ bản ?",
    "pa": [
     "Học ở nhà",
@@ -504,12 +543,13 @@
     "Ngoại khoá"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong trường phổ thông (mục 3.2.3), hình thức lên lớp (tổ chức bài học theo lớp – bài) là hình thức tổ chức dạy học cơ bản nhất vì đảm bảo thực hiện chương trình có hệ thống cho đông đảo học sinh. Học ở nhà (A), thảo luận (B) và ngoại khóa (D) là các hình thức bổ trợ.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đánh giá có ý nghĩa quan trọng nhất đối với:",
    "pa": [
     "Hệ thống giáo dục",
@@ -518,12 +558,13 @@
     "Đơn vị giáo dục"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 3.2.4, dù đánh giá cung cấp thông tin cho cả hệ thống, nhà trường và giáo viên, nó có ý nghĩa quan trọng nhất đối với học sinh (C) vì giúp các em nhận rõ mức độ đạt được, điều chỉnh cách học và phát triển năng lực, phẩm chất. Các phương án A, B, D đều hướng tới mục tiêu cuối cùng là vì sự tiến bộ của học sinh.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là yêu cầu sư phạm nào đối với việc kiểm tra đánh giá học sinh: Việc kiểm tra đánh giá phải tạo điều kiện để mọi học sinh bộc lộ đúng khả năng và trình độ của mình?",
    "pa": [
     "Toàn diện",
@@ -532,12 +573,13 @@
     "Công khai"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Yêu cầu khách quan (C) đòi hỏi quá trình kiểm tra, đánh giá phải phản ánh đúng năng lực, trình độ thực chất của học sinh, không phụ thuộc vào cảm tính người chấm. Toàn diện (A) là đánh giá đủ các mặt, hệ thống (B) là tiến hành thường xuyên có kế hoạch, công khai (D) là minh bạch tiêu chí và kết quả.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là yêu cầu sư phạm nào của việc kiểm tra đánh giá học sinh: Không chỉ đánh giá về mặt tri thức mà còn phải đánh giá cả về mặt kỹ năng; không chỉ đánh giá về mặt lý thuyết mà còn đánh giá cả về mặt thực hành ?",
    "pa": [
     "Toàn diện",
@@ -546,12 +588,13 @@
     "Công khai"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Đánh giá đầy đủ cả tri thức lẫn kĩ năng, cả lí thuyết lẫn thực hành, cả thái độ lẫn năng lực là nội dung của yêu cầu toàn diện (A) trong kiểm tra, đánh giá. Hệ thống (B), khách quan (C) và công khai (D) phản ánh các tiêu chuẩn khác của hoạt động đánh giá.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Ưu điểm cơ bản nhất của trắc nghiệm khách quan là gì?",
    "pa": [
     "Kiểm tra được nhiều học sinh trong một lần",
@@ -560,12 +603,13 @@
     "Cung cấp một bản ghi rõ ràng câu trả lời của học sinh dùng làm căn cứ để cho điểm."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Đúng như tên gọi, ưu điểm cơ bản nhất của trắc nghiệm khách quan là hạn chế tối đa yếu tố chủ quan của người chấm nhờ đáp án chuẩn hóa, từ đó đánh giá khách quan kết quả học tập của học sinh (C). Các phương án A, B, D là những ưu điểm bổ sung về mặt tổ chức và lưu trữ.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Chủ thể của quá trình giáo dục là:",
    "pa": [
     "Nhà trường",
@@ -573,13 +617,15 @@
     "Nhà giáo dục và người được giáo dục",
     "Người được giáo dục"
    ],
-   "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Giáo trình Chương 2 (tr. 45) khẳng định rõ: \"Chủ thể giáo dục: Nhà giáo dục là chủ thể đóng vai trò chủ đạo trong hoạt động giáo dục. Chủ thể giáo dục cũng chính là người được giáo dục\". Do đó chỉ chọn nhà giáo dục (B) hay người được giáo dục (D) đều thiếu một vế, còn nhà trường (A) là thiết chế tổ chức.",
+   "deXuat": false,
+   "mucGoc": "2.1",
+   "ghiChuSua": "Đáp án gốc ghi 1 (Nhà giáo dục) chưa đầy đủ; đối chiếu trực tiếp giáo trình Chương 2 (tr. 45), chủ thể giáo dục gồm cả Nhà giáo dục (chủ đạo) và người được giáo dục (chủ thể tự giáo dục) nên đáp án đúng là chỉ số 2."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Quá trình hình thành nhận thức, thái độ, thói quen hành vi, các phẩm chất đạo đức cho học sinh được gọi là:",
    "pa": [
     "Giáo dục (nghĩa rộng)",
@@ -588,12 +634,13 @@
     "Giáo dục (nghĩa hẹp)"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục theo nghĩa hẹp (D) là quá trình hình thành nhận thức về chuẩn mực xã hội, thái độ, tình cảm, niềm tin, thói quen hành vi và phẩm chất đạo đức cho học sinh. Giáo dục nghĩa rộng (A) bao gồm cả dạy học và giáo dục nghĩa hẹp; giáo dưỡng (B) và dạy học (C) thiên về tri thức và năng lực trí tuệ.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là tính chất nào của giáo dục: giáo dục hướng vào sự phát triển con người, cho con người và vì con người?",
    "pa": [
     "Tính giai cấp",
@@ -602,12 +649,13 @@
     "Tính nhân văn"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 31, mục Tính nhân văn), giáo dục luôn hướng con người đến những giá trị vì con người, cho con người, đến cái hay, cái đẹp, cái tốt nhằm phát triển và hoàn thiện nhân cách. Tính giai cấp (A), dân tộc (B) và lịch sử (C) phản ánh các phương diện chính trị, văn hóa và thời đại khác.",
+   "deXuat": false,
+   "mucGoc": "2.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Chức năng kinh tế-sản xuất của giáo dục thể hiện đầy đủ nhất ở nhiệm vụ:",
    "pa": [
     "Nâng cao dân trí.",
@@ -615,13 +663,15 @@
     "Đào tạo nhân lực",
     "Tất cả những điều nói trên"
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Giáo trình Chương 2 (tr. 34) khẳng định nguyên văn: \"Chức năng kinh tế – sản xuất của giáo dục thể hiện tập trung nhất thông qua việc giáo dục đào tạo nhân lực\". Nâng cao dân trí (A) và bồi dưỡng nhân tài (B) thuộc chức năng văn hóa – xã hội và mục đích giáo dục tổng thể (tr. 36).",
+   "deXuat": false,
+   "mucGoc": "2.2.1",
+   "ghiChuSua": "Đáp án gốc ghi 3 (Tất cả những điều nói trên) không sát giáo trình Chương 2 (tr. 34); giáo trình nêu rõ chức năng kinh tế – sản xuất thể hiện tập trung nhất ở việc Đào tạo nhân lực (phương án C, chỉ số 2)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Yếu tố nào trong các yếu tố sau đây tạo nên sự khác nhau cơ bản nhất giữa nền giáo dục của các nước?",
    "pa": [
     "Nội dung giáo dục",
@@ -630,12 +680,13 @@
     "Hình thức tổ chức giáo dục"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo tính xã hội – lịch sử và tính nhân văn gắn với bản sắc dân tộc (giáo trình Chương 2, tr. 31–32), truyền thống và bản sắc dân tộc (B) tạo nên nét đặc thù sâu sắc và sự khác biệt cơ bản nhất giữa nền giáo dục các quốc gia. Nội dung (A), phương pháp (C) và hình thức tổ chức (D) có thể học hỏi, tiếp thu lẫn nhau giữa các nước.",
+   "deXuat": false,
+   "mucGoc": "2.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "\"Đào tạo và đào tạo lại người lao động\" thể hiện ở chức năng nào của giáo dục?",
    "pa": [
     "Chức năng kinh tế sản xuất",
@@ -644,12 +695,13 @@
     "Cả ba chức năng trên"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 34), tái sản xuất sức lao động xã hội, đào tạo và đào tạo lại người lao động đáp ứng yêu cầu sản xuất là biểu hiện trực tiếp của chức năng kinh tế – sản xuất (A). Chức năng chính trị – tư tưởng (B) và văn hóa – xã hội (C) hướng tới hệ tư tưởng, cơ cấu xã hội và đời sống văn hóa.",
+   "deXuat": false,
+   "mucGoc": "2.2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Ở cấp độ nào mục đích giáo dục được cụ thể hoá thành mục tiêu giáo dục cho một cấp học, ngành học, một loại hình đào tạo?",
    "pa": [
     "Ở cấp độ xã hội",
@@ -658,12 +710,13 @@
     "Ở tất cả các cấp độ trên"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 48–49), ở cấp độ vi mô (cấp độ nhà trường, bậc học, cấp học, ngành học), mục đích giáo dục tổng quát được cụ thể hóa thành mục tiêu giáo dục để định hướng chọn nội dung, phương pháp. Cấp độ xã hội (A) xác định mục đích tổng quát (vĩ mô), còn C là cấp độ bài học/hoạt động cụ thể.",
+   "deXuat": false,
+   "mucGoc": "2.3.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là mục tiêu của bậc học nào: Giúp trẻ em phát triển về thể chất, tình cảm, trí tuệ, thẩm mỹ, hình thành những yếu tố đầu tiên của nhân cách?",
    "pa": [
     "Giáo dục mầm non",
@@ -672,12 +725,13 @@
     "Giáo dục trung học phổ thông"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Luật Giáo dục 2019 (mục 2.3.1), giúp trẻ em phát triển về thể chất, tình cảm, trí tuệ, thẩm mỹ, hình thành yếu tố đầu tiên của nhân cách là mục tiêu của giáo dục mầm non (A). Tiểu học (B) hình thành cơ sở ban đầu lâu dài, THCS (C) đảm bảo học vấn nền tảng, THPT (D) hoàn thiện học vấn phổ thông (tr. 55).",
+   "deXuat": false,
+   "mucGoc": "2.3.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là tính chất nào của giáo dục: Giáo dục chịu sự qui định của các lĩnh vực khác nhau của đời sống xã hội: kinh tế, chính trị, văn hoá, khoa học..?",
    "pa": [
     "Tính phổ biến",
@@ -685,13 +739,15 @@
     "Tính nhân văn",
     "Tính giai cấp"
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 31–32, mục Tính xã hội – lịch sử), giáo dục luôn chịu sự quy định của trình độ phát triển kinh tế, chính trị, văn hóa, khoa học... ở từng giai đoạn lịch sử xã hội (B). Tính phổ biến (A) chỉ sự tồn tại ở mọi chế độ, tính nhân văn (C) chỉ hướng vì con người, còn tính giai cấp (D) chỉ phản ánh lợi ích giai cấp cầm quyền.",
+   "deXuat": false,
+   "mucGoc": "2.1.1",
+   "ghiChuSua": "Đáp án gốc ghi 3 (Tính giai cấp) là sai; đối chiếu giáo trình Chương 2 (tr. 31–32), việc giáo dục chịu sự quy định của các điều kiện kinh tế, chính trị, văn hóa, khoa học xã hội là biểu hiện của Tính lịch sử / xã hội – lịch sử (phương án B, chỉ số 1)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Kết luận sư phạm sau đây được rút ra từ yếu tố nào của quá trình dạy học: Trong quá trình dạy học giáo viên cần có những biện pháp để tổ chức điều khiển hoạt động nhận thức của HS đạt kết quả tối ưu ?",
    "pa": [
     "Bản chất của quá trình dạy học",
@@ -700,12 +756,13 @@
     "Quy luật của quá trình"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Vì bản chất của quá trình dạy học (A) là quá trình nhận thức độc đáo của học sinh dưới vai trò tổ chức, điều khiển của giáo viên nên rút ra kết luận sư phạm giáo viên phải tổ chức, điều khiển hoạt động nhận thức của học sinh tối ưu. Động lực (B) gắn với mâu thuẫn, lôgíc (C) gắn với trình tự các khâu, còn quy luật (D) chỉ các mối liên hệ tất yếu.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Để xác định Giáo dục học là một khoa học, cần căn cứ vào:",
    "pa": [
     "Đối tượng và phương pháp nghiên cứu của nó",
@@ -714,12 +771,13 @@
     "Tất cả các điều nói trên"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 43), Giáo dục học là một khoa học với đầy đủ các tiêu chuẩn: đối tượng, nhiệm vụ, phương pháp nghiên cứu (A), hệ thống khái niệm, phạm trù, lí thuyết (B), khả năng ứng dụng và mối liên hệ với các khoa học khác (C). Do đó chọn riêng lẻ từng phương án A, B, C đều chưa đầy đủ.",
+   "deXuat": false,
+   "mucGoc": "2.1.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Giáo dục là một phạm trù phổ biến và vĩnh hằng vì",
    "pa": [
     "Có con người là có giáo dục",
@@ -728,12 +786,13 @@
     "Bao gồm những điều nói trên"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 29, 31), giáo dục mang tính phổ biến và vĩnh hằng vì chỉ có trong xã hội loài người, tồn tại phát triển cùng sự tồn tại của loài người và hiện diện ở mọi thời đại, mọi chế độ xã hội. Cả ba ý A, B, C đều đúng nên chọn D.",
+   "deXuat": false,
+   "mucGoc": "2.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đặc trưng của giáo dục là:",
    "pa": [
     "Truyền thụ kinh nghiệm xã hội",
@@ -742,12 +801,13 @@
     "Bao gồm những điều nói trên"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 29–30), nét đặc trưng cơ bản của giáo dục là thế hệ trước truyền thụ (A), thế hệ sau lĩnh hội (C) đồng thời tìm tòi, sáng tạo làm phong phú, phát triển thêm (B) những kinh nghiệm lịch sử – xã hội. Do đó cả ba phương án A, B, C đều đúng.",
+   "deXuat": false,
+   "mucGoc": "2.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nhân cách con người bắt đầu hình thành ở lứa tuổi nào?",
    "pa": [
     "Ở lứa tuổi thanh niên",
@@ -756,12 +816,13 @@
     "Ở lứa tuổi thiếu niên"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Giáo dục học và Tâm lý học phát triển, nhân cách không có sẵn từ khi mới sinh mà bắt đầu hình thành ở lứa tuổi mầm non (khoảng 3 tuổi, khi xuất hiện ý thức về cái tôi và biết tham gia các mối quan hệ xã hội ban đầu). Các lứa tuổi tiểu học, thiếu niên và thanh niên là những giai đoạn tiếp tục phát triển, hoàn thiện nhân cách chứ không phải thời điểm bắt đầu hình thành.",
+   "deXuat": false,
+   "mucGoc": "2.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Chiến lược phát triển giáo dục có liên quan trực tiếp đến :",
    "pa": [
     "Chiến lược phát triển kinh tế-xã hội.",
@@ -770,12 +831,13 @@
     "Chiến lược phát triển khoa học-công nghệ"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo trình Giáo dục học (Chương 2, tr. 52) khẳng định phát triển con người vừa là mục tiêu, vừa là động lực của sự phát triển xã hội, nên chiến lược phát triển giáo dục gắn bó trực tiếp nhất với chiến lược con người. Các chiến lược kinh tế-xã hội, văn hóa và khoa học-công nghệ chịu tác động của giáo dục một cách gián tiếp thông qua chất lượng nguồn nhân lực.",
+   "deXuat": false,
+   "mucGoc": "2.2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trong các loại hình giáo dục sau đây, loại hình giáo dục nào giữ vai trò chủ đạo ?",
    "pa": [
     "Giáo dục gia đình",
@@ -784,12 +846,13 @@
     "Tất cả các loại hình giáo dục trên"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Giáo dục học (Chương 2, tr. 41, 57), trong sự phối hợp giữa ba lực lượng giáo dục, giáo dục nhà trường giữ vai trò chủ đạo nhờ được tổ chức có mục đích, kế hoạch, chương trình khoa học và đội ngũ sư phạm chuyên nghiệp. Giáo dục gia đình và giáo dục xã hội giữ vai trò chủ động, tích cực phối hợp chứ không giữ vai trò chủ đạo.",
+   "deXuat": false,
+   "mucGoc": "2.3.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trong các yếu tố sau đây, yếu tố nào giữ vai trò định hướng cho sự vận động và phát triển của quá trình dạy học:",
    "pa": [
     "Kết quả dạy học",
@@ -798,12 +861,13 @@
     "Nội dung dạy học"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mục đích, nhiệm vụ dạy học giữ vai trò định hướng, chi phối toàn bộ sự vận động và phát triển của các thành tố khác trong quá trình dạy học (tương tự ý nghĩa định hướng của mục đích giáo dục nêu tại Chương 2, tr. 45, 49). Nội dung, phương pháp dạy học là phương tiện thực hiện mục đích, còn kết quả dạy học là thước đo mức độ đạt được mục đích.",
+   "deXuat": false,
+   "mucGoc": "2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Lôgíc của hoạt động dạy học quy định tính chất nào của phương pháp dạy học?",
    "pa": [
     "Tính mục đích",
@@ -812,12 +876,13 @@
     "Tính hiệu quả"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Lôgíc của hoạt động dạy học phản ánh trình tự vận động hợp quy luật của bài học và quá trình nhận thức của học sinh, do đó quy định tính hệ thống của phương pháp dạy học (các bước, thao tác nối tiếp chặt chẽ). Tính mục đích do mục tiêu dạy học quy định, tính nội dung do nội dung quy định, còn tính hiệu quả phản ánh kết quả đạt được.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây thuộc khâu nào của quá trình dạy học: Gây tâm thế nhận thức cho học sinh, khéo léo đưa học sinh vào tình huống có vấn đề ?",
    "pa": [
     "Kích thích thái độ học tập tích cực của học sinh.",
@@ -826,12 +891,13 @@
     "Tổ chức, hướng dẫn học sinh rèn luyện kỹ năng, kỹ xảo"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Gây tâm thế nhận thức và đưa học sinh vào tình huống có vấn đề nhằm khơi gợi hứng thú, động cơ học tập là nội dung của khâu kích thích thái độ học tập tích cực của học sinh. Các khâu nắm tri thức mới, củng cố tri thức và rèn luyện kỹ năng, kỹ xảo diễn ra ở những giai đoạn tiếp theo của quá trình dạy học.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây là yêu cầu của nguyên tắc dạy học nào: Trong quá trình dạy học phải cung cấp cho học sinh những tri thức khoa học chân chính, phản ánh các thành tựu hiện đại của khoa học, kỹ thuật và công nghệ ?",
    "pa": [
     "Đảm bảo sự thống nhất giữa lý luận và thực tiễn trong dạy học",
@@ -840,12 +906,13 @@
     "Đảm bảo sự thống nhất giữa tính vững chắc của tri thức, kỹ năng, kỹ xảo và tính mềm dẻo của tư duy"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Cung cấp tri thức khoa học chân chính, hiện đại để hình thành thế giới quan và nhân sinh quan khoa học là yêu cầu cốt lõi của nguyên tắc đảm bảo sự thống nhất giữa tính khoa học và tính giáo dục trong dạy học. Ba nguyên tắc còn lại đề cập đến mối quan hệ giữa lý thuyết – thực hành, trực quan – khái quát hóa, và ghi nhớ vững chắc – vận dụng linh hoạt.",
+   "deXuat": false,
+   "mucGoc": "3.1.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Loại hình hoạt động nào được coi là con đường quan trọng nhất để giúp học sinh phát triển có hệ thống năng lực hoạt động trí tuệ?",
    "pa": [
     "Sinh hoạt tập thể",
@@ -853,13 +920,15 @@
     "Lao động",
     "Tất cả các loại hình hoạt động trên"
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Trong nhà trường phổ thông, dạy học là con đường quan trọng nhất giúp học sinh lĩnh hội hệ thống tri thức khoa học và phát triển có hệ thống năng lực hoạt động trí tuệ. Sinh hoạt tập thể và lao động góp phần giáo dục đạo đức, kỹ năng sống và thực hành nhưng không phải con đường chủ yếu nhất để phát triển trí tuệ có hệ thống, nên phương án tổng hợp tất cả là sai.",
+   "deXuat": false,
+   "mucGoc": "3.1.1",
+   "ghiChuSua": "Sửa đáp án từ 3 sang 1: Trong Giáo dục học, dạy học là con đường quan trọng nhất để trang bị hệ thống tri thức khoa học và phát triển có hệ thống năng lực hoạt động trí tuệ cho học sinh."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Sự khác nhau cơ bản giữa quá trình nhận thức của học sinh và quá trình nhận thức thức chung của xã hội loài người là:",
    "pa": [
     "Quá trình nhận thức của học sinh diễn ra theo con đường khám phá lại và trong những điều kiện sư phạm nhất định",
@@ -868,12 +937,13 @@
     "Bao gồm những điều nói trên"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Điểm khác biệt cơ bản của nhận thức học sinh là mang tính độc đáo: khám phá lại những chân lý loài người đã biết (chỉ mới đối với bản thân học sinh) trong điều kiện sư phạm có sự hướng dẫn của giáo viên. Hai phương án còn lại thực chất là điểm giống nhau giữa nhận thức của học sinh và nhận thức chung của loài người.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Lô gíc của quá trình dạy học bao gồm:",
    "pa": [
     "Lô gíc môn học",
@@ -882,12 +952,13 @@
     "Lô gíc của các khoa học tương ứng với các môn học"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Lôgíc của quá trình dạy học là sự thống nhất biện chứng giữa lôgíc môn học (cấu trúc kiến thức đã được gia công sư phạm) và lôgíc nhận thức của học sinh (quy luật tiếp thu phù hợp lứa tuổi). Các phương án chỉ nêu riêng một mặt hoặc đồng nhất với lôgíc khoa học thuần túy đều chưa đầy đủ.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Bản chất của quá trình dạy học là:",
    "pa": [
     "Quá trình giáo viên tổ chức hoạt động học tập cho học sinh để qua đó các em lĩnh hội tri thức, kỹ năng, kỹ xảo.",
@@ -896,12 +967,13 @@
     "Bao gồm những điều nói trên"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Lý luận dạy học, bản chất của quá trình dạy học là quá trình nhận thức độc đáo của học sinh dưới vai trò tổ chức, hướng dẫn, điều khiển của giáo viên. Phương án đầu mới nêu khái niệm hoạt động dạy học ở bề mặt, còn phương án thứ ba chỉ nêu bản chất nhận thức chung chứ chưa làm rõ tính độc đáo và vai trò sư phạm.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Thành phần nào của nội dung dạy học là cơ sở để phát triển năng lực hoạt động trí tuệ, hình thành thế giới quan khoa học và các phẩm chất đạo đức cho học sinh ?",
    "pa": [
     "Hệ thống tri thức khoa học về tự nhiên xã hội và tư duy, cách thức hoạt động.",
@@ -909,13 +981,15 @@
     "Hệ thống kinh nghiệm hoạt động sáng tạo",
     "Hệ thống chuẩn mực, thái độ đối với tự nhiên, xã hội, con người"
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Trong 4 thành phần của nội dung dạy học, hệ thống tri thức khoa học về tự nhiên, xã hội, tư duy và cách thức hoạt động giữ vai trò nền tảng, là cơ sở để phát triển năng lực trí tuệ, hình thành thế giới quan khoa học và phẩm chất đạo đức. Hệ thống kỹ năng, kỹ xảo giúp vận dụng tri thức; kinh nghiệm sáng tạo giúp giải quyết vấn đề mới; còn hệ thống chuẩn mực, thái độ phản ánh trực tiếp tính giáo dục.",
+   "deXuat": false,
+   "mucGoc": "3.2.2",
+   "ghiChuSua": "Sửa đáp án từ 3 sang 0: Theo cấu trúc 4 thành phần nội dung dạy học, hệ thống tri thức khoa học về tự nhiên, xã hội, tư duy và cách thức hoạt động mới là cơ sở để phát triển trí tuệ, hình thành thế giới quan khoa học và phẩm chất đạo đức."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Thành phần nào của nội dung dạy học giúp học sinh lĩnh hội nhanh, vững chắc và sâu sắc tri thức, kỹ năng, kỹ xảo, tạo cho chúng có tính chất linh hoạt và mềm dẻo hơn?",
    "pa": [
     "Hệ thống tri thức khoa học về tự nhiên xã hội và tư duy, cách thức hoạt động.",
@@ -924,12 +998,13 @@
     "Hệ thống chuẩn mực, thái độ đối với tự nhiên, xã hội, con người"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hệ thống kỹ năng, kỹ xảo hoạt động trí óc và lao động chân tay giúp học sinh biết cách vận dụng phương pháp học tập và hành động, nhờ đó lĩnh hội nhanh, vững chắc, sâu sắc tri thức và làm chúng trở nên linh hoạt, mềm dẻo hơn. Các thành phần tri thức, kinh nghiệm sáng tạo và chuẩn mực thái độ đảm nhận các chức năng riêng biệt khác.",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Xây dựng kế hoạch cho từng tiết dạy thực chất là:",
    "pa": [
     "Tìm hiểu nội dung, chương trình dạy học",
@@ -938,12 +1013,13 @@
     "Bao gồm những điều trên"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Xây dựng kế hoạch cho từng tiết dạy (kế hoạch bài dạy) thực chất là công việc soạn giáo án của giáo viên. Việc tìm hiểu chương trình hay kế hoạch dạy học là khâu chuẩn bị chung ở tầm năm học hoặc học kỳ, không phải bản chất của kế hoạch từng tiết dạy.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Khoa học nào là cơ sở để ứng dụng hợp lý các nội dung, phương pháp giáo dục?",
    "pa": [
     "Triết học",
@@ -952,12 +1028,13 @@
     "Sinh lý học"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tâm lý học lứa tuổi và sư phạm cung cấp tri thức về đặc điểm tâm lý từng độ tuổi và quy luật lĩnh hội của học sinh, là cơ sở trực tiếp để giáo viên lựa chọn, ứng dụng hợp lý nội dung và phương pháp giáo dục. Triết học là cơ sở phương pháp luận chung, xã hội học nghiên cứu quan hệ xã hội, còn sinh lý học là cơ sở tự nhiên về mặt cơ thể.",
+   "deXuat": false,
+   "mucGoc": "2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong các mâu thuận sau đây, đâu là mâu thuận bên ngoài của quá trình dạy học?",
    "pa": [
     "Mục đích, nhiệm vụ dạy học với nội dung, phương pháp dạy học",
@@ -966,12 +1043,13 @@
     "Vai trò chủ đạo của giáo viên với vai trò tích cực chủ động của học sinh"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mâu thuẫn bên ngoài của quá trình dạy học là mâu thuẫn giữa các nhân tố của quá trình dạy học với môi trường kinh tế – xã hội và sự phát triển mạnh mẽ của khoa học, kỹ thuật, công nghệ bên ngoài nhà trường. Ba phương án còn lại đều là mâu thuẫn bên trong giữa các thành tố cấu thành quá trình dạy học.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Hướng dẫn học sinh ghi nhớ có chủ định tài liệu học tập thuộc khâu nào của quá trình dạy học?",
    "pa": [
     "Kích thích thái độ học tập tích cực của học sinh.",
@@ -980,12 +1058,13 @@
     "Kiểm tra đánh giá trị thức, kỹ năng, kỹ xảo của học sinh"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hướng dẫn học sinh ghi nhớ có chủ định, hệ thống hóa và ôn tập tài liệu học tập thuộc khâu tổ chức, điều khiển học sinh củng cố tri thức. Các khâu kích thích thái độ, lĩnh hội tri thức mới và kiểm tra đánh giá thực hiện những nhiệm vụ khác trong tiến trình bài học.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây là bản chất của nguyên tắc dạy học nào: Kết hợp chặt chẽ giữa việc năm vững kiến thức với việc vận dụng linh hoạt kiến thức?",
    "pa": [
     "Đảm bảo sự thống nhất giữa tính vững chắc của tri thức và tính mềm dẻo của tư duy trong dạy học",
@@ -993,13 +1072,15 @@
     "Bảo đảm sự thống nhất giữa cái cụ thể và cái trừu tượng trong dạy học",
     "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
    ],
-   "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Sự kết hợp chặt chẽ giữa nắm vững kiến thức (tính vững chắc của tri thức) với vận dụng linh hoạt kiến thức trong các tình huống khác nhau (tính mềm dẻo của tư duy) chính là bản chất của nguyên tắc đảm bảo sự thống nhất giữa tính vững chắc của tri thức và tính mềm dẻo của tư duy. Ba phương án còn lại nói về quan hệ lý thuyết – thực tiễn, trực quan – khái quát và tính vừa sức.",
+   "deXuat": false,
+   "mucGoc": "3.1.3",
+   "ghiChuSua": "Sửa đáp án từ 1 sang 0: Nắm vững kiến thức tương ứng với tính vững chắc của tri thức, còn vận dụng linh hoạt kiến thức tương ứng với tính mềm dẻo của tư duy."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Nguyên tắc dạy học nào dưới đây phản ánh mối liên hệ giữa các giai đoạn (trình độ) nhận thức?",
    "pa": [
     "Đảm bảo sự thống nhất giữa cá nhân và tập thể trong dạy học",
@@ -1007,13 +1088,15 @@
     "Bảo đảm sự thống nhất giữa cái cụ thể và cái trừu tượng trong dạy học",
     "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Quá trình nhận thức diễn ra qua hai trình độ: nhận thức cảm tính (gắn với cái cụ thể, trực quan) và nhận thức lý tính (gắn với cái trừu tượng, khái quát), do đó nguyên tắc đảm bảo sự thống nhất giữa cái cụ thể và cái trừu tượng phản ánh trực tiếp mối liên hệ này. Các nguyên tắc còn lại giải quyết mối quan hệ xã hội trong lớp học, gắn lý thuyết với đời sống và phù hợp đặc điểm cá nhân.",
+   "deXuat": false,
+   "mucGoc": "3.1.3",
+   "ghiChuSua": "Sửa đáp án từ 3 sang 2: Các giai đoạn (trình độ) nhận thức là nhận thức cảm tính (cái cụ thể) và nhận thức lý tính (cái trừu tượng), nên nguyên tắc tương ứng là thống nhất giữa cái cụ thể và cái trừu tượng."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Thành phần nào của nội dung dạy học phản ánh tập trung nhất tính giáo dục của dạy học?",
    "pa": [
     "Hệ thống tri thức khoa học",
@@ -1022,12 +1105,13 @@
     "Hệ thống kỹ năng kỹ xảo, lao động trí óc và lao động chân tay"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hệ thống chuẩn mực, thái độ đối với tự nhiên, xã hội và con người hướng trực tiếp tới việc hình thành phẩm chất, niềm tin và giá trị đạo đức, nên phản ánh tập trung nhất tính giáo dục của dạy học. Ba thành phần còn lại chủ yếu phục vụ mục tiêu học vấn, rèn luyện thao tác và phát triển tư duy sáng tạo.",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây là nguyên tắc nào trong xây dựng nội dung, chương trình dạy học: Nội dung chương trình dạy học phải là tổng thể thống nhất các mặt giáo dục: đức, trí, thể, mỹ và lao động kỹ thuật?",
    "pa": [
     "Tính mục tiêu",
@@ -1036,12 +1120,13 @@
     "Tính khả thi"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Yêu cầu chương trình dạy học bao quát hài hòa cả năm mặt giáo dục (đức, trí, thể, mỹ, lao động kỹ thuật) thể hiện nguyên tắc tính toàn diện, cân đối. Tính mục tiêu nhấn mạnh bám sát chuẩn đầu ra, tính thống nhất nói về sự đồng bộ toàn hệ thống, còn tính khả thi đề cập đến sự phù hợp với điều kiện thực tế.",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nội dung dạy học được thể hiện ở:",
    "pa": [
     "Kế hoạch dạy học",
@@ -1050,12 +1135,13 @@
     "Tất cả những điều nói trên"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Nội dung dạy học trong nhà trường phổ thông được quy định và cụ thể hóa thành hệ thống văn bản gồm kế hoạch dạy học, chương trình dạy học, sách giáo khoa và các tài liệu dạy học khác. Vì cả ba phương án đầu đều đúng nhưng chưa đầy đủ nếu đứng riêng lẻ, đáp án đúng là tất cả những điều nói trên.",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây ưu điểm của của phương pháp dạy học nào: làm cho giờ học sinh động, phát huy được tính tích cực, độc lập nhận thức của học sinh?",
    "pa": [
     "Phương pháp thuyết trình",
@@ -1063,13 +1149,15 @@
     "Phương pháp trình bày trực quan",
     "Phương pháp luyện tập"
    ],
-   "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Phương pháp đàm thoại (vấn đáp) thông qua hệ thống câu hỏi gợi mở giúp giờ học sinh động, kích thích tư duy và phát huy tính tích cực, độc lập nhận thức của học sinh. Thuyết trình dễ làm học sinh thụ động, trực quan chủ yếu tạo biểu tượng cảm tính cụ thể, còn luyện tập nhằm hình thành và củng cố kỹ năng, kỹ xảo.",
+   "deXuat": false,
+   "mucGoc": "3.2.3",
+   "ghiChuSua": "Sửa đáp án từ 2 sang 1: Làm giờ học sinh động và phát huy tính tích cực, độc lập nhận thức của học sinh thông qua hệ thống câu hỏi gợi mở là ưu điểm đặc trưng của phương pháp đàm thoại (vấn đáp)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Yếu tố nào sau đây được xem là động lực thúc đẩy sự tiến bộ xã hội?",
    "pa": [
     "Kinh tế",
@@ -1078,12 +1166,13 @@
     "Tất cả các yếu tố trên"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Giáo dục học (Chương 2, tr. 34–38), khoa học – công nghệ và giáo dục – đào tạo được xác định là quốc sách hàng đầu, là động lực trực tiếp thúc đẩy tăng trưởng kinh tế và tiến bộ xã hội. Kinh tế và chính trị là các lĩnh vực nền tảng của đời sống xã hội chịu sự thúc đẩy của tri thức và nguồn nhân lực do khoa học – giáo dục tạo ra.",
+   "deXuat": false,
+   "mucGoc": "2.2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là mục tiêu của bậc học nào: Giúp học sinh hình thành những cơ sở ban đầu cho sự phát triển đúng đắn và lâu dài về đạo đức, trí tuệ, thể chất, thẩm mỹ và các kỹ năng cơ bản?",
    "pa": [
     "Giáo dục mầm non",
@@ -1091,13 +1180,15 @@
     "Giáo dục trung học cơ sở",
     "Giáo dục trung học phổ thông"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Theo Luật Giáo dục (giáo trình Chương 2, tr. 54–55), giáo dục tiểu học nhằm giúp học sinh hình thành những cơ sở ban đầu cho sự phát triển đúng đắn và lâu dài về đạo đức, trí tuệ, thể chất, thẩm mỹ và các kỹ năng cơ bản để tiếp tục học trung học cơ sở. Giáo dục mầm non hướng tới trẻ em trước tuổi đi học (hình thành yếu tố đầu tiên của nhân cách), còn THCS và THPT nhằm củng cố và phát triển ở bậc cao hơn.",
+   "deXuat": false,
+   "mucGoc": "2.3.1",
+   "ghiChuSua": "Sửa đáp án từ 0 sang 1: Theo Luật Giáo dục và giáo trình Chương 2 (tr. 54–55), giúp học sinh hình thành những cơ sở ban đầu cho sự phát triển đúng đắn và lâu dài về đạo đức, trí tuệ, thể chất, thẩm mỹ và kỹ năng cơ bản là mục tiêu của giáo dục tiểu học."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là nhiệm vụ nào của dạy học: Tổ chức, điều khiển học sinh nắm vững hệ thống tri thức khoa học và hệ thống kỹ năng, kỹ xảo tương ứng ?",
    "pa": [
     "Giáo dưỡng",
@@ -1105,13 +1196,15 @@
     "Phát triển",
     "Tất cả các nhiệm vụ nói trên"
    ],
-   "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Trong ba nhiệm vụ cơ bản của dạy học, nhiệm vụ giáo dưỡng là tổ chức, điều khiển học sinh nắm vững hệ thống tri thức khoa học phổ thông cơ bản và kỹ năng, kỹ xảo tương ứng. Nhiệm vụ phát triển nhằm rèn luyện năng lực nhận thức – trí tuệ, còn nhiệm vụ giáo dục hướng tới hình thành thế giới quan khoa học và phẩm chất đạo đức.",
+   "deXuat": false,
+   "mucGoc": "3.2.1",
+   "ghiChuSua": "Sửa đáp án từ 1 sang 0: Nhiệm vụ trang bị hệ thống tri thức khoa học và kỹ năng, kỹ xảo tương ứng là nhiệm vụ giáo dưỡng (đáp án gốc bị tráo với câu stt 82)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Ở góc độ nào, khái niệm phương pháp dạy học được hiểu là cách thức tổ chức điều khiển hoạt động nhận thức của học sinh ?",
    "pa": [
     "Theo quan điểm lôgíc",
@@ -1120,25 +1213,29 @@
     "Bao gồm những điều nói trên"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Cách hiểu phương pháp dạy học là cách thức tổ chức, điều khiển hoạt động nhận thức của học sinh (với cơ chế tác động và thông tin ngược) xuất phát từ quan điểm điều khiển học. Quan điểm lôgíc nhấn mạnh trình tự suy luận, còn góc độ nội dung – phương pháp nhấn mạnh sự vận động của nội dung học tập.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là phương pháp dạy học nào: Là phương pháp trình bày một vấn đề hoàn chỉnh có tính phức tạp trừu tượng và khái quát trong một thời gian tương đối dài ?",
    "pa": [
-    "Giảng giải (B) Giảng diễn",
+    "Giảng giải",
+    "Giảng diễn",
     "Giảng thuật",
-    "Bao gồm các phương pháp trên do"
+    "Bao gồm các phương pháp trên"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giảng diễn là phương pháp trình bày một vấn đề hoàn chỉnh, phức tạp, trừu tượng và khái quát trong thời gian tương đối dài, thường dùng ở THPT và đại học. Giảng thuật là kể lại, mô tả sự kiện, hiện tượng. Giảng giải là dùng lập luận, ví dụ để giải thích một khái niệm, quy tắc.",
+   "deXuat": false,
+   "mucGoc": "3.2.3",
+   "ghiChuSua": "Sửa đáp án từ 1 sang 0: Đáp án đúng là Giảng diễn, nhưng do lỗi gộp phương án (B) vào chỉ số 0 ('Giảng giải (B) Giảng diễn') nên đáp án 1 ('Giảng thuật') bị lệch và sai về mặt chuyên môn."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Tổ chức, điều khiển học sinh hình thành thế giới quan và phẩm chất đạo đức được gọi là nhiệm vụ gì của dạy học?",
    "pa": [
     "Giáo dưỡng",
@@ -1146,13 +1243,15 @@
     "Phát triển",
     "Không có nhiệm vụ nào trong các nhiệm vụ nói trên"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Nhiệm vụ giáo dục trong dạy học tập trung vào việc hình thành cơ sở thế giới quan khoa học, lý tưởng, niềm tin và các phẩm chất đạo đức cho học sinh. Nhiệm vụ giáo dưỡng là trang bị tri thức, kỹ năng, kỹ xảo, còn nhiệm vụ phát triển là rèn luyện năng lực nhận thức và trí tuệ.",
+   "deXuat": false,
+   "mucGoc": "3.2.1",
+   "ghiChuSua": "Sửa đáp án từ 0 sang 1: Hình thành thế giới quan khoa học và phẩm chất đạo đức là nhiệm vụ giáo dục của dạy học (đáp án gốc bị tráo với câu stt 79)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong các định hướng đổi mới phương pháp dạy học ở trường phổ thông hiện nay, định hướng nào được xem là cơ bản nhất?",
    "pa": [
     "Tiến hành đổi mới phương pháp dạy học đồng bộ với đổi mới các yếu tố khác của quá trình dạy học",
@@ -1161,12 +1260,13 @@
     "Phải tiến hành một cách từ từ, phù hợp với trình độ của giáo viên, học sinh và điều kiện dạy học của từng địa phương"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Định hướng cơ bản, cốt lõi nhất của đổi mới phương pháp dạy học hiện nay là chuyển từ dạy học thụ động lấy giáo viên làm trung tâm sang dạy học tích cực lấy học sinh làm trung tâm, phát huy tính chủ động, sáng tạo của người học. Các phương án còn lại là những nguyên tắc, điều kiện triển khai mang tính bổ trợ cho định hướng trung tâm này.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là thành phần gì của quá trình dạy học: Nó là con đường, cách thức hoạt động của giáo viên và học sinh nhằm thực hiện tốt nhiệm vụ dạy học ?",
    "pa": [
     "Mục đích, nhiệm vụ dạy học",
@@ -1175,12 +1275,13 @@
     "Kết quả dạy học"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Phương pháp dạy học được định nghĩa là con đường, cách thức hoạt động phối hợp thống nhất giữa giáo viên và học sinh nhằm thực hiện tốt các nhiệm vụ dạy học. Mục đích giữ vai trò định hướng, nội dung là hệ thống kiến thức – kỹ năng cần truyền đạt, còn kết quả là sản phẩm đạt được.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Văn bản do nhà nước ban hành, trong đó qui định một cách cụ thể mục tiêu môn học, nội dung môn học, số tiết dành cho từng phần, chương, từng bài được gọi là:",
    "pa": [
     "Kế hoạch dạy học",
@@ -1188,13 +1289,15 @@
     "Sách giáo khoa",
     "Chương trình dạy học"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 3,
+   "giaiThich": "Chương trình dạy học (chương trình môn học) là văn bản do Nhà nước ban hành quy định cụ thể mục tiêu, phạm vi nội dung và phân bổ số tiết cho từng phần, chương, bài của một môn học. Kế hoạch dạy học chỉ quy định danh mục các môn học và tổng thời lượng theo từng năm học, còn sách giáo khoa cụ thể hóa nội dung chương trình thành tài liệu học tập.",
+   "deXuat": false,
+   "mucGoc": "3.2.2",
+   "ghiChuSua": "Sửa đáp án từ 0 sang 3: Văn bản quy định cụ thể mục tiêu, nội dung môn học và số tiết cho từng phần, chương, bài là Chương trình dạy học (chương trình môn học), không phải Kế hoạch dạy học."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Để giờ lên lớp đạt hiệu quả cao, giáo viên cần phải:",
    "pa": [
     "Thực hiện đầy đủ các nhiệm vụ dạy học",
@@ -1203,12 +1306,13 @@
     "Bao gồm những điều nói trên"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Một giờ lên lớp đạt hiệu quả cao đòi hỏi giáo viên đồng thời thực hiện đầy đủ các nhiệm vụ dạy học, vận dụng linh hoạt phương pháp – hình thức tổ chức và phát huy tính tích cực, hứng thú nhận thức của học sinh. Mỗi phương án riêng lẻ chỉ phản ánh một yêu cầu bộ phận nên đáp án tổng hợp là đúng.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Ý nghĩa của việc kiểm tra đánh giá tri thức, kỹ năng, kỹ xảo của học sinh là:",
    "pa": [
     "Giúp cho giáo viên và học sinh thu được các thông tin ngược để tự hoàn thiện hoạt động dạy học của mình.",
@@ -1217,12 +1321,13 @@
     "Bao gồm các điều nói trên"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Kiểm tra, đánh giá trong dạy học có ba ý nghĩa toàn diện: cung cấp thông tin ngược để giáo viên và học sinh điều chỉnh hoạt động, tạo động lực phấn đấu, và giúp cơ quan quản lý nắm bắt thực trạng chất lượng giáo dục. Các phương án riêng lẻ chưa bao quát hết ý nghĩa này.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Phương pháp đánh giá nào được sử dụng rộng rãi trong hình thức kiểm tra thường xuyên và đánh giá từng phần; cung cấp những thông tin ngược để giáo viên kịp thời điều chỉnh hoạt động dạy của mình?",
    "pa": [
     "Quan sát",
@@ -1231,12 +1336,13 @@
     "Trắc nghiệm khách quan"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Phương pháp vấn đáp (kiểm tra miệng) được dùng phổ biến trong kiểm tra thường xuyên và đánh giá từng phần trên lớp, cho phép giáo viên thu nhận thông tin ngược ngay lập tức để kịp thời điều chỉnh bài dạy. Tự luận và trắc nghiệm khách quan thường dùng cho kiểm tra viết định kỳ, còn quan sát chủ yếu theo dõi thái độ, hành vi.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đây là hạn chế của loại câu hỏi trắc nghiệm khách quan nào: dễ xây dựng nhưng tính khách quan khi chấm điểm bị giảm và do đó cũng khó chấm?",
    "pa": [
     "Câu trắc nghiệm đúng- sai",
@@ -1245,12 +1351,13 @@
     "Câu trắc nghiệm điền thế"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Câu trắc nghiệm điền thế (điền khuyết) tương đối dễ biên soạn nhưng học sinh có thể trả lời bằng nhiều từ đồng nghĩa hoặc cách diễn đạt khác nhau, làm giảm tính khách quan và khó chấm tự động. Các dạng đúng – sai, nhiều lựa chọn và ghép đôi đều có đáp án đóng nên chấm rất nhanh và khách quan.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Thầy Sơn được phân công dạy Toán lớp 11A1 - lớp chất lượng cao. Để \"thử tài\" học sinh, ngay ở tiết đầu tiên thầy đã ra một bài tập khó trong chương trình toán lớp 12 để học sinh làm. Kết quả là không một học sinh nào giải được bài toán đó. Thầy nói làm như thế để nắm bắt được trình độ của học sinh, từ đó để tìm được các biện pháp dạy học phù hợp. Theo bạn, thầy Sơn đã vi phạm nguyên tắc dạy học nào dưới đây ?",
    "pa": [
     "Đảm bảo sự thống nhất giữa tính vững chắc của tri thức và tính mềm dẻo của tư duy trong dạy học",
@@ -1259,12 +1366,13 @@
     "Bảo đảm sự thống nhất giữa tính vừa sức chung và vừa sức riêng trong dạy học"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Việc ra bài tập vượt cấp (lớp 12) cho học sinh lớp 11 ngay tiết đầu tiên khiến cả lớp không giải được là quá sức đối với trình độ nhận thức hiện có, vi phạm nguyên tắc đảm bảo sự thống nhất giữa tính vừa sức chung và vừa sức riêng. Tình huống này không liên quan trực tiếp đến lý luận – thực tiễn, trực quan – trừu tượng hay củng cố tri thức.",
+   "deXuat": false,
+   "mucGoc": "3.1.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là phẩm chất nào của trí tuệ: Nhanh chóng di chuyển hoạt động trí tuệ từ đối tượng này sang đối tượng khác?",
    "pa": [
     "Tính định hướng của trí tuệ",
@@ -1273,12 +1381,13 @@
     "Tính độc lập của trí tuệ"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tính linh hoạt của trí tuệ biểu hiện ở khả năng nhanh chóng di chuyển hoạt động tư duy từ đối tượng này sang đối tượng khác và kịp thời điều chỉnh cách giải quyết khi điều kiện thay đổi. Tính định hướng là xác định đúng mục tiêu, bề rộng là bao quát nhiều lĩnh vực, còn tính độc lập là tự mình phát hiện và giải quyết vấn đề.",
+   "deXuat": false,
+   "mucGoc": "3.2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là phẩm chất nào của trí tuệ: tự mình phát hiện và giải quyết vấn đề?",
    "pa": [
     "Tính định hướng của trí tuệ",
@@ -1286,13 +1395,15 @@
     "Tính linh hoạt của trí tuệ",
     "Tính độc lập của trí tuệ"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 3,
+   "giaiThich": "Tính độc lập của trí tuệ thể hiện ở khả năng tự mình phát hiện vấn đề, tự tìm tòi cách thức và giải quyết vấn đề mà không phụ thuộc vào gợi ý sẵn có. Tính định hướng là xác định mục tiêu tư duy, bề rộng là phạm vi hiểu biết rộng, còn tính linh hoạt là khả năng chuyển đổi nhanh phương hướng tư duy.",
+   "deXuat": false,
+   "mucGoc": "3.2.1",
+   "ghiChuSua": "Sửa đáp án từ 0 sang 3: Khả năng tự mình phát hiện và giải quyết vấn đề là biểu hiện đặc trưng của tính độc lập của trí tuệ, không phải tính định hướng."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Phương pháp đánh giá nào dưới đây dùng những câu hỏi mở, đòi hỏi học sinh tự xây dựng câu trả lời ?",
    "pa": [
     "Tự luận",
@@ -1301,12 +1412,13 @@
     "Quan sát"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Phương pháp kiểm tra tự luận sử dụng các câu hỏi mở, đòi hỏi học sinh phải tự suy nghĩ, tổ chức lập luận và trình bày câu trả lời bằng ngôn ngữ viết của bản thân. Trắc nghiệm khách quan chủ yếu dùng câu hỏi đóng chọn sẵn phương án, vấn đáp trả lời trực tiếp bằng lời, còn quan sát ghi nhận hành vi.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là phương pháp dạy học nào: giáo viên tổ chức cho học sinh mở rộng, đào sâu, hệ thống hoá, khái quát hoá tri thức đã học; củng cố vững chắc các kỹ năng, kỹ xảo đã được hình thành?",
    "pa": [
     "Luyện tập",
@@ -1315,12 +1427,13 @@
     "Vấn đáp"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Phương pháp ôn tập nhằm giúp học sinh mở rộng, đào sâu, hệ thống hóa, khái quát hóa tri thức đã học và củng cố vững chắc kỹ năng, kỹ xảo. Luyện tập tập trung lặp lại hành động để hình thành kỹ năng, thí nghiệm dùng để kiểm chứng khoa học, còn vấn đáp là trao đổi hỏi – đáp.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Kết luận sư phạm sau đây được rút ra từ vai trò của yếu tố nào đối với sự hình thành và phát triển nhân cách: Trong công tác giáo dục nhà giáo dục phải quan tâm đúng mức đến việc phát huy những tư chất, năng lực vốn có ở học sinh ?",
    "pa": [
     "Di truyền",
@@ -1328,13 +1441,15 @@
     "Hoạt động",
     "Môi trường cực nhàm"
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Theo giáo trình Giáo dục học (Chương 2, tr. 38–39), di truyền là tiền đề vật chất tạo nên những tư chất và tiềm năng sinh học vốn có, do đó nhà giáo dục cần phát hiện và phát huy đúng mức tư chất của học sinh. Giáo dục giữ vai trò chủ đạo, hoạt động giữ vai trò quyết định trực tiếp, còn môi trường là điều kiện tác động từ bên ngoài.",
+   "deXuat": false,
+   "mucGoc": "2.2.2",
+   "ghiChuSua": "Sửa đáp án từ 3 sang 0: Tư chất, tiềm năng vốn có của học sinh là sản phẩm của yếu tố di truyền (giáo trình Chương 2, tr. 38–39), không phải môi trường."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là phương pháp dạy học nào: là phương pháp nhận thức cảm tính tích thu nhập những sự kiện, hình thành những biểu tượng ban đầu về đối tượng của thế giới xung quanh ?",
    "pa": [
     "Quan sát",
@@ -1343,12 +1458,13 @@
     "Ôn tập"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Quan sát là phương pháp nhận thức cảm tính tích cực, có mục đích giúp học sinh thu thập sự kiện và hình thành biểu tượng ban đầu về các sự vật, hiện tượng của thế giới xung quanh. Vấn đáp thuộc nhóm phương pháp dùng lời, còn luyện tập và ôn tập thuộc nhóm thực hành – củng cố.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Vai trò chủ đạo của giáo dục thể hiện ở:",
    "pa": [
     "Điều tiết ảnh hưởng của di truyền đến sự hình thành và phát triển của nhân cách",
@@ -1357,12 +1473,13 @@
     "Bao gồm những điều nói trên"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Giáo dục học (Chương 2, tr. 39–41), vai trò chủ đạo của giáo dục thể hiện đồng thời ở việc can thiệp, điều chỉnh yếu tố di truyền (tr. 39), chọn lọc và tổ chức tác động của môi trường (tr. 40), cũng như định hướng hoạt động cá nhân và tự giáo dục (tr. 40–41). Vì cả ba phương án đều đúng nên đáp án tổng hợp là chính xác.",
+   "deXuat": false,
+   "mucGoc": "2.2.2"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Nhà giáo dục và người được giáo dục phải trực tiếp thông qua những yếu tố nào để thực hiện mối quan hệ tác động qua lại lẫn nhau?",
    "pa": [
     "Mục đích, nhiệm vụ giáo dục",
@@ -1371,12 +1488,13 @@
     "Kết quả giáo dục"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo cấu trúc hoạt động giáo dục (giáo trình Chương 2, tr. 45–46), phương pháp và phương tiện giáo dục là cách thức, công cụ trực tiếp để nhà giáo dục và người được giáo dục tương tác, tác động qua lại nhằm chuyển tải nội dung và đạt mục đích. Mục đích chỉ định hướng, nội dung là đối tượng chuyển tải, còn kết quả là đầu ra của quá trình.",
+   "deXuat": false,
+   "mucGoc": "2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Kết quả của quá trình giáo dục phản ánh tập trung nhất ở đâu?",
    "pa": [
     "Điểm kết thúc của một quá trình giáo dục đã qua",
@@ -1385,12 +1503,13 @@
     "Sự hình thành và phát triển một bước các phẩm chất nhân cách của học sinh"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Giáo dục học (Chương 2, tr. 46), kết quả của quá trình giáo dục phản ánh tập trung nhất ở sự chuyển biến, hình thành và phát triển một bước các phẩm chất nhân cách ở người được giáo dục. Ba phương án đầu chỉ mô tả vị trí về mặt thời gian hoặc tiến trình vận động chứ chưa nêu thực chất của kết quả giáo dục.",
+   "deXuat": false,
+   "mucGoc": "3.1.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong các yếu tố sau đây, yếu tố nào gắn bó trực tiếp với hoạt động của chủ thể giáo dục?",
    "pa": [
     "Mục đích, nhiệm vụ giáo dục",
@@ -1399,12 +1518,13 @@
     "Kết quả giáo dục"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Phương pháp và phương tiện giáo dục là cách thức tổ chức và công cụ thực thi tác động sư phạm, do đó gắn bó trực tiếp nhất với hoạt động cụ thể của chủ thể giáo dục. Mục đích, nội dung và kết quả đóng vai trò định hướng, chất liệu và tiêu chuẩn đánh giá của quá trình.",
+   "deXuat": false,
+   "mucGoc": "2.1"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Quá trình nhà giáo dục tổ chức cuộc sống, sinh hoạt, học tập, lao động, giao lưu... của học sinh theo đúng các chuẩn mực đạo đức được gọi là gì?",
    "pa": [
     "Mục đích, nhiệm vụ của quá trình giáo dục",
@@ -1412,13 +1532,15 @@
     "Bản chất của quá trình giáo dục",
     "Phương pháp, phương tiện của quá trình giáo dục."
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Bản chất của quá trình giáo dục là quá trình nhà giáo dục tổ chức cuộc sống, hoạt động và giao lưu phong phú cho học sinh theo chuẩn mực đạo đức – xã hội, qua đó chuyển hóa các yêu cầu bên ngoài thành phẩm chất nhân cách bên trong. Mục đích, nội dung và phương pháp – phương tiện chỉ là các thành tố cấu trúc cụ thể của quá trình đó.",
+   "deXuat": false,
+   "mucGoc": "3.1.1",
+   "ghiChuSua": "Sửa đáp án từ 3 sang 2: Tổ chức cuộc sống, hoạt động và giao lưu cho học sinh theo chuẩn mực xã hội để chuyển hóa thành phẩm chất nhân cách là định nghĩa về bản chất của quá trình giáo dục."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Kết luận sư phạm sau đây được rút ra từ đặc điểm nào của quá trình giáo dục: Cần tổ chức và phối hợp tất cả các tác động theo hướng tích cực?",
    "pa": [
     "Quá trình giáo dục có tính phức tạp",
@@ -1426,13 +1548,15 @@
     "Quá trình giáo dục có tính cụ thể",
     "Quá trình giáo dục gắn bó chặt chẽ với quá trình dạy học"
    ],
-   "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Quá trình giáo dục có tính phức tạp vì học sinh chịu ảnh hưởng đồng thời của nhiều yếu tố tích cực và tiêu cực, tự giác và tự phát từ gia đình, nhà trường, xã hội; vì vậy cần tổ chức và phối hợp mọi tác động theo hướng tích cực. Tính lâu dài đòi hỏi sự kiên trì, còn tính cụ thể đòi hỏi hiểu rõ từng đối tượng và tình huống.",
+   "deXuat": false,
+   "mucGoc": "3.1.2",
+   "ghiChuSua": "Sửa đáp án từ 2 sang 0: Do quá trình giáo dục chịu tác động phức tạp, đan xen nhiều chiều nên cần tổ chức, phối hợp tất cả các tác động theo hướng tích cực (đáp án gốc bị tráo với câu stt 103)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đặc điểm nào của quá trình giáo dục đòi hỏi nhà giáo dục phải hiểu rõ từng đối tượng giáo dục, từng tình huống giáo dục?",
    "pa": [
     "Quá trình giáo dục có tính phức tạp",
@@ -1440,13 +1564,15 @@
     "Quá trình giáo dục có tính cụ thể",
     "Quá trình giáo dục có tính biện chứng"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Quá trình giáo dục có tính cụ thể vì luôn diễn ra đối với từng con người cụ thể (có đặc điểm tâm sinh lý, hoàn cảnh riêng) trong những tình huống, thời điểm nhất định, đòi hỏi nhà giáo dục phải nắm vững từng đối tượng và tình huống để tác động phù hợp. Tính phức tạp, lâu dài và biện chứng đề cập đến những khía cạnh khác của quá trình giáo dục.",
+   "deXuat": false,
+   "mucGoc": "3.1.2",
+   "ghiChuSua": "Sửa đáp án từ 0 sang 2: Yêu cầu hiểu rõ từng đối tượng và từng tình huống cụ thể được rút ra từ đặc điểm tính cụ thể của quá trình giáo dục (đáp án gốc bị tráo với câu stt 102)."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là đặc điểm nào của quá trình giáo dục: quá trình giáo dục luôn vận động và phát triển không ngừng và luôn có sự xuất hiện và giải quyết các mâu thuẫn?",
    "pa": [
     "Quá trình giáo dục có tính phức tạp",
@@ -1455,12 +1581,13 @@
     "Quá trình giáo dục có tính biện chứng"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Quá trình giáo dục luôn vận động, phát triển không ngừng, trong đó các mâu thuẫn liên tục xuất hiện và được giải quyết. Đây là biểu hiện của tính biện chứng. Tính phức tạp nói về nhiều tác động đan xen, tính lâu dài nói về thời gian, tính cụ thể nói về từng đối tượng, tình huống.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Mâu thuẫn nào là mâu thuẫn cơ bản của quá trình giáo dục?",
    "pa": [
     "Mâu thuẫn giữa, mục đích, nhiệm vụ giáo dục đã được nâng cao với nội dung giáo dục chưa đổi mới.",
@@ -1469,12 +1596,13 @@
     "Mâu thuẫn giữa sự tác động của nhà giáo dục và sự tiếp nhận của người được giáo dục"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mâu thuẫn cơ bản của quá trình giáo dục là mâu thuẫn giữa yêu cầu giáo dục ngày càng cao với trình độ và khả năng tự giáo dục còn hạn chế của người được giáo dục. Giải quyết mâu thuẫn này tạo ra động lực chủ yếu của quá trình giáo dục. Các mâu thuẫn ở A, C, D là mâu thuẫn giữa các thành tố, không phải mâu thuẫn cơ bản.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong quá trình giáo dục, khâu tổ chức và điều khiển học sinh nắm vững tri thức về các chuẩn mực xã hội tác động chủ yếu đến phương diện nào của đời sống tâm lý con người ?",
    "pa": [
     "Ý thức",
@@ -1483,12 +1611,13 @@
     "Thái độ"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Khâu tổ chức cho học sinh nắm vững tri thức về chuẩn mực xã hội nhằm giúp các em hiểu đúng các chuẩn mực, tức là tác động chủ yếu đến ý thức. Tình cảm, thái độ (C, D) được hình thành ở khâu tiếp theo, còn thói quen hành vi (B) được hình thành qua luyện tập, tổ chức hoạt động.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Tiêu chí quan trọng nhất để đánh giá nhân cách, để phân biệt nhân cách này với nhân cách khác là:",
    "pa": [
     "Ý thức đạo đức",
@@ -1497,12 +1626,13 @@
     "Tất cả các tiêu chí trên"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hành vi đạo đức là biểu hiện bên ngoài, khách quan của ý thức và tình cảm đạo đức, nên là tiêu chí quan trọng nhất để đánh giá và phân biệt nhân cách. Người có ý thức đúng chưa chắc đã hành động đúng, vì vậy phải nhìn vào hành vi.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Quá trình vận động ý chí và tự ý thức được biểu hiện ra thành hành động để tự hoàn thiện mình được gọi là:",
    "pa": [
     "Giáo dục",
@@ -1511,12 +1641,13 @@
     "Bao gồm cả a, b, c"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tự giáo dục là quá trình con người tự giác, chủ động vận động ý chí và tự ý thức, biểu hiện thành hành động để tự hoàn thiện mình. Giáo dục và giáo dục lại là tác động từ phía nhà giáo dục.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nhà giáo dục nào đã gặt hái được nhiều thành công trong lĩnh vực giáo dục lại",
    "pa": [
     "K.Ð Usinxki",
@@ -1525,12 +1656,13 @@
     "N.K Crúpxkaia"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "A.X. Macarencô (1888–1939) nổi tiếng với thành công trong giáo dục lại trẻ vị thành niên phạm pháp tại các trại lao động, đúc kết trong tác phẩm \"Bài ca sư phạm\". Usinxki, Xukhômlinxki và Crúpxkaia nổi tiếng ở các lĩnh vực khác.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Ai là người đã đề ra nguyên tắc giáo dục trong tập thể và bằng tập thể?",
    "pa": [
     "Usinxki",
@@ -1539,12 +1671,13 @@
     "Xukhômlisky"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Macarencô là người đề ra nguyên tắc giáo dục trong tập thể và bằng tập thể: tập thể vừa là môi trường, vừa là phương tiện giáo dục cá nhân. Đây là tư tưởng nổi bật nhất của ông.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Cách phân loại phương pháp giáo dục phổ biến hiện nay là phân loại dựa trên CƠ SỞ:",
    "pa": [
     "Lý thuyết về hoạt động.",
@@ -1552,13 +1685,14 @@
     "Quy luật phát triển tâm lý - ý thức - hành vi.",
     "Lý thuyết về hoạt động và lô gíc của quá trình giáo dục"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 3,
+   "giaiThich": "Ba nhóm phương pháp giáo dục được dùng phổ biến hiện nay gồm: nhóm hình thành ý thức cá nhân, nhóm tổ chức hoạt động và hình thành kinh nghiệm ứng xử, nhóm kích thích và điều chỉnh hành vi. Cách phân loại này dựa đồng thời trên lý thuyết hoạt động và lôgíc của quá trình giáo dục (nhận thức → tình cảm, thái độ → hành vi, thói quen). Chọn riêng A thì thiếu vế lôgíc của quá trình giáo dục.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đây là phương pháp giáo dục gì: Nhà giáo dục dùng lý lẽ, lập luận để giải thích, làm rõ một vấn đề đạo đức nào đó để giúp cho học sinh có những hiểu biết đúng đắn và chính xác về chúng?",
    "pa": [
     "Đàm thoại",
@@ -1567,12 +1701,13 @@
     "Nêu gương"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giảng giải là phương pháp nhà giáo dục dùng lý lẽ, lập luận để giải thích, làm rõ một vấn đề đạo đức, giúp học sinh hiểu đúng và chính xác. Đàm thoại dùng hỏi – đáp, kể chuyện dùng câu chuyện có tình tiết, nêu gương dùng tấm gương cụ thể.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Điều quan trọng nhất mà giáo viên phải nắm được khi lựa chọn các phương pháp giáo dục là:",
    "pa": [
     "Tác dụng, các ưu điểm và hạn chế của từng phương pháp giáo dục.",
@@ -1581,12 +1716,14 @@
     "Sự phù hợp giữa phương pháp giáo dục với đối tượng giáo dục."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hiệu quả của phương pháp giáo dục phụ thuộc trước hết vào sự phù hợp với đối tượng giáo dục (lứa tuổi, đặc điểm tâm lý, hoàn cảnh). Hiểu ưu nhược điểm của phương pháp, mục tiêu và nội dung là cần thiết nhưng cuối cùng đều phải quy về việc chọn phương pháp hợp với người học.",
+   "deXuat": false,
+   "mucGoc": "BS.4",
+   "ghiChuSua": "Đáp án theo tài liệu gốc; phương án A cũng hay được chọn, nên xem lại."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Phương pháp tập thói quen phù hợp với:",
    "pa": [
     "Giáo dục thể chất.",
@@ -1594,13 +1731,15 @@
     "Giáo dục lao động.",
     "Giáo dục giới tính."
    ],
-   "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Phương pháp tập thói quen là tổ chức cho học sinh lặp đi lặp lại những hành động nhất định để biến thành thói quen. Phương pháp này đặc biệt phù hợp với giáo dục thể chất (thói quen vệ sinh, rèn luyện thân thể, nề nếp sinh hoạt).",
+   "deXuat": false,
+   "mucGoc": "BS.4",
+   "ghiChuSua": "Tài liệu gốc chọn B (thẩm mỹ). Tôi chọn A vì thói quen hành vi gắn trực tiếp với rèn luyện thể chất, nề nếp; nên xem lại."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Phương pháp nào dưới đây đòi hỏi phải đưa ra mẫu hành vi cho người được giáo dục thực hiện:",
    "pa": [
     "Phương pháp tập thói quen.",
@@ -1608,13 +1747,15 @@
     "Phương pháp nêu cầu sư phạm..",
     "Cả ba phương pháp trên."
    ],
-   "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Phương pháp tập thói quen đòi hỏi nhà giáo dục đưa ra mẫu hành vi cụ thể (làm mẫu, chỉ dẫn từng bước) để học sinh thực hiện và lặp lại. Giao việc chỉ giao nhiệm vụ để học sinh tự tổ chức thực hiện, nêu yêu cầu sư phạm chỉ đề ra yêu cầu.",
+   "deXuat": false,
+   "mucGoc": "BS.4",
+   "ghiChuSua": "Tài liệu gốc chọn B (giao việc). Tôi chọn A vì chỉ tập thói quen mới bắt buộc có mẫu hành vi; nên xem lại."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Để làm rõ các khái niệm, quan điểm, các hiện tượng đạo đức phức tạp, thì phương pháp giáo dục tốt nhất là:",
    "pa": [
     "Đàm thoại",
@@ -1623,12 +1764,13 @@
     "Nêu gương"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Với những khái niệm, quan điểm, hiện tượng đạo đức phức tạp, giảng giải là phương pháp tốt nhất vì nhà giáo dục dùng lập luận chặt chẽ để phân tích, làm rõ bản chất. Đàm thoại, kể chuyện, nêu gương phù hợp hơn với nội dung gần gũi, cụ thể.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong các nhóm phương pháp giáo dục sau đây, nhóm nào có tác dụng trực tiếp hình thành hành vi mới cho học sinh?",
    "pa": [
     "Nhóm phương pháp hình thành ý thức cá nhân.",
@@ -1636,13 +1778,15 @@
     "Nhóm phương pháp kích thích và điều chỉnh hành vi",
     "Nhóm phương pháp kiểm tra đánh giá."
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Nhóm phương pháp tổ chức hoạt động (luyện tập, tập thói quen, giao việc, tạo tình huống) trực tiếp hình thành hành vi và thói quen mới cho học sinh. Nhóm hình thành ý thức tác động đến nhận thức, nhóm kích thích và điều chỉnh hành vi (khen thưởng, trách phạt, thi đua) củng cố hoặc ngăn chặn hành vi đã có.",
+   "deXuat": false,
+   "mucGoc": "BS.4",
+   "ghiChuSua": "Tài liệu gốc chọn A (nhóm hình thành ý thức). Tôi sửa thành B vì câu hỏi hỏi về \"trực tiếp hình thành hành vi\"."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Theo kinh nghiệm của Macarencô cái gì dưới đây không thể là đối tượng của trách phạt:",
    "pa": [
     "Cá nhân học sinh.",
@@ -1651,12 +1795,13 @@
     "Tập thể học sinh."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo kinh nghiệm của Macarencô, không trách phạt cả tập thể, vì trách phạt tập thể dễ làm tổn thương những thành viên tốt và làm suy yếu tập thể, vốn là phương tiện giáo dục chính. Đối tượng trách phạt là cá nhân hoặc nhóm cụ thể có lỗi.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong các nội dung công tác sau đây của người giáo viên chủ nhiệm lớp, nội dung nào quan trọng hơn cả?",
    "pa": [
     "Nghiên cứu, nắm vững đường lối quan điểm, lý luận giáo dục để vận dụng vào công tác chủ nhiệm lớp.",
@@ -1664,13 +1809,14 @@
     "Nắm vững chức năng, nhiệm vụ của các tổ chức nhà trường",
     "Nắm vững đặc điểm tâm sinh lý của từng học sinh"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 3,
+   "giaiThich": "Trong công tác chủ nhiệm, nắm vững đặc điểm tâm sinh lý của từng học sinh là khâu tiên quyết, là cơ sở trực tiếp để lập kế hoạch và cá biệt hóa các biện pháp giáo dục. Nắm vững đường lối, lý luận giáo dục (A) là nền tảng chung của mọi giáo viên chứ không phải nội dung đặc thù quan trọng nhất của công tác chủ nhiệm.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Chức năng quan trọng nhất của tập thể học sinh là gì?",
    "pa": [
     "Chức năng tổ chức",
@@ -1678,13 +1824,15 @@
     "Chức năng giáo dục",
     "Chức năng chia sẻ"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Tập thể học sinh có ba chức năng: tổ chức, giáo dục và kích thích. Chức năng giáo dục là quan trọng nhất, vì mục đích cuối cùng của việc xây dựng tập thể là giáo dục từng cá nhân trong tập thể và bằng tập thể.",
+   "deXuat": false,
+   "mucGoc": "BS.4",
+   "ghiChuSua": "Tài liệu gốc chọn A (chức năng tổ chức). Tôi sửa thành C; nên xem lại theo giáo trình lớp bạn."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Ở giai đoạn phát triển nào của tập thể học sinh, giáo viên cần phải dựa vào các thành viên tích cực để tác động có hiệu quả đến các thành viên khác trong tập ?",
    "pa": [
     "Giai đoạn 1",
@@ -1693,12 +1841,13 @@
     "Ở tất cả các giai đoạn trên."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Ở giai đoạn 2 (tập thể phát triển), tập thể đã phân hóa thành nhóm tích cực, nhóm thụ động và nhóm chậm tiến, cá biệt. Giáo viên cần dựa vào nhóm tích cực làm hạt nhân để tác động đến các thành viên khác. Câu tương ứng trong bộ 1.277 câu cũng mô tả giai đoạn này như vậy.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Yếu tố nào của tập thể học sinh có tác dụng nhất trong việc điều chỉnh hành vi cá nhân?",
    "pa": [
     "Mục đích của tập thể.",
@@ -1706,13 +1855,15 @@
     "Hoạt động của tập thể.",
     "Kỷ luật của tập thể."
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Dư luận tập thể lành mạnh là sức mạnh tinh thần to lớn, có tác dụng điều chỉnh hành vi cá nhân mạnh mẽ nhất: khen ngợi cái tốt, phê phán cái xấu. Kỷ luật là quy định bên ngoài, còn dư luận tác động trực tiếp đến ý thức và hành vi từng người.",
+   "deXuat": false,
+   "mucGoc": "BS.4",
+   "ghiChuSua": "Tài liệu gốc chọn D (kỷ luật). Tôi sửa thành B; nên xem lại."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Ðang giảng bài trên lớp, có một nhóm học sinh làm mất trật tự, bạn sẽ chọn cách xử sự nào trong các cách sau đây:",
    "pa": [
     "Gọi đích danh những học sinh làm mất trật tự để phê bình.",
@@ -1721,12 +1872,13 @@
     "Lờ đi như không thấy gì."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Đặt câu hỏi và yêu cầu một em trong nhóm trả lời giúp kéo nhóm học sinh trở lại bài học một cách khéo léo, không làm gián đoạn giờ học và không gây căng thẳng. Phê bình đích danh hay bắt đứng dậy dễ gây phản ứng, còn lờ đi thì không giải quyết được vấn đề.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Do sơ suất một giáo viên đã dạy sai kiến thức cơ bản. Học sinh phát hiện ra và hỏi lại cô giáo. Lúc đó, cô mới nhận ra sự nhầm lẫn của mình. Nếu rơi vào tình huống như cô giáo trên, bạn sẽ chọn cách giải quyết nào trong các cách sau đây:",
    "pa": [
     "Tìm cách chống chế cho sự sai sót của mình",
@@ -1734,13 +1886,15 @@
     "Tỏ thái độ không hài lòng đối với em học sinh đã phát hiện ra sai sót của mình",
     "Khen em học sinh đã phát hiện ra sai sót và đề nghị em học sinh đó chính xác hóa kiến thức vừa trình bày."
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Khi phát hiện mình dạy sai, giáo viên nên thẳng thắn xin lỗi và chính xác hóa lại kiến thức cho cả lớp. Việc này vừa đảm bảo tính khoa học, vừa là tấm gương trung thực cho học sinh. Có thể cảm ơn, khen em học sinh, nhưng giáo viên phải tự kiểm chứng và kết luận kiến thức. Chống chế hay tỏ thái độ không hài lòng đều phản giáo dục.",
+   "deXuat": false,
+   "mucGoc": "BS.4",
+   "ghiChuSua": "Đáp án trong bộ 151 câu gốc là D (khen học sinh và mời em chính xác hóa kiến thức). Nếu đề thi bám đúng bộ 151 câu thì cần nhớ đáp án gốc này."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Trong lúc trả bài kiểm tra, một học sinh vừa nhận được bài làm của mình đã vò nát và ném ngay xuống lớp. Nếu bạn là giáo viên, khi trông thấy việc làm của em học sinh nọ, bạn sẽ chọn cách xử sự nào trong các cách sau đây:",
    "pa": [
     "Đề nghị em học sinh đó viết bản tự kiểm điểm về hành vi của mình.",
@@ -1749,25 +1903,29 @@
     "Tìm hiểu xem taị sao khi nhận được bài làm của mình, em học sinh đó lại làm như vậy để có biện pháp giáo dục thích hợp."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tìm hiểu nguyên nhân hành vi trước khi xử lý giúp giáo viên có biện pháp giáo dục đúng: có thể em thất vọng vì điểm kém, có thể thấy bị chấm không công bằng. Phê bình ngay, bắt viết kiểm điểm hay báo giáo viên chủ nhiệm mà chưa hiểu nguyên nhân dễ làm tình hình căng thẳng hơn.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Ở giai đoạn phát triển nào của tập thể, giáo viên chủ nhiệm lớp chỉ đóng vai trò là người chỉ đạo, định hướng cho học sinh hoạt động?",
    "pa": [
-    "Giai đoạn 1 b, Giai đoạn 3",
+    "Giai đoạn 1",
+    "Giai đoạn 3",
     "Giai đoạn 2",
     "Tất cả các giai đoạn."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Ở giai đoạn 3 (tập thể phát triển vững mạnh), tập thể đã có tổ chức chặt chẽ, kỷ luật tự giác và dư luận lành mạnh, đội ngũ cán bộ tự quản tự điều hành được. Giáo viên chủ nhiệm chỉ còn đóng vai trò chỉ đạo, định hướng. Ở giai đoạn 1, giáo viên phải trực tiếp tổ chức, đề ra yêu cầu.",
+   "deXuat": false,
+   "mucGoc": "BS.4",
+   "ghiChuSua": "Phương án gốc bị dính (\"Giai đoạn 1 b, Giai đoạn 3\"); tôi đã tách lại thành 4 phương án."
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Cô Hồng dạy sử lớp 12N đang say sưa giảng bài bỗng cuối lớp có tiếng huýt sáo. Cô dừng lại một chút không nói gì, chỉ cau mày. Bài giảng lại được tiếp tục. Năm phút sau tiếng huýt sáo lại xuất hiện. Nếu là cô Hồng, bạn sẽ chọn cách xử sự nào dưới đây :",
    "pa": [
     "Lờ đi như không nghe thấy tiếng huýt sáo",
@@ -1776,12 +1934,13 @@
     "Dừng bài giảng để chấn chỉnh hiện tượng vô kỉ luật trong giờ học"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tiếp tục giảng bài và chú ý quan sát giúp giáo viên giữ mạch bài giảng, đồng thời phát hiện em học sinh để xử lý riêng sau giờ, không biến giờ học thành buổi \"truy tìm thủ phạm\". Lờ đi thì hiện tượng dễ tái diễn, còn dừng bài hay bắt cả lớp tìm người thì làm gián đoạn và căng thẳng giờ học.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Lớp 10B được cô X, dạy môn Anh văn. Một học kì trôi qua mà cả lớp hầu như không nắm được văn phạm tiếng Anh. Lo lắng vì Anh văn là môn thi tốt nghiệp THPT, cả lớp đã làm đơn và nhờ cô chủ nhiệm gửi lên trường, đề nghị nhà trường cho đổi giáo viên anh văn khác. Nếu bạn là giáo viên chủ nhiệm của lớp 10 B, bạn sẽ chọn cách xử sự nào dưới đây :",
    "pa": [
     "Gửi đơn đề nghị của lớp lên nhà trường",
@@ -1790,12 +1949,13 @@
     "Nhắc nhở học sinh xem lại tinh thần, thái độ học tập của bản thân đối với môn Anh văn"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo viên chủ nhiệm là cầu nối giữa học sinh và giáo viên bộ môn. Cách tế nhị, hợp lý nhất là gặp cô X để trao đổi về những băn khoăn của học sinh, cùng tìm cách điều chỉnh. Gửi đơn đổi giáo viên ngay sẽ làm tổn thương đồng nghiệp, còn gạt đi ý kiến học sinh là không lắng nghe các em.",
+   "deXuat": false,
+   "mucGoc": "BS.4"
   },
   {
    "muc": "BS.4",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Ở lớp bạn làm công tác chủ nhiệm, có nhiều học sinh khi gặp thầy cô giáo không chào. trước hiện tượng đó, bạn sẽ chọn cách xử sự napf trong các cách xử sự sau đây?",
    "pa": [
     "Tìm hiểu nguyên nhân tại sao các em khi gặp thầy, cô giáo lại không chào để có hướng khắc phục.",
@@ -1805,7 +1965,8 @@
    ],
    "dung": 0,
    "giaiThich": "Giáo viên chủ nhiệm cần tìm hiểu nguyên nhân trước khi tác động, theo yêu cầu cá biệt hóa và tôn trọng nhân cách học sinh. Có thể các em chưa biết thầy cô, ngại hoặc chưa được nhắc. Biết nguyên nhân thì mới chọn được biện pháp phù hợp. Nhắc nhở (B) hay nói về truyền thống (D) chỉ là biện pháp đi sau. Tỏ thái độ không hài lòng (C) mang tính áp đặt, không giải quyết gốc rễ.",
-   "deXuat": false
+   "deXuat": false,
+   "mucGoc": "BS.4"
   }
  ]
 }

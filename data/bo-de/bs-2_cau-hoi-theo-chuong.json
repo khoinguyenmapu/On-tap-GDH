@@ -5,7 +5,7 @@
  "cau": [
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu KHÔNG PHẢI là nhiệm vụ của nhà giáo được quy định trong Luật Giáo dục (2019)?",
    "pa": [
     "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo;…",
@@ -14,12 +14,13 @@
     "Tôn trọng, đối xử công bằng với người học;…"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều 69 Luật Giáo dục 2019 (mục 1.1.3), nguyên văn quy định là \"Gương mẫu thực hiện nghĩa vụ công dân, điều lệ nhà trường, quy tắc ứng xử của nhà giáo\", không phải \"nghĩa vụ pháp lý\". Ba phương án A, C, D đều đúng nguyên văn nhiệm vụ của nhà giáo trong Luật Giáo dục 2019.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Hãy hoàn thành câu nói sau của Cố Thủ tướng Phạm Văn Đồng: “Nghề dạy học là một nghề _____ bậc nhất trong các nghề _____...”",
    "pa": [
     "Sáng tạo",
@@ -28,12 +29,13 @@
     "Trân quý"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo tài liệu Chương 1 (mục 1.1.2), câu nói nguyên văn của cố Thủ tướng Phạm Văn Đồng là: \"Nghề dạy học là một nghề sáng tạo bậc nhất trong các nghề sáng tạo...\". Các từ ở phương án B, C, D không đúng nguyên văn câu trích.",
+   "deXuat": false,
+   "mucGoc": "1.1.2"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Điền vào chỗ trống trong câu sau: “Giáo dục xã hội chủ nghĩa góp phần làm cho cấu trúc xã hội trở nên thuần nhất hơn bằng cách xóa bỏ sự _______...”",
    "pa": [
     "phân chia giai cấp",
@@ -42,12 +44,13 @@
     "phân chia sắc tộc"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo trình Chương 2 (tr. 37) ghi nguyên văn: \"Giáo dục xã hội chủ nghĩa góp phần làm cho cấu trúc xã hội trở nên thuần nhất hơn bằng cách xóa bỏ sự phân chia giai cấp và làm cho các tầng lớp xích lại gần nhau\". Các phương án B, C, D đều thay sai cụm từ gốc.",
+   "deXuat": false,
+   "mucGoc": "2.2.1"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Điều vào chỗ trống trong câu sau: “Nền giáo dục xã hội chủ nghĩa của Việt Nam là nền dân chủ mang tính _______, tính _______ sâu sắc.”",
    "pa": [
     "dân tộc – dân chủ",
@@ -56,12 +59,13 @@
     "dân chủ - nhân đạo"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo trình Chương 2 (tr. 33, mục Tính giai cấp) ghi nguyên văn: \"Nền giáo dục xã hội chủ nghĩa của Việt Nam là nền giáo dục mang tính dân chủ, tính nhân đạo sâu sắc\". Các phương án A, B, C đều thay sai một trong hai từ khóa của đoạn trích.",
+   "deXuat": false,
+   "mucGoc": "2.1.1"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Cấu trúc của “Tài” gồm:",
    "pa": [
     "Khả năng – Năng lực - Tài năng – Thiên tài",
@@ -70,12 +74,13 @@
     "Năng khiếu – Năng lực - Tài lực – Thiên tài"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo trình Chương 2 (tr. 51) nêu rõ: \"Tài có cấu trúc gồm 4 tầng: khiếu (còn gọi là năng khiếu) – năng lực – tài năng – thiên tài\". Các phương án A, B, D lần lượt thay sai thành \"khả năng\", \"thiên bẩm\" và \"tài lực\".",
+   "deXuat": false,
+   "mucGoc": "2.3.1"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Điều này sau đây KHÔNG là một đặc trưng chung của hoạt động giáo dục?",
    "pa": [
     "Tuân theo những quy luật khách quan.",
@@ -84,12 +89,13 @@
     "Là một dạng vận động và phát triển liên tục, kế tiếp của các trạng thái."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 44–45), \"có sự tương tác và phối hợp chặt chẽ, thống nhất giữa hoạt động của nhà giáo dục và hoạt động của người được giáo dục\" là đặc trưng chủ yếu, riêng biệt của hoạt động giáo dục chứ không phải đặc trưng chung. Ba phương án A, B, D đều nằm trong 5 đặc trưng chung nêu ở tr. 44.",
+   "deXuat": false,
+   "mucGoc": "2.1"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Hãy chọn từ đúng để mô tả mối quan hệ giữa giáo dục trung học phổ thông với việc đào tạo, phát triển nguồn nhân lực ở các trình độ cao hơn?",
    "pa": [
     "Bước đệm",
@@ -98,12 +104,13 @@
     "Keo dính"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo tài liệu Chương 3 (mục 3.2.1), giáo dục trung học phổ thông được ví có vai trò \"bản lề\" giữa giáo dục cơ bản với việc đào tạo, phát triển nguồn nhân lực ở các trình độ cao hơn (đại học, giáo dục nghề nghiệp). Các từ \"bước đệm\", \"xúc tác\", \"keo dính\" không phải thuật ngữ dùng trong tài liệu.",
+   "deXuat": false,
+   "mucGoc": "3.2.1"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Hệ thống môn học bắt buộc, môn học lựa chọn theo định hướng nghề nghiệp được quy định trong văn bản nào?",
    "pa": [
     "Kế hoạch giáo dục phổ thông",
@@ -112,12 +119,13 @@
     "Đề cương giáo dục phổ thông"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo tài liệu Chương 3 (mục 3.2.2), Kế hoạch giáo dục phổ thông là văn bản quy định cụ thể hệ thống các môn học bắt buộc, môn học lựa chọn theo định hướng nghề nghiệp, hoạt động giáo dục và thời lượng thực hiện. Các phương án B, C mang nghĩa khái quát rộng hơn, còn D không phải văn bản pháp quy của ngành.",
+   "deXuat": false,
+   "mucGoc": "3.2.2"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Theo Thông tư số 32/2018/TT-BGDĐT (2018), Chương trình giáo dục phổ thông hướng tới việc giúp học sinh vận dụng thực tiễn và xây dựng quá trình nào ở học sinh?",
    "pa": [
     "Tự học suốt đời",
@@ -126,12 +134,13 @@
     "Tự học có định hướng"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Thông tư 32/2018/TT-BGDĐT (mục 3.2.1), Chương trình giáo dục phổ thông 2018 hướng tới giúp học sinh vận dụng kiến thức vào thực tiễn và hình thành năng lực, thói quen \"tự học suốt đời\". Các cụm từ ở B, C, D không phải cách diễn đạt của Thông tư 32/2018.",
+   "deXuat": false,
+   "mucGoc": "3.2.1"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Số lượng thành viên trong Hội đồng trường dao động trong khoảng nào sau đây",
    "pa": [
     "Từ 8-13 người",
@@ -140,12 +149,13 @@
     "Từ 9-14 người"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều lệ trường phổ thông (mục 3.2.5), Hội đồng trường có số lượng thành viên là số lẻ từ 9 đến 13 người (hoặc tùy quy mô nhưng khung chuẩn nêu trong tài liệu là 9–13 người). Các khoảng ở A, C, D không khớp quy định.",
+   "deXuat": false,
+   "mucGoc": "3.2.5"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu KHÔNG PHẢI là một trong các thành phần của Hội đồng trường phổ thông?",
    "pa": [
     "Đại diện các tổ chuyên môn",
@@ -154,12 +164,13 @@
     "Đại diện công đoàn"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều lệ trường phổ thông (mục 3.2.5), Hội đồng trường gồm đại diện cấp ủy, ban giám hiệu, công đoàn, Đoàn/Đội, các tổ chuyên môn, tổ văn phòng và ban đại diện cha mẹ học sinh (A, B, D). Đại diện cơ quan hành chính địa phương (C) không nằm trong thành phần cơ cấu của Hội đồng trường phổ thông công lập.",
+   "deXuat": false,
+   "mucGoc": "3.2.5"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu KHÔNG PHẢI là một thành tố của hoạt động giáo dục?",
    "pa": [
     "Mục đích giáo dục",
@@ -168,12 +179,13 @@
     "Kết quả giáo dục"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 45–46), hoạt động giáo dục gồm các thành tố: chủ thể giáo dục, đối tượng giáo dục, mục đích giáo dục, nội dung giáo dục, hình thức – phương pháp – phương tiện giáo dục và kết quả giáo dục (trong môi trường, điều kiện bên trong và bên ngoài). \"Tiêu chí giáo dục\" (C) không phải là một thành tố của hoạt động giáo dục.",
+   "deXuat": false,
+   "mucGoc": "2.1"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu là một trong những hình thức tổ chức Hoạt động giáo dục cụ thể ở nhà trường phổ thông?",
    "pa": [
     "Dự giờ tổ chuyên môn",
@@ -182,12 +194,13 @@
     "Đưa ra câu hỏi gợi mở"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 3.2.3 và 5.3.1, \"đóng vai\" là một hình thức/phương thức tổ chức hoạt động giáo dục cụ thể giúp học sinh trải nghiệm và giải quyết tình huống. Dự giờ (A) và hỗ trợ giảng dạy (B) là sinh hoạt chuyên môn của giáo viên, còn đặt câu hỏi gợi mở (D) là thao tác kĩ thuật trong phương pháp đàm thoại.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Có bao nhiêu bước tổ chức trong tiến trình tổ chức cho học sinh hợp tác trong nhóm?",
    "pa": [
     "3",
@@ -196,12 +209,13 @@
     "4"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo tài liệu (mục 3.2.3), tiến trình tổ chức phương pháp hợp tác trong nhóm gồm 3 bước: (1) tổ chức nhóm học tập, (2) tổ chức hoạt động hợp tác trong nhóm, và (3) tổ chức trình bày và đánh giá kết quả. Các con số 5, 2, 4 đều không đúng.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Lớp 12A4 đang ôn thi để chuẩn bị cho kỳ thi tốt nghiệp và xét tuyển cao đẳng, đại học. Tuy nhiên, thầy G là giáo viên bộ môn Toán của lớp gần đây không thường xuyên lên lớp do buồn chuyện gia đình khiến cho học sinh hoang mang và lo lắng vì chỉ còn 2 tháng nữa là kỳ thi sẽ đến. Thấy thế, cô H là GVCN đã chủ động liên hệ thầy G để hỏi rõ nguyên nhân và động viên thầy cố gắng để cùng cô hỗ trợ ôn thi cho tập thể lớp. Điều nào sau đây KHÔNG THỂ HIỆN rõ nhất vai trò của cô H?",
    "pa": [
     "Phối hợp với các lực lượng giáo dục trong nhà trường.",
@@ -210,12 +224,13 @@
     "Bảo vệ lợi ích chính đáng của người học"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong tình huống này, hành động của cô H thể hiện rõ chức năng cầu nối của giáo viên chủ nhiệm (mục 4.1.1): phối hợp giáo viên bộ môn (A), biết thuyết phục và giữ quan hệ đồng nghiệp tốt đẹp (B) để bảo vệ quyền lợi học tập chính đáng của học sinh (D). Phương án C (xây dựng tinh thần trách nhiệm với công việc nói chung) không phải là vai trò đặc trưng thể hiện rõ nhất ở hành động phối hợp này.",
+   "deXuat": false,
+   "mucGoc": "4.1.1"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Ý nào sau đây thể hiện nhiệm vụ của một giáo viên chủ nhiệm THCS và THPT?",
    "pa": [
     "Tham gia công tác cán bộ ở cơ sở địa phương.",
@@ -223,13 +238,15 @@
     "Tăng cường hoạt động quản lí về tài chính đối với lớp học.",
     "Duy trì sĩ số lớp ở bất kỳ mức độ nào."
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Theo Điều lệ trường THCS và THPT (2020) (mục 4.1.2), giáo viên chủ nhiệm có nhiệm vụ chịu trách nhiệm về chất lượng, hiệu quả giáo dục. Phương án A sai vì giáo viên tham gia công tác \"phổ cập giáo dục THCS\" ở địa phương chứ không phải \"công tác cán bộ\"; C và D không phải nhiệm vụ theo quy định.",
+   "deXuat": false,
+   "mucGoc": "4.1.2",
+   "ghiChuSua": "Đáp án gốc ghi 0 (Tham gia công tác cán bộ ở cơ sở địa phương) là sai từ khóa so với Điều lệ trường THCS và THPT 2020 (phải là công tác phổ cập giáo dục); đáp án đúng là chỉ số 1 (Chịu trách nhiệm về chất lượng, hiệu quả giáo dục và đào tạo)."
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu là một trong các tổ chức, đoàn thể gắn liền với giáo viên tại nhà trường phổ thông?",
    "pa": [
     "Bộ phận tham vấn học đường",
@@ -238,12 +255,13 @@
     "Đội Thiếu niên Tiền phong Hồ Chí Minh"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong trường phổ thông (mục 3.2.5 và 4.2.6), Công đoàn là tổ chức đoàn thể đại diện, bảo vệ quyền lợi và gắn liền trực tiếp với đội ngũ giáo viên, nhân viên nhà trường. Bộ phận tham vấn (A) phục vụ học sinh, còn Đoàn (C) và Đội (D) là tổ chức chính trị – xã hội của thanh thiếu niên, học sinh.",
+   "deXuat": false,
+   "mucGoc": "4.2.6"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Học sinh khi tham gia Hoạt động trải nghiệm có thể:",
    "pa": [
     "tạo dựng mối quan hệ xã hội",
@@ -252,12 +270,13 @@
     "xây dựng niềm tin cho bản thân"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo tài liệu Chương 5 (mục 5.1), thông qua hoạt động trải nghiệm, học sinh tự khám phá năng lực, giá trị bản thân và từ đó xây dựng niềm tin cho bản thân trước các tình huống thực tiễn. Các phương án A, B, C nêu những khía cạnh hẹp hơn hoặc thiên về thao tác kỹ thuật đơn lẻ.",
+   "deXuat": false,
+   "mucGoc": "5.1"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Hoạt động trải nghiệm, hướng nghiệp được tổ chức trong tiết sinh hoạt lớp bên cạnh hoạt động nào sau đây?",
    "pa": [
     "Tổ chức đóng góp ý kiến",
@@ -266,12 +285,13 @@
     "Thực hiện tham gia vui chơi"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 5.3.2, tiết Sinh hoạt lớp gồm 2 phần chính: phần 1 là nội dung mang tính hành chính của lớp học (sơ kết, tổng kết hoạt động tuần, khen ngợi, nhắc nhở, triển khai kế hoạch) và phần 2 là hoạt động trải nghiệm, hướng nghiệp theo chủ đề. Các phương án A, C, D không phải tên phần nội dung chính thức của tiết sinh hoạt lớp.",
+   "deXuat": false,
+   "mucGoc": "5.3.2"
   },
   {
    "muc": "BS.2",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Công cụ đánh giá kết quả hoạt động trải nghiệm, hướng nghiệp nào sau đây KHÔNG THUỘC phương pháp quan sát?",
    "pa": [
     "Các phương tiện minh chứng",
@@ -280,8 +300,9 @@
     "Thang đo"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo mục 5.4.3, phương pháp quan sát sử dụng 3 loại công cụ: phiếu ghi chép sự kiện thường nhật (B), bảng kiểm (C) và thang đo (D). \"Các phương tiện minh chứng\" (A) thuộc phương pháp đánh giá hồ sơ hoạt động trải nghiệm của học sinh.",
+   "deXuat": false,
+   "mucGoc": "5.4.3"
   }
  ]
 }

@@ -5,7 +5,7 @@
  "cau": [
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Hiện tượng giáo dục xuất hiện trong xã hội loài người là nhờ và do yếu tố nào trong các yếu tố nào dưới đây?",
    "pa": [
     "Do con người có ý thức.",
@@ -15,12 +15,13 @@
     "Do cả 4 yếu tố trên."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục xuất hiện trong xã hội loài người nhờ con người có ý thức, ngôn ngữ, tư duy và đặc biệt là lao động. Trong lao động nảy sinh nhu cầu truyền lại kinh nghiệm cho thế hệ sau, và ý thức, ngôn ngữ, tư duy là điều kiện để việc truyền thụ đó diễn ra.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nêu đầy đủ các yếu tố tạo thành quá trình sư phạm.",
    "pa": [
     "Khách thể, chủ thể giáo dục.",
@@ -30,12 +31,13 @@
     "Cả a,b,c,d."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Quá trình sư phạm là một hệ thống gồm nhiều thành tố: chủ thể và khách thể giáo dục, mục đích, nội dung, phương pháp, hình thức tổ chức và kết quả giáo dục. Thiếu một thành tố thì quá trình không trọn vẹn, nên chọn \"Cả a, b, c, d\".",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo dục – với tư cách là một hiện tượng xã hội – là:",
    "pa": [
     "Hoạt động của thế hệ đi trước truyền lại cho thế hệ đi sau những kinh nghiệm về lao động sản xuất và sinh hoạt cộng đồng.",
@@ -44,12 +46,13 @@
     "Tất cả các hoạt động trên."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục là hoạt động hai mặt: thế hệ đi trước truyền lại kinh nghiệm và thế hệ sau tiếp thu kinh nghiệm đó. Phương án A chỉ có mặt truyền thụ, B chỉ có mặt tiếp thu, nên C là đầy đủ nhất.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nhờ được giáo dục mà cá thể trở thành:",
    "pa": [
     "Con người.",
@@ -58,12 +61,13 @@
     "Người lớn tuổi."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Con người sinh ra là một cá thể sinh học. Nhờ được giáo dục, lĩnh hội kinh nghiệm xã hội, cá thể trở thành nhân cách, tức là một con người có ý thức, phẩm chất và năng lực xã hội.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo dục làm cho:",
    "pa": [
     "Nhu cầu và năng lực của con người ngày càng phong phú và đa dạng.",
@@ -72,12 +76,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục làm phong phú nhu cầu và năng lực, phát triển nhân cách ngày càng hoàn thiện, đồng thời tăng sức mạnh tinh thần và thể chất của con người. Cả ba ý đều đúng.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Giáo dục là điều kiện không thể thiếu được để duy trì và phát triển đời sốngcủa con người, của xã hội loài người vì:",
    "pa": [
     "Giáo dục tái sản xuất những nhu cầu và năng lực của con người.",
@@ -86,12 +91,13 @@
     "Giáo dục tái sản xuất các hoạt động sống khác của xã hội."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục tái sản xuất những nhân cách, sức lao động phù hợp với yêu cầu xã hội. Nhờ vậy đời sống xã hội được duy trì và phát triển qua các thế hệ. Đây là lý do cốt lõi khiến giáo dục không thể thiếu.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Ở đâu có con người, ở đó có giáo dục vì:",
    "pa": [
     "Giáo dục là một hoạt động có mục đích của con người.",
@@ -101,12 +107,13 @@
     "Cả a, b, c."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Ở đâu có con người, ở đó có giáo dục vì giáo dục là hoạt động có mục đích, có ý thức của con người và là chức năng đặc trưng của xã hội loài người. Phương án D chỉ là hệ quả, nên đáp án tổng hợp a, b, c là đúng.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Giáo dục là một hiện tượng phổ biến của xã hội loài người vì:",
    "pa": [
     "GD là phương thức để tái sản xuất sức lao động xã hội.",
@@ -115,12 +122,13 @@
     "GD là phương thức để tái sản xuất những hoạt động sống của xã hội."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục là hiện tượng phổ biến vì nó là chức năng đặc trưng của xã hội loài người: xã hội nào, thời đại nào cũng cần truyền lại kinh nghiệm cho thế hệ sau. Các phương án còn lại nói về vai trò tái sản xuất của giáo dục.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "GD là một tất yếu và không bao giờ mất đi (vĩnh hằng) vì:",
    "pa": [
     "GD ra đời sau sự ra đời của xã hội.",
@@ -129,12 +137,13 @@
     "Cả a, b, c."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục tồn tại vĩnh hằng vì nó là nhân tố tái sản xuất xã hội: chừng nào xã hội còn tồn tại thì còn cần giáo dục để duy trì và phát triển. Phương án A sai vì giáo dục ra đời cùng với xã hội loài người chứ không phải sau.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Mèo dạy con bắt chuột là một hiện tượng:",
    "pa": [
     "Bản năng.",
@@ -142,48 +151,52 @@
     "Bắt chước."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mèo dạy con bắt chuột là hành vi bản năng, được di truyền theo loài và không có ý thức, mục đích xã hội. Giáo dục là hiện tượng chỉ có ở xã hội loài người.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Trong thế giới động vật có hiện tượng GD không?",
    "pa": [
     "Có.",
     "Không."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong thế giới động vật không có hiện tượng giáo dục, chỉ có những hành vi bản năng, bắt chước. Giáo dục đòi hỏi ý thức, ngôn ngữ và mục đích xã hội, chỉ có ở con người.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Quá trình sư phạm có phải là hiện tưọng GD không?",
    "pa": [
     "Có.",
     "Không."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Quá trình sư phạm là hiện tượng giáo dục được tổ chức có mục đích, có kế hoạch trong nhà trường. Nó là một dạng đặc biệt, có tổ chức cao của hiện tượng giáo dục nói chung.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Mọi hiện tượng GD đều là đối tượng nghiên cứu của GDH:",
    "pa": [
     "Đúng.",
     "Sai."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Sai. Giáo dục học không nghiên cứu mọi hiện tượng giáo dục tự phát, mà nghiên cứu quá trình giáo dục có mục đích, có tổ chức (quá trình sư phạm) nhằm hình thành nhân cách.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Những hiện tượng GD nào dưới đây là đối tượng nghiện cứu của GDH:",
    "pa": [
     "Các hiện tượng GD diễn ra ở các cung thiếu nhi.",
@@ -192,12 +205,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Các hiện tượng giáo dục có tổ chức, có mục đích ở trường học, cung thiếu nhi, câu lạc bộ văn hóa đều là đối tượng nghiên cứu của giáo dục học, vì đều là quá trình giáo dục được tổ chức.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Qúa tình sư phạm là sự thống nhất của hai quá trình bộ phận, đó là:",
    "pa": [
     "Quá trình dạy và quá trình học.",
@@ -206,12 +220,13 @@
     "Quá trình truyền thụ kinh nghiệm xã hội và quá trình tiếp thu kinh nghiệm xã hội."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Quá trình sư phạm tổng thể (giáo dục theo nghĩa rộng) là sự thống nhất của hai quá trình bộ phận: quá trình dạy học và quá trình giáo dục (theo nghĩa hẹp).",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Chức năng trội của quá trình DH là:",
    "pa": [
     "Võ trang cho người học những tri thức về tự nhiên, xã hội và tư duy.",
@@ -219,12 +234,13 @@
     "Hình thành những kỹ năng, kỹ xảo nhận thức hoạt động."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Chức năng trội của quá trình dạy học là trau dồi học vấn, bao gồm tri thức, kỹ năng, kỹ xảo và phát triển trí tuệ. Phương án A và C chỉ là từng bộ phận của học vấn.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Chức năng trội của quá trình GD (nghĩa hẹp) là:",
    "pa": [
     "Xây dựng hệ thống niềm tin, lý tưởng, động cơ, thái độ, tính cách, thói quen.",
@@ -232,12 +248,13 @@
     "Cả a, b."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Chức năng trội của quá trình giáo dục (nghĩa hẹp) là hình thành niềm tin, lý tưởng, động cơ, thái độ, tính cách, thói quen, tức là các phẩm chất thế giới quan, chính trị, đạo đức, thẩm mỹ. Hai phương án A và B diễn đạt hai mặt bổ sung cho nhau, nên chọn C.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Người sinh viên vừa phải học tri thức, vừa phải rèn luyện đạo đức vì:",
    "pa": [
     "Quá trình đào tạo ở đại học bao gồm cả quá trình dạy học và quá trình GD.",
@@ -246,12 +263,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Sinh viên phải học tri thức và rèn đạo đức vì quá trình đào tạo đại học gồm cả dạy học và giáo dục, xã hội đòi hỏi con người có cả tài và đức, và mục tiêu đào tạo là hình thành nhân cách toàn diện.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Quá trình dạy học là sự thống nhất biện chứng của quá trình giảng dạy và quá trình học tập. Vì vậy, trong quá tình dạy học, người học đóng vai trò:",
    "pa": [
     "Chủ thể của quá trình dạy học.",
@@ -259,12 +277,13 @@
     "Vừa là chủ thể, vừa là khách thể của quá trình dạy học."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong dạy học, người học vừa là khách thể chịu tác động của người dạy, vừa là chủ thể tích cực, tự giác lĩnh hội tri thức. Đó là sự thống nhất biện chứng giữa dạy và học.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nhiệm vụ nghiên cứu của GDH là:",
    "pa": [
     "Nghiên cứu bản chất, cấu trúc và những tính quy luật của quá trình GD.",
@@ -274,12 +293,13 @@
     "Cả a, b, c, d."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục học nghiên cứu bản chất, cấu trúc, quy luật của quá trình giáo dục, đặc điểm của quá trình đó với các khách thể và thể chế khác nhau, đồng thời xác định nhiệm vụ, nội dung, phương pháp, phương tiện, hình thức tổ chức. Cả bốn ý đều đúng.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Các quá trình hoạt động nhằm tạo ra cơ sở khoa học của thế giới quan, lý tưởng đạo đức, thái độ thẩm mỹ, đối với hiện thực của con người, kể cả việc phát triển nâng cao thể lực là:",
    "pa": [
     "Quá trình gd thể chất.",
@@ -289,25 +309,27 @@
     "Cả a, b, c, d."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Quá trình tạo ra cơ sở thế giới quan, lý tưởng đạo đức, thái độ thẩm mỹ và phát triển thể lực là quá trình giáo dục theo nghĩa hẹp, bao gồm nhiều mặt giáo dục. Các phương án A, B, C chỉ là từng mặt riêng lẻ.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong quá trình dạy học, vai trò chủ đạo của người giáo viên thể hiện ở chỗ:",
    "pa": [
     "Định hướng việc truyền thụ tri thức, kỹ năng, kỹ xảo đến người học một cách hợp lý, khoa học.",
     "Tổ chức việc truyền thụ tri thức, kỹ năng, kỹ xảo đến người học một cách hợp lý, khoa học.",
     "Cả a và b."
    ],
-   "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Vai trò chủ đạo của giáo viên trong dạy học thể hiện ở cả hai mặt: định hướng (xác định mục tiêu, nội dung, con đường lĩnh hội) và tổ chức, điều khiển hoạt động học của học sinh một cách hợp lý, khoa học. Đề đã tách thành hai vế và có phương án tổng hợp, nên chọn C.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong quá trình dạy học, vai trò chủ thể của người học thể hiện ở chỗ:",
    "pa": [
     "Người học tiếp thu một cách có ý thức hệ thống kiến thức, kỹ năng và kỹ xảo hoạt động.",
@@ -316,12 +338,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Vai trò chủ thể của người học thể hiện ở việc tiếp thu có ý thức, độc lập, sáng tạo hệ thống tri thức, kỹ năng, kỹ xảo và hình thành năng lực, thái độ học tập đúng đắn. Cả ba ý đều đúng.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Vai trò chủ động, tích cực,năng động của người học trong quá trình học tập có ý nghĩa quyết định đối với:",
    "pa": [
     "Sự lĩnh hội kiến thức.",
@@ -330,12 +353,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tính chủ động, tích cực của người học có ý nghĩa quyết định đến việc lĩnh hội kiến thức, phát triển trí tuệ và hoàn thiện nhân cách. Ngoại lực chỉ phát huy tác dụng qua hoạt động tích cực của bản thân người học.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Phân ngành của GDH nghiên cứu về bản chất và những quy luật của quá trình sư phạm toàn vẹn, về mục đích và nội dung của quá trình đó, để từ đó tạo ra các ngành GDH khác đi sâu vào những vấn đề cụ thể, là:",
    "pa": [
     "Lý luận dạy học.",
@@ -345,12 +369,13 @@
     "Lý luận về các phương pháp giảng dạy bộ môn."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục học đại cương nghiên cứu bản chất, quy luật của quá trình sư phạm toàn vẹn, mục đích và nội dung của nó, làm cơ sở cho các ngành giáo dục học chuyên sâu như lý luận dạy học, lý luận giáo dục, quản lý trường học, phương pháp giảng dạy bộ môn.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "GDH đại cương có nhiệm vụ nghiên cứu:",
    "pa": [
     "Quá trình dạy học với tư cách là một quá trình sư phạm bộ phận, một phương tiện để trau dồi học vấn, phát triển năng lục trí tuệ và GD phẩm chất nhân cách.",
@@ -359,12 +384,13 @@
     "Xác định quy luật của việc giảng dạy và học tập từng môn học để từ đó xây dựng nội dung, phương pháp, phương tiện, hình thức tổ chức dạy và học bộ môn cho phù hợp."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục học đại cương nghiên cứu các vấn đề lý luận chung, phương pháp luận và phương pháp nghiên cứu của giáo dục học. Phương án A thuộc lý luận dạy học, C thuộc lý luận giáo dục, D thuộc phương pháp giảng dạy bộ môn.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Việc học môn GDH đại cương có ý nghĩa như thế nào đối với sinh viên đại học?",
    "pa": [
     "Giúp sinh viên hình thành được kỹ năng tổ chức học tập hợp lý.",
@@ -373,12 +399,13 @@
     "Góp phần hình thành ở sinh viên những phẩm chất và năng lực trí tuệ cơ bản ở giai đoạn đại cương."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Học giáo dục học đại cương góp phần hình thành ở sinh viên những phẩm chất và năng lực trí tuệ cơ bản ở giai đoạn đại cương, làm nền tảng cho việc học các môn nghiệp vụ sư phạm. Các phương án còn lại chỉ là những tác dụng hẹp.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Sự phát triển cá nhân thường bao gồm những mặt nào?",
    "pa": [
     "Sự tăng trưởng về chiều cao, sự biến đổi các quá trình nhận thức, sự tham gia tích cực, tự giác, vào các mặt khác nhau của đời sống xã hội.",
@@ -386,12 +413,13 @@
     "Sự hoàn thiện các giác quan, sự biến đổi cơ bản của các quá trình tình cảm, ý chí, nhu cầu, nếp sống, thói quen, sự thay đổi trong việc ứng xử với mọi nguời xung quanh."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Sự phát triển cá nhân bao gồm ba mặt: thể chất, tâm lý và xã hội. Phương án A và C chỉ liệt kê một số biểu hiện cụ thể của các mặt này.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Sự phát triển cá nhân là:",
    "pa": [
     "Quá trình biến đổi về lượng trong mỗi con người.",
@@ -399,12 +427,13 @@
     "Quá trình biến đổi về lượng dẫn đến quá trình thay đổi về chất."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Sự phát triển cá nhân là quá trình biến đổi về lượng dẫn đến những thay đổi về chất, theo quy luật lượng – chất của phép biện chứng.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Để có được nhân cách của con người lao động sáng tạo, năng động, có kỷ luật, có kỹ thuật, có đầy đủ phẩm chất tốt đẹp của con người Việt Nam truyền thống, ngay từ khi còn ngồi trên ghế nhà trường, người sinh viên đại học phải học tập và tu dưỡng như thế nào?",
    "pa": [
     "Người sinh viên phải là chủ thể có ý thức trong mọi hoạt động của nhà trường.",
@@ -413,12 +442,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Để có nhân cách người lao động sáng tạo, năng động, sinh viên phải là chủ thể có ý thức, tích cực tham gia các hoạt động học tập, lao động, giao lưu và chủ động tu dưỡng bản thân. Cả ba ý đều cần thiết.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Sự hình thành và phát triển cá nhân chịu tác động của các yếu tố nào?",
    "pa": [
     "Bẩn sinh, di truyền.",
@@ -428,12 +458,13 @@
     "Cả 4 yếu tố trên."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Sự hình thành và phát triển cá nhân chịu tác động của bốn yếu tố: bẩm sinh – di truyền (tiền đề), môi trường (điều kiện), giáo dục (chủ đạo) và hoạt động cá nhân (quyết định trực tiếp).",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Những đặc điểm nào của cha mẹ được di truyền cho thế hệ sau?",
    "pa": [
     "Những đặc điểm về giải phẫu sinh lý và đặc điểm hoạt động của hệ thần kinh.",
@@ -442,12 +473,13 @@
     "Cả a, b, c."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Cái được di truyền là đặc điểm giải phẫu sinh lý và đặc điểm hoạt động của hệ thần kinh (tư chất). Phẩm chất trí tuệ và nhân cách không di truyền mà được hình thành qua giáo dục, hoạt động.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong điều kiện nào dưới đây thì con người sẽ trở thành tài năng trong một lĩnh vực nào đó?",
    "pa": [
     "Có những tư chất bẩn sinh di truyền thuận lợi.",
@@ -456,12 +488,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Muốn trở thành tài năng, con người cần tư chất thuận lợi, điều kiện xã hội thuận lợi và hoạt động cá nhân tích cực. Thiếu một yếu tố thì khó trở thành tài năng.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong những điều kiện dưới đây, thì điều kiện nào là điều kiện cần thiết để cá nhân trở thành tài năng trong một lĩnh vực nào đó?",
    "pa": [
     "Có điều kiện học tập thuận lợi.",
@@ -470,12 +503,13 @@
     "Có sự hoạt động tích cực, tự giác của cá nhân."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Điều kiện cần (tiền đề) để trở thành tài năng là có tư chất, năng khiếu thuận lợi. Học tập, gia đình, hoạt động là những điều kiện đủ giúp tiền đề đó phát triển thành tài năng.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Môi trường xã hội bao gồm:",
    "pa": [
     "Các quan hệ xã hội trong một xã hội nhất định.",
@@ -484,12 +518,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Môi trường xã hội bao gồm các quan hệ xã hội, nền văn hóa vật chất và tinh thần, cùng các thiết chế xã hội trong một xã hội nhất định.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Nói “GD có vai trò chủ đạo đối với sự phát triển nhân cách”, điều đó có nghĩa là:",
    "pa": [
     "GD vạch ra mục đích, phương hướng cho nhân cách phát triển.",
@@ -498,12 +533,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục giữ vai trò chủ đạo vì nó vạch ra mục đích, phương hướng phát triển nhân cách, tổ chức hướng dẫn sự phát triển theo mục đích đó, đồng thời điều chỉnh, can thiệp đến các yếu tố khác. Giáo trình chương 2 (tr. 38–40) trình bày đủ các ý này.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "GD có khả năng phát huy những nhân tố thuận lợi của bẩm sinh di truyền nhằm đảm bảo cho sự phát triển con người ngày càng hoàn hảo hơn. Điều đó thể hiện ở chỗ:",
    "pa": [
     "GD phát hiện và bồi dưỡng năng khiếu sẵn có ở con ngưòi.",
@@ -511,12 +547,13 @@
     "Cả a và b."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo dục phát hiện và bồi dưỡng năng khiếu sẵn có, giúp tư chất di truyền thuận lợi phát triển thành năng lực. Giáo dục không tạo ra năng khiếu từ con số không.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "GD có khả năng hạn chế những ảnh hưởng không thuận lợi của bẩm sinh di truyền nhằm đảm bảo cho sự phát triển con người ngày càng hoàn hảo hơn. Điều đó thể hiện ở chỗ:",
    "pa": [
     "Dạy học cho những trẻ em bị mù.",
@@ -526,27 +563,30 @@
     "Cả a, b, c, d."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Dạy học cho trẻ khiếm thị, khiếm thính, câm hoặc thiểu năng trí tuệ là những biểu hiện của việc giáo dục hạn chế ảnh hưởng không thuận lợi của di truyền (giáo trình tr. 39–40), giúp trẻ phát triển tốt nhất có thể.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Hệ thống tiền đề bên trong dựa trên những tư chất bẩm sinh di truyền được phát triển trong đời sống cá thể, cho con người năng lực giải quyết với chất lượng cao những yêu cầu đặt ra, là:",
    "pa": [
     "Tài năng.",
     "Thiên tài.",
     "Năng lực",
     "Tư chất",
-    "Thông minh. f. Năng khiếu."
+    "Thông minh.",
+    "Năng khiếu."
    ],
-   "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 5,
+   "giaiThich": "Năng khiếu là hệ thống tiền đề bên trong dựa trên tư chất bẩm sinh – di truyền, được phát triển trong đời sống cá thể, cho con người năng lực giải quyết những yêu cầu đặt ra với chất lượng cao. Theo giáo trình (tr. 51), khiếu (năng khiếu) là tầng đầu tiên trong cấu trúc của tài.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Những đặc điểm của cuộc cách mạng khoa học công nghệ trong thời đại ngày nay đã ảnh hưởng đến các lĩnh vực nào của đời sống xã hội?",
    "pa": [
     "Ảnh hưởng sâu sắc, toàn diện đến lĩnh vực kinh tế xã hội.",
@@ -555,12 +595,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Cách mạng khoa học công nghệ ảnh hưởng sâu sắc đến kinh tế – xã hội, chất lượng giáo dục đào tạo và quá trình hình thành nhân cách của con người, đặc biệt là thế hệ trẻ.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Mặt tích cực của cơ chế thị trường là:",
    "pa": [
     "Phát huy cao độ tính năng động, sáng tạo của con người.",
@@ -570,12 +611,13 @@
     "Cả a, b, c, d."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Cơ chế thị trường phát huy tính năng động, sáng tạo, thúc đẩy ứng dụng tiến bộ khoa học kỹ thuật, đặt ra yêu cầu khách quan và tạo điều kiện để thế hệ trẻ hình thành nhân cách phù hợp. Cả bốn ý đều là mặt tích cực.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Các nước phát triển trên thế giới đều khẳng định tác dụng to lớn của giáo dục đối với xã hội vì:",
    "pa": [
     "GD là phương thức tái sản xuất các hoạt động sống của xã hội.",
@@ -584,12 +626,13 @@
     "GD là phương thức tái sản xuất sức lao động xã hội."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Các nước khẳng định tác dụng to lớn của giáo dục vì giáo dục thực hiện các chức năng xã hội cơ bản: kinh tế – sản xuất, chính trị – xã hội, tư tưởng – văn hóa (giáo trình tr. 34–37). Các phương án còn lại chỉ là những khía cạnh hẹp.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Khoá họp lần thứ 27 của tổ chức UNESCO (1993) đã khẳng định vai trò của GD là:",
    "pa": [
     "Phát triển tiềm năng của con người.",
@@ -598,12 +641,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Khóa họp 27 của UNESCO (1993) khẳng định giáo dục là để phát triển tiềm năng con người, là điều kiện tiên quyết để thực hiện nhân quyền và là điều kiện để hợp tác trí tuệ, bình đẳng, tôn trọng lẫn nhau.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Những điều kiện mới để phát triển GD là:",
    "pa": [
     "Tăng cường đầu tư GD.",
@@ -612,12 +656,13 @@
     "Cả a, b, c, d."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Những điều kiện mới để phát triển giáo dục là tăng cường đầu tư, từng bước xã hội hóa và từng bước dân chủ hóa giáo dục.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Mục đích GD là:",
    "pa": [
     "Kiểu mẫu nhân cách con người mới cần GD đào tạo.",
@@ -625,12 +670,13 @@
     "Cả a, b."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mục đích giáo dục là mô hình (kiểu mẫu) nhân cách con người mà xã hội cần giáo dục đào tạo, phản ánh các yêu cầu, phẩm chất của con người thời đại (giáo trình tr. 48). Hai ý A và B bổ sung cho nhau.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Mô hình nhân cách con người mà mỗi thời đại cần GD đào tạo được phản ánh tập trung ở:",
    "pa": [
     "Mục đích GD.",
@@ -639,12 +685,13 @@
     "Phương pháp GD."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mô hình nhân cách con người mà mỗi thời đại cần đào tạo được phản ánh tập trung ở mục đích giáo dục (giáo trình tr. 46, 48). Mục tiêu giáo dục là sự cụ thể hóa mục đích ở từng cấp học.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Chuẩn mực cụ thể của một cấp học, bậc học, ở một giai đoạn GD đào tạo là:",
    "pa": [
     "Mục đích GD.",
@@ -653,12 +700,13 @@
     "Phương pháp GD."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mục tiêu giáo dục là chuẩn mực cụ thể của một cấp học, bậc học, ngành học ở một giai đoạn nhất định. Đây là cấp độ vi mô của mục đích giáo dục (giáo trình tr. 48).",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Biểu hiện của con người phát triển toàn diện là:",
    "pa": [
     "Nhân cách được phát triển đầy đủ về các mặt cấu trúc xã hội, phong phú trong quan hệ và trong hoạt động xã hội.",
@@ -668,12 +716,13 @@
     "Cả a, b, c, d."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Con người phát triển toàn diện biểu hiện ở nhân cách phát triển đầy đủ, có nhu cầu và năng lực phong phú, phát triển hài hòa thể chất và tâm hồn, phát huy mọi khả năng, cá tính. Cả bốn ý đều đúng.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Thời gian để hình thành và phát triển con người toàn diện phải là:",
    "pa": [
     "Cả đời người.",
@@ -682,12 +731,13 @@
     "Lâu dài và phát triển dần theo sự phát triển của xã hội."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hình thành con người toàn diện là quá trình lâu dài, phát triển dần theo sự phát triển của xã hội. Mỗi thời đại có mô hình con người toàn diện ở mức độ khác nhau.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Tính giai cấp của GD thể hiện tập trung nhất ở:",
    "pa": [
     "Mục đích GD.",
@@ -696,12 +746,13 @@
     "Hình thức tổ chức GD."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tính giai cấp của giáo dục thể hiện tập trung nhất ở mục đích giáo dục: giáo dục đào tạo con người phục vụ cho ai, vì lợi ích của giai cấp nào. Nội dung, phương pháp, hình thức đều xuất phát từ mục đích.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đối tượng của GD là:",
    "pa": [
     "Con người.",
@@ -710,12 +761,14 @@
     "Sản phẩm GD."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Đối tượng của giáo dục (đối tượng tác động) là con người. Quá trình giáo dục, hoạt động giáo dục là đối tượng nghiên cứu của giáo dục học, còn sản phẩm là kết quả giáo dục.",
+   "deXuat": false,
+   "mucGoc": "BS.5",
+   "ghiChuSua": "Lưu ý: câu này hỏi \"đối tượng của giáo dục\" (con người), khác với \"đối tượng nghiên cứu của giáo dục học\" (hoạt động/quá trình giáo dục)."
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Mục đích GD do:",
    "pa": [
     "Các nhà GD định ra.",
@@ -724,12 +777,13 @@
     "Yêu cầu khách quan của xã hội và yêu cầu phát triển cá nhân của người GD quy định."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mục đích giáo dục không do ý muốn chủ quan của ai định ra, mà do yêu cầu khách quan của xã hội và yêu cầu phát triển của cá nhân người được giáo dục quy định.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Mục tiêu GD là:",
    "pa": [
     "Sự cụ thể hoá mục đích GD vào trong các hoạt động GD.",
@@ -738,12 +792,13 @@
     "Tất cả những điều nói trên đều không đúng."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mục tiêu giáo dục là sự cụ thể hóa mục đích giáo dục vào các cấp học, ngành học (giáo trình tr. 48: cấp độ vi mô thể hiện ở từng bậc học, cấp học, ngành học).",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Phân chia giai đoạn phát triển của con người là để:",
    "pa": [
     "Đoán trước xu thế phát triển tâm lý con người.",
@@ -752,12 +807,13 @@
     "Cả a, b, c."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Phân chia các giai đoạn phát triển của con người nhằm xác định mục đích, nội dung, phương pháp giáo dục phù hợp với từng độ tuổi. Đây là ý nghĩa giáo dục học chính của việc phân chia lứa tuổi.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đổi mới GD nước ta hiện nay là:",
    "pa": [
     "Đổi mới cách hiểu về vị trí, vai trò của GD.",
@@ -766,12 +822,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Đổi mới giáo dục nước ta hiện nay là đổi mới toàn diện: cách hiểu về vị trí, vai trò của giáo dục; mục tiêu, nội dung, phương pháp; và công tác đào tạo giáo viên, cán bộ quản lý.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nhiệm vụ GD là:",
    "pa": [
     "Chăm sóc, nuôi dạy thế hệ trẻ từ lọt lòng đến tuổi trưởng thành.",
@@ -780,12 +837,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Nhiệm vụ giáo dục gồm chăm sóc, nuôi dạy thế hệ trẻ từ lọt lòng đến trưởng thành, phổ cập giáo dục, nâng cao dân trí và chuẩn bị, đào tạo nghề cho thế hệ trẻ, người lao động.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Phải chăm sóc, nuôi dạy thế hệ trẻ từ lọt lòng đến tuổi trưởng thành vì:",
    "pa": [
     "Lứa tuổi ấu thơ đang chứa đựng những mầm mống của tính cách con người tương lai.",
@@ -794,12 +852,13 @@
     "Đây là lứa tuổi đặt nền móng cho sự phát triển nhân cách sau này."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Lứa tuổi ấu thơ chứa đựng mầm mống tính cách, năng khiếu và tiềm lực phát triển của con người tương lai, vì vậy đây là lứa tuổi đặt nền móng cho toàn bộ sự phát triển nhân cách sau này. D là ý khái quát nhất.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Con đường GD là:",
    "pa": [
     "Những hình thức tổ chức GD.",
@@ -807,12 +866,13 @@
     "Cách thức tổ chức hoạt động GD dựa trên những hoạt động cụ thể."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Con đường giáo dục là cách thức tổ chức hoạt động giáo dục dựa trên những hoạt động cụ thể (dạy học, lao động, hoạt động xã hội, tự giáo dục…). Phương án A và B chỉ nói đến hình thức hoặc nói chung chung.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Việc chăm sóc, nuôi dạy thế hệ trẻ từ lọt lòng đến tuổi trưởng thành được thể hiện cụ thể ở những mặt nào?",
    "pa": [
     "Phải quan tâm đến những học sinh có năng khiếu đặc biệt.",
@@ -821,12 +881,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Chăm sóc, nuôi dạy thế hệ trẻ thể hiện ở việc quan tâm học sinh năng khiếu, học sinh khuyết tật, chậm phát triển và làm cho mọi trẻ được học đầy đủ, chuẩn bị tốt vào nghề nghiệp.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Phải thực hiện phổ cập GD, nâng cao dân trí vì:",
    "pa": [
     "Nhu cầu phát triển của nhân dân cao.",
@@ -835,27 +896,30 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Phải phổ cập giáo dục, nâng cao dân trí vì nhu cầu học tập của nhân dân cao, truyền thống hiếu học của dân tộc và yêu cầu của công cuộc xây dựng đất nước.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nội dung GD gồm những mặt nào?",
    "pa": [
     "GD trí tuệ.",
     "GD thẩm mỹ.",
     "GD thể chất.",
     "GD đạo đức.",
-    "GD lao động. f. Cả a, b, c, d, e."
+    "GD lao động.",
+    "Cả a, b, c, d, e."
    ],
-   "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 5,
+   "giaiThich": "Nội dung giáo dục toàn diện gồm năm mặt: trí dục, đạo đức, thẩm mỹ, thể chất và lao động.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Dạy học là hoạt động đặc trưng của nhà trường, là con đường cơ bản nhất để thực hiện các nhiệm vụ và nội dung GD trong nhà trường vì:",
    "pa": [
     "Dạy học là con đường thuận lợi nhất giúp người học trong khoảng thời gian ngắn nhất có thể nắm vững một khối lượng tri thức và hệ thống kỹ năng, kỹ xảo cần thiết.",
@@ -864,12 +928,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Dạy học là con đường cơ bản nhất vì giúp người học nắm vững nhanh nhất hệ thống tri thức, kỹ năng; phát triển năng lực trí tuệ, tư duy sáng tạo; và hình thành thế giới quan khoa học, phẩm chất đạo đức.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong nhà trường, hoạt động GD có vai trò quan trọng trong việc hình thành và phát triển nhân cách người học vì:",
    "pa": [
     "Hoạt động GD là hoạt động có tổ chức, có kế hoạch, có chương trình, có nội dung, phương tiện, phương pháp.",
@@ -878,12 +943,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hoạt động giáo dục có vai trò quan trọng vì đây là hoạt động có tổ chức, có kế hoạch, có nội dung, phương pháp; là hoạt động giao lưu đặc biệt; và được thể hiện trên mọi lĩnh vực hoạt động của nhà trường.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong nhà trường hiện đại, hoạt động nghiên cứu khoa học của sinh viên là một con đường quan trọng để thực hiện các nhiệm vụ và nội dung GD vì:",
    "pa": [
     "Hoạt động nghiên cứu của người học có tác dụng phát huy tính tích cực, nâng cao tính độc lập, sáng tạo của người học.",
@@ -892,12 +958,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Nghiên cứu khoa học phát huy tính tích cực, độc lập, sáng tạo, hình thành kỹ năng tự học, tự nghiên cứu và chuẩn bị cho người học thích ứng với sự đổi mới không ngừng của tri thức, thực tiễn.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Chiến lược phát triển GD có liên quan trực tiếp đến:",
    "pa": [
     "Chiến lược con người.",
@@ -905,13 +972,15 @@
     "Chiến lược phát triển kinh tế - xã hội.",
     "Chiến lược phát triển khoa học – kỹ thuật."
    ],
-   "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Giáo dục tác động trực tiếp vào con người. Theo giáo trình (tr. 52), phát triển con người vừa là mục tiêu, vừa là động lực của sự phát triển xã hội, nên chiến lược phát triển giáo dục gắn trực tiếp nhất với chiến lược con người, rồi qua đó phục vụ phát triển kinh tế – xã hội. Đáp án này thống nhất với câu cùng nội dung ở bộ 151 câu.",
+   "deXuat": false,
+   "mucGoc": "BS.5",
+   "ghiChuSua": "Tài liệu gốc 80 câu chọn C (chiến lược phát triển kinh tế – xã hội). Câu này có hai cách hiểu, đáp án A ở đây được thống nhất theo bộ 151 câu."
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Tự GD là một trong những con đường quan trọng để thực hiện nhiệm vụ và nội dung GD vì:",
    "pa": [
     "Nhờ tự GD mà người học sinh tích cực, tự giác học tập, rèn luyện theo yêu cầu GD của nhà trường, của tập thể và nỗ lực phấn đấu vượt qua mọi trở ngại.",
@@ -919,13 +988,15 @@
     "Nhờ tự GD mà người học trở thành chủ thể tích cực, tự giác của quá trình GD.",
     "Cả a, b, c."
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 3,
+   "giaiThich": "Tự giáo dục quan trọng vì: nhờ đó học sinh tích cực, tự giác học tập, rèn luyện và vượt khó (A); biến yêu cầu khách quan của xã hội thành yêu cầu của bản thân (B); và trở thành chủ thể tích cực, tự giác của quá trình giáo dục (C). Cả ba ý đều đúng, nên chọn D.",
+   "deXuat": false,
+   "mucGoc": "BS.5",
+   "ghiChuSua": "Tài liệu gốc 80 câu chọn A."
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Cơ cấu hệ thống GD quốc dân Việt Nam hiện nay bao gồm những ngành học nào?",
    "pa": [
     "Ngành GD mầm non.",
@@ -935,12 +1006,13 @@
     "Cả a, b, c, d."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Cơ cấu hệ thống giáo dục quốc dân gồm các ngành học: mầm non, phổ thông, chuyên nghiệp và đại học (theo cách phân chia của tài liệu).",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Mục tiêu GD đại học trong giai đoạn hiện nay là gì?",
    "pa": [
     "Đào tạo nhân lực giỏi, cho các thành phần kinh tế, đáp ứng những đòi hỏi mới về chất lượng cho nền kinh tế thị trường.",
@@ -949,12 +1021,13 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Mục tiêu giáo dục đại học giai đoạn hiện nay là đào tạo nhân lực giỏi, bồi dưỡng nhân tài và góp phần nâng cao dân trí, tương ứng ba mục tiêu của giáo dục Việt Nam (giáo trình tr. 49–52).",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Công nghệ GD có tác dụng:",
    "pa": [
     "Nâng cao năng suất của GD.",
@@ -964,12 +1037,13 @@
     "Cả a, b, c."
    ],
    "dung": 4,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Công nghệ giáo dục nâng cao năng suất giáo dục, tạo nền tảng khoa học mới và cho phép cá thể hóa giáo dục. Theo đáp án tài liệu, chọn E (cả a, b, c).",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   },
   {
    "muc": "BS.5",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Khi đánh giá kết quả dạy học cần dựa trên cơ sở nào?",
    "pa": [
     "Cần dựa vào mục tiêu đào tạo.",
@@ -978,8 +1052,9 @@
     "Cả a, b, c."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Đánh giá kết quả dạy học cần dựa vào mục tiêu đào tạo, kết hợp đánh giá định lượng và định tính, đồng thời theo dõi diễn biến của quá trình để điều chỉnh kịp thời.",
+   "deXuat": false,
+   "mucGoc": "BS.5"
   }
  ]
 }

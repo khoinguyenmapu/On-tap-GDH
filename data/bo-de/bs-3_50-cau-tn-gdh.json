@@ -5,7 +5,7 @@
  "cau": [
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "“Tổ chức trò chơi” là một hình thức có thể tổ chức trong hoạt động nào sau đây thuộc Chương trình hoạt động trải nghiệm, hướng nghiệp (2018)?",
    "pa": [
     "Hoạt động thực hành",
@@ -14,12 +14,13 @@
     "Hoạt động đánh giá"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo tài liệu Chương 5 (mục 5.3.1 và 5.6.5), tổ chức trò chơi thường được sử dụng hiệu quả trong pha khởi động/kết nối kinh nghiệm nhằm tạo hứng thú, huy động vốn sống sẵn có của học sinh trước khi đi vào chủ đề. Các pha thực hành (A), khám phá (C) và đánh giá (D) có các hình thức đặc trưng khác.",
+   "deXuat": false,
+   "mucGoc": "5.3.1"
   },
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Mục tiêu đổi mới được Nghị quyết số 88/2013/QH13 ngày 28 tháng 11 năm 2014 quy định có đoạn: “… góp phần chuyển nền giáo dục nặng về _______ sang nền giáo dục phát triển toàn diện…”. Hãy điền vào chỗ trống trong đoạn trích trên.",
    "pa": [
     "Lý thuyết giáo điều",
@@ -28,12 +29,13 @@
     "Truyền thụ kiến thức"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Nghị quyết 88/2014/QH13 của Quốc hội về đổi mới chương trình, sách giáo khoa giáo dục phổ thông nêu rõ mục tiêu \"chuyển nền giáo dục nặng về truyền thụ kiến thức sang nền giáo dục phát triển toàn diện cả về phẩm chất và năng lực\". Các phương án A, B, C đều sai nguyên văn văn bản.",
+   "deXuat": false,
+   "mucGoc": "3.2.1"
   },
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Hội đồng thi đua khen thưởng được thành lập vào thời gian nào ở trường phổ thông?",
    "pa": [
     "Đầu năm học",
@@ -42,12 +44,13 @@
     "Không có thời gian cụ thể"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều lệ trường phổ thông (mục 3.2.5), Hội đồng thi đua khen thưởng được hiệu trưởng thành lập vào đầu mỗi năm học để theo dõi, xét duyệt thi đua, khen thưởng xuyên suốt năm học. Các mốc giữa năm (B), cuối năm (C) hay không cụ thể (D) đều không đúng quy định.",
+   "deXuat": false,
+   "mucGoc": "3.2.5"
   },
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu là chức năng đặc trưng của người giáo viên chủ nhiệm?",
    "pa": [
     "Giáo viên chủ nhiệm là người tổ chức, phối hợp với các lực lượng giáo dục ngoài nhà trường",
@@ -55,13 +58,15 @@
     "Giáo viên chủ nhiệm là cầu nối giữa tập thể học sinh với các lực lượng giáo dục trong nhà trường.",
     "Giáo viên chủ nhiệm là người quản lý – giáo dục toàn diện học sinh một lớp học."
    ],
-   "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Theo tài liệu Chương 4 (mục 4.1.1), trong 4 chức năng của giáo viên chủ nhiệm, chức năng \"cố vấn cho các hoạt động tự quản của tập thể học sinh\" được xác định là chức năng đặc trưng, thể hiện vai trò định hướng, hướng dẫn và hỗ trợ tự quản. Ba phương án A, C, D là ba chức năng còn lại nhưng không phải chức năng đặc trưng.",
+   "deXuat": false,
+   "mucGoc": "4.1.1",
+   "ghiChuSua": "Đáp án gốc ghi 2 (cầu nối...) chưa chính xác; đối chiếu tài liệu mục 4.1.1, chức năng đặc trưng của giáo viên chủ nhiệm là cố vấn cho các hoạt động tự quản của tập thể học sinh (phương án B, chỉ số 1)."
   },
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Theo số liệu thống kê, chất lượng việc làm của Việt Nam hiện nay như thế nào?",
    "pa": [
     "Thấp",
@@ -69,13 +74,15 @@
     "Tương đối ổn định",
     "Chất lượng cao"
    ],
-   "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Giáo trình Chương 2 (tr. 51, mục Mục tiêu đào tạo nhân lực) nêu nguyên văn: \"số liệu thống kê về tỉ lệ lao động đang làm việc đã qua đào tạo cho thấy chất lượng việc làm của Việt Nam còn thấp và không đồng đều giữa các vùng\". Các phương án B, C, D đều trái với nhận định trong giáo trình.",
+   "deXuat": false,
+   "mucGoc": "2.3.1",
+   "ghiChuSua": "Đáp án gốc ghi 2 (Tương đối ổn định) sai hoàn toàn so với giáo trình Chương 2 (tr. 51); giáo trình ghi rõ chất lượng việc làm của Việt Nam còn thấp (phương án A, chỉ số 0)."
   },
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Công cụ đánh giá kết quả hoạt động trải nghiệm, hướng nghiệp nào sau đây thuộc phương pháp trao đổi ý kiến của các bên liên quan?",
    "pa": [
     "Bảng khảo sát",
@@ -84,12 +91,13 @@
     "Phiếu đánh giá theo tiêu chí"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Lưu ý: câu hỏi gốc có lỗi. Theo tài liệu, công cụ của phương pháp trao đổi ý kiến của các bên liên quan gồm phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát và phiếu đánh giá theo tiêu chí. Như vậy A, B, D đều thuộc phương pháp này, đáp án gốc chọn B. Chỉ có hồ sơ học tập (C) là không thuộc, vì nó là công cụ của phương pháp đánh giá hồ sơ. Khi đi thi, nhớ danh sách 5 công cụ ở trên.",
+   "deXuat": false,
+   "mucGoc": "5.4.3"
   },
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Cấp học nào trong giáo dục phổ thông giúp học sinh “có những hiểu biết ban đầu vể kỹ thuật và hướng nghiệp.”",
    "pa": [
     "Đại học",
@@ -98,12 +106,13 @@
     "Tiểu học"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Luật Giáo dục 2019 trích trong giáo trình Chương 2 (tr. 55), mục tiêu giáo dục trung học cơ sở giúp học sinh củng cố kết quả tiểu học, có học vấn phổ thông nền tảng và \"hiểu biết cần thiết tối thiểu về kĩ thuật và hướng nghiệp\" (các tài liệu trước đó diễn đạt là hiểu biết ban đầu về kĩ thuật và hướng nghiệp). Tiểu học (D) hình thành cơ sở ban đầu; THPT (B) hoàn thiện học vấn phổ thông; Đại học (A) không thuộc giáo dục phổ thông.",
+   "deXuat": false,
+   "mucGoc": "2.3.1"
   },
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Điền từ thích hợp vào câu sau: “_________ thực hiện và chịu trách nhiệm trước hiệu trưởng về nhiệm vụ được hiệu trưởng được phân công, cùng với hiệu trưởng chịu trách nhiệm trước cấp trên về phần việc được giao.”",
    "pa": [
     "Phó Hiệu trưởng",
@@ -112,12 +121,13 @@
     "Chủ tịch Hội đồng trường."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều lệ trường phổ thông (mục 3.2.5), Phó Hiệu trưởng là người thực hiện và chịu trách nhiệm trước hiệu trưởng về nhiệm vụ được phân công, đồng thời cùng hiệu trưởng chịu trách nhiệm trước cấp trên về phần việc được giao. Các chức danh ở B, C, D có nhiệm vụ và cơ chế chịu trách nhiệm khác.",
+   "deXuat": false,
+   "mucGoc": "3.2.5"
   },
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Để hình thành và phát triển toàn diện của nhân cách của học sinh, họ cần được rèn luyện thông qua con đường chủ đạo, trọng yếu nào sau đây?",
    "pa": [
     "Giáo dục theo phương thức nhà trường.",
@@ -126,12 +136,13 @@
     "Giáo dục gia đình"
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo giáo trình Chương 2 (tr. 41, 44, 57), giáo dục theo phương thức nhà trường có mục đích, kế hoạch, chương trình khoa học và đội ngũ chuyên nghiệp nên giữ vai trò chủ đạo, trọng yếu nhất trong việc hình thành và phát triển toàn diện nhân cách học sinh. Giáo dục đạo đức (B) chỉ là một mặt nội dung, còn giáo dục gia đình (D) và đời sống (C) giữ vai trò phối hợp.",
+   "deXuat": false,
+   "mucGoc": "2.2.2"
   },
   {
    "muc": "BS.3",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Để trở thành một người quản lí – giáo dục toàn diện cho một lớp học, người giáo viên chủ nhiệm cần phải thực hiện điều gì?",
    "pa": [
     "Trau dồi một trái tim chân thành nhưng thiếu nhiệt huyết.",
@@ -140,8 +151,9 @@
     "Lựa chọn phương pháp quản lí – giáo dục tương thích với mỗi tập thể học si"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo tài liệu Chương 4 (mục 4.1.1), trong chức năng quản lí – giáo dục toàn diện, giáo dục và quản lí là hai mặt thống nhất biện chứng, hỗ trợ lẫn nhau nên giáo viên chủ nhiệm phải đảm bảo tính biện chứng giữa hai hoạt động này. Phương án A (\"thiếu nhiệt huyết\") và C (\"bất định\") sai rõ ràng, còn D bị khuyết câu trong đề gốc.",
+   "deXuat": false,
+   "mucGoc": "4.1.1"
   }
  ]
 }

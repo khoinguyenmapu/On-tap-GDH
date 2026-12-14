@@ -5,7 +5,7 @@
  "cau": [
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu là nhiệm vụ chung của giáo viên theo Luật Giáo dục 2019?",
    "pa": [
     "Tổ chức các hoạt động dạy học, giáo dục theo kế hoạch.",
@@ -14,12 +14,13 @@
     "Phối hợp với các tổ chức để tổ chức hoạt động giáo dục."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều 69 Luật Giáo dục 2019, nhiệm vụ chung của nhà giáo gồm: giáo dục, giảng dạy theo mục tiêu, nguyên lý giáo dục; gương mẫu thực hiện nghĩa vụ công dân, điều lệ nhà trường; giữ gìn phẩm chất, uy tín; tôn trọng, đối xử công bằng với người học; không ngừng học tập, rèn luyện. Các phương án A, C, D là nhiệm vụ cụ thể trong Điều lệ trường.",
+   "deXuat": false,
+   "mucGoc": "BS.6"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Nhiệm vụ nào sau đây không phải là nhiệm vụ chung của giáo viên?",
    "pa": [
     "Giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục.",
@@ -28,12 +29,13 @@
     "Không ngừng học tập, rèn luyện để nâng cao trình độ."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "\"Tham gia tập huấn, bồi dưỡng chuyên môn, nghiệp vụ\" là nhiệm vụ cụ thể trong Điều lệ trường, không nằm trong năm nhiệm vụ chung của nhà giáo ở Điều 69 Luật Giáo dục 2019. Ba phương án còn lại đều là nhiệm vụ chung theo Luật.",
+   "deXuat": false,
+   "mucGoc": "BS.6"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Giáo viên THCS, THPT có nhiệm vụ đặc biệt nào so với giáo viên khác?",
    "pa": [
     "Tổ chức các hoạt động dạy học, giáo dục theo kế hoạch giáo dục của nhà trường và kế hoạch giáo dục của tổ chuyên môn.",
@@ -42,12 +44,13 @@
     "Không ngừng học tập, rèn luyện để nâng cao trình độ."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tổ chức hoạt động dạy học, giáo dục theo kế hoạch giáo dục của nhà trường và của tổ chuyên môn là nhiệm vụ riêng của giáo viên trung học theo Điều lệ trường THCS, THPT. Ba phương án B, C, D là nhiệm vụ chung của mọi nhà giáo.",
+   "deXuat": false,
+   "mucGoc": "BS.6"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đâu là một trong những nhiệm vụ của giáo viên THCS, THPT?",
    "pa": [
     "Tham gia công tác phổ cập giáo dục THCS, THPT ở địa phương.",
@@ -55,25 +58,28 @@
     "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
     "Không ngừng học tập, rèn luyện để nâng cao trình độ."
    ],
-   "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Trong mạch câu 1–4, các phương án B, C, D đều là nhiệm vụ chung của mọi nhà giáo theo Điều 69 Luật Giáo dục 2019. Chỉ có \"tham gia công tác phổ cập giáo dục THCS, THPT ở địa phương\" (A) là nhiệm vụ riêng của giáo viên THCS, THPT theo Điều lệ trường THCS, THPT.",
+   "deXuat": false,
+   "mucGoc": "BS.6",
+   "ghiChuSua": "Tài liệu gốc chọn C. Câu hỏi gốc mơ hồ vì B, C, D cũng là nhiệm vụ của giáo viên THCS, THPT."
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên có được phép đối xử bất công với người học không?",
    "pa": [
     "Có",
     "Không"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Khoản 3 Điều 69 Luật Giáo dục 2019, nhà giáo có nhiệm vụ tôn trọng, đối xử công bằng với người học và bảo vệ các quyền, lợi ích chính đáng của người học. Do đó giáo viên tuyệt đối không được đối xử bất công với người học.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên có trách nhiệm gì đối với việc nâng cao trình độ chuyên môn, nghiệp vụ?",
    "pa": [
     "Không ngừng học tập, rèn luyện để nâng cao trình độ.",
@@ -82,12 +88,13 @@
     "Tùy thuộc vào ý muốn cá nhân."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Khoản 4 Điều 69 Luật Giáo dục 2019, nhà giáo có nhiệm vụ không ngừng học tập, rèn luyện để nâng cao phẩm chất đạo đức, trình độ chính trị, chuyên môn, nghiệp vụ và đổi mới phương pháp giảng dạy. Ba phương án còn lại đều đi ngược lại nghĩa vụ nghề nghiệp bắt buộc này.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên có nhiệm vụ phối hợp với tổ chức nào để tổ chức hoạt động giáo dục?",
    "pa": [
     "Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam.",
@@ -96,12 +103,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều 27 Thông tư 32/2020/TT-BGDĐT (Điều lệ trường THCS, THPT) và nguyên lí giáo dục kết hợp nhà trường – gia đình – xã hội (Chương 2, tr. 57), giáo viên có nhiệm vụ phối hợp với các tổ chức đoàn thể trong trường, gia đình học sinh và chính quyền, tổ chức xã hội tại địa phương. Mỗi phương án riêng lẻ đều chưa đầy đủ.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên có trách nhiệm gì đối với sức khỏe của bản thân?",
    "pa": [
     "Học tập rèn luyện để nâng cao sức khỏe.",
@@ -110,12 +118,13 @@
     "Tùy thuộc vào thể trạng từng người."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều 27 Thông tư 32/2020/TT-BGDĐT, giáo viên có nhiệm vụ học tập, rèn luyện để nâng cao sức khỏe, trình độ chính trị, chuyên môn, nghiệp vụ nhằm đáp ứng cường độ lao động sư phạm. Ba phương án còn lại thể hiện thái độ thụ động, không đúng với yêu cầu nhiệm vụ nhà giáo.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Ngoài các nhiệm vụ đã nêu, giáo viên còn có nhiệm vụ nào khác không?",
    "pa": [
     "Không có nhiệm vụ nào khác.",
@@ -123,13 +132,15 @@
     "Chỉ có các nhiệm vụ được quy định trong Luật Giáo dục 2019.",
     "Tùy thuộc vào yêu cầu của từng trường học."
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Theo quy định tại Điều 27 Thông tư 32/2020/TT-BGDĐT, ngoài các nhiệm vụ cụ thể đã nêu, giáo viên còn phải thực hiện các nhiệm vụ khác theo quy định của pháp luật. Ba phương án còn lại phủ nhận hoặc giới hạn sai cơ sở pháp lý về nhiệm vụ của nhà giáo.",
+   "deXuat": false,
+   "mucGoc": "1.1.3",
+   "ghiChuSua": "Sửa đáp án từ 3 sang 1: Theo Điều lệ trường THCS, THPT (Thông tư 32/2020/TT-BGDĐT) và pháp luật giáo dục, ngoài các nhiệm vụ liệt kê cụ thể, giáo viên phải thực hiện 'các nhiệm vụ khác theo quy định của pháp luật', không phải tùy thuộc yêu cầu riêng của từng trường."
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu là quyền hạn chung của giáo viên theo Luật Giáo dục 2019?",
    "pa": [
     "Được tự chủ thực hiện nhiệm vụ chuyên môn.",
@@ -138,12 +149,13 @@
     "Được hưởng các quyền lợi về vật chất và tinh thần theo quy định."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Khoản 2 Điều 70 Luật Giáo dục 2019, quyền được đào tạo, bồi dưỡng nâng cao trình độ chính trị, chuyên môn, nghiệp vụ là một trong 5 quyền chung của mọi nhà giáo. Ba phương án còn lại là các quyền được quy định cụ thể trong Điều lệ trường THCS, THPT (Điều 29 Thông tư 32/2020/TT-BGDĐT).",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Quyền hạn nào sau đây không phải là quyền hạn chung của giáo viên?",
    "pa": [
     "Được giảng dạy theo chuyên ngành đào tạo.",
@@ -152,12 +164,13 @@
     "Được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định."
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Ba phương án còn lại đều là quyền chung của nhà giáo quy định trực tiếp tại Điều 70 Luật Giáo dục 2019. Riêng quyền hưởng lương, phụ cấp và chính sách ưu đãi được quy định cụ thể ở mục chế độ chính sách và Điều 29 Điều lệ trường THCS, THPT (Thông tư 32/2020/TT-BGDĐT), không liệt kê trong 5 quyền chung tại Điều 70.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Giáo viên THCS, THPT có quyền hạn đặc biệt nào so với giáo viên khác?",
    "pa": [
     "Được tự chủ thực hiện nhiệm vụ chuyên môn.",
@@ -166,12 +179,13 @@
     "Được bảo vệ nhân phẩm, danh dự."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều 29 Thông tư 32/2020/TT-BGDĐT (Điều lệ trường THCS, THPT), quyền được tự chủ thực hiện nhiệm vụ chuyên môn với sự hỗ trợ của tổ chuyên môn và nhà trường là quy định đặc thù dành cho giáo viên THCS, THPT. Ba phương án còn lại đều là quyền chung của mọi nhà giáo theo Điều 70 Luật Giáo dục 2019.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đâu là một trong những quyền hạn của giáo viên THCS, THPT?",
    "pa": [
     "Được thay đổi chức danh nghề nghiệp.",
@@ -180,60 +194,65 @@
     "Được giảng dạy theo chuyên ngành đào tạo."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều 29 Thông tư 32/2020/TT-BGDĐT, được thay đổi chức danh nghề nghiệp là một trong các quyền cụ thể của giáo viên THCS, THPT. Ba phương án còn lại là các quyền chung của mọi nhà giáo được nêu tại Điều 70 Luật Giáo dục 2019.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên có được phép hợp đồng thỉnh giảng và nghiên cứu khoa học không?",
    "pa": [
     "Không",
     "Có, với điều kiện đảm bảo thực hiện đầy đủ nhiệm vụ nơi mình công tác."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Khoản 3 Điều 70 Luật Giáo dục 2019, nhà giáo có quyền hợp đồng thỉnh giảng và nghiên cứu khoa học tại cơ sở giáo dục khác hoặc cơ sở nghiên cứu khoa học với điều kiện bảo đảm thực hiện đầy đủ nhiệm vụ nơi mình công tác. Do đó phương án 'Không' là sai.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên có quyền được bảo vệ nhân phẩm, danh dự không?",
    "pa": [
     "Không",
     "Có"
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Khoản 4 Điều 70 Luật Giáo dục 2019 quy định rõ nhà giáo có quyền được tôn trọng, bảo vệ nhân phẩm, danh dự và thân thể. Do đó phương án 'Không' là sai.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên THCS, THPT có được hưởng lương, chế độ phụ cấp, chính sách ưu đãi không?",
    "pa": [
     "Không",
     "Có, theo quy định."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều 29 Thông tư 32/2020/TT-BGDĐT và Luật Giáo dục 2019, giáo viên THCS, THPT được hưởng lương, chế độ phụ cấp và các chính sách ưu đãi (nếu có) theo quy định của pháp luật. Do đó phương án 'Không' là sai.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Giáo viên THCS, THPT có được học tập, bồi dưỡng nâng cao trình độ chính trị, chuyên môn, nghiệp vụ không?",
    "pa": [
     "Không",
     "Có, và được hưởng nguyên lương."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo Điều 29 Thông tư 32/2020/TT-BGDĐT, giáo viên được đào tạo, bồi dưỡng nâng cao trình độ chính trị, chuyên môn, nghiệp vụ và được hưởng nguyên lương, phụ cấp theo lương cùng các chế độ khác theo quy định khi được cử đi học. Do đó phương án 'Không' là sai.",
+   "deXuat": false,
+   "mucGoc": "1.1.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Cô Lan, giáo viên môn Toán, luôn tìm tòi các phương pháp giảng dạy mới, sử dụng hình ảnh trực quan sinh động để giúp học sinh dễ hiểu bài hơn. Điều này thể hiện rõ nét tính nào trong hoạt động sư phạm của cô?",
    "pa": [
     "Tính khoa học",
@@ -242,12 +261,13 @@
     "Cả ba đáp án trên"
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hành động của cô Lan kết hợp hài hòa cả ba đặc điểm: đảm bảo nguyên tắc nhận thức trực quan giúp học sinh hiểu sâu bài Toán (tính khoa học), trình bày sinh động hấp dẫn (tính nghệ thuật) và không ngừng tìm tòi phương pháp mới (tính sáng tạo). Chọn riêng một phương án chưa phản ánh đầy đủ.",
+   "deXuat": false,
+   "mucGoc": "1.1.4"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Trong một buổi học, thầy Nam nhận thấy một học sinh có biểu hiện buồn bã, không tập trung. Thầy đã nhẹ nhàng hỏi han, tìm hiểu nguyên nhân và có biện pháp hỗ trợ kịp thời. Hành động này của thầy thể hiện điều gì?",
    "pa": [
     "Tính khoa học",
@@ -255,13 +275,15 @@
     "Tính sáng tạo",
     "Cả ba đáp án trên"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 1,
+   "giaiThich": "Sự tinh tế nhận ra trạng thái cảm xúc của học sinh, nhẹ nhàng lắng nghe và khéo léo hỗ trợ kịp thời là biểu hiện rõ nét nhất của tính nghệ thuật (khéo léo ứng xử sư phạm) trong hoạt động nghề nghiệp giáo viên. Tính khoa học thiên về lôgíc tri thức – quy luật, còn tính sáng tạo nhấn mạnh đổi mới phương pháp.",
+   "deXuat": false,
+   "mucGoc": "1.1.4",
+   "ghiChuSua": "Sửa đáp án từ 0 sang 1: Sự tinh tế quan sát tâm lý, nhẹ nhàng hỏi han và khéo léo ứng xử sư phạm với học sinh là biểu hiện đặc trưng của tính nghệ thuật trong hoạt động sư phạm, không phải tính khoa học."
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Để chuẩn bị cho bài giảng về lịch sử Việt Nam, cô Hoa đã dày công nghiên cứu tài liệu, tìm kiếm thông tin mới nhất và thiết kế bài giảng một cách logic, khoa học. Điều này thể hiện rõ nhất tính nào trong hoạt động sư phạm của cô?",
    "pa": [
     "Tính khoa học",
@@ -269,13 +291,15 @@
     "Tính sáng tạo",
     "Cả ba đáp án trên"
    ],
-   "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 0,
+   "giaiThich": "Việc dày công nghiên cứu tài liệu, cập nhật thông tin chính xác và thiết kế tiến trình bài giảng chặt chẽ, lôgíc thể hiện rõ nhất tính khoa học của hoạt động sư phạm. Tình huống không nhấn mạnh yếu tố ứng xử khéo léo (nghệ thuật) hay sáng kiến phương pháp độc đáo (sáng tạo) nên không chọn phương án tổng hợp.",
+   "deXuat": false,
+   "mucGoc": "1.1.4",
+   "ghiChuSua": "Sửa đáp án từ 3 sang 0: Tình huống nhấn mạnh nghiên cứu tài liệu, cập nhật thông tin chính xác và thiết kế bài giảng lôgíc, khoa học — biểu hiện rõ nhất tính khoa học của hoạt động sư phạm."
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Thầy Bình, giáo viên môn Ngữ Văn, thường xuyên tổ chức các hoạt động thảo luận nhóm, đóng vai để học sinh được tự do thể hiện ý kiến, phát triển tư duy sáng tạo. Đây là biểu hiện của tính nào trong hoạt động sư phạm?",
    "pa": [
     "Tính khoa học",
@@ -283,13 +307,15 @@
     "Tính sáng tạo",
     "Cả ba đáp án trên"
    ],
-   "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "dung": 2,
+   "giaiThich": "Việc thầy Bình linh hoạt tổ chức thảo luận nhóm, đóng vai để khuyến khích học sinh tự do bày tỏ quan điểm và phát triển tư duy sáng tạo thể hiện rõ nét tính sáng tạo trong hoạt động sư phạm. Tính khoa học thiên về tính chính xác, hệ thống của tri thức, còn tính nghệ thuật thiên về sự khéo léo, tinh tế trong giao tiếp.",
+   "deXuat": false,
+   "mucGoc": "1.1.4",
+   "ghiChuSua": "Sửa đáp án từ 0 sang 2: Đổi mới hình thức tổ chức dạy học (thảo luận nhóm, đóng vai) nhằm khơi gợi học sinh tự do thể hiện ý kiến và phát triển tư duy sáng tạo là biểu hiện trực tiếp của tính sáng tạo."
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Trong quá trình giảng dạy, cô Mai nhận thấy một số học sinh gặp khó khăn trong việc tiếp thu kiến thức. Cô đã kiên nhẫn tìm hiểu, đưa ra các phương pháp hỗ trợ phù hợp với từng đối tượng. Điều này thể hiện điều gì?",
    "pa": [
     "Tính khoa học",
@@ -298,12 +324,13 @@
     "Cả ba đáp án trên"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Hoạt động sư phạm không thể rập khuôn theo một mẫu cố định; việc cô Mai chủ động tìm tòi, thiết kế các biện pháp hỗ trợ riêng phù hợp từng đối tượng học sinh gặp khó khăn thể hiện tính sáng tạo trong dạy học. Tính khoa học và tính nghệ thuật là những khía cạnh bổ trợ nhưng không phải trọng tâm chính của việc tìm giải pháp cá thể hóa ở đây.",
+   "deXuat": false,
+   "mucGoc": "1.1.4"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Để giúp học sinh hiểu rõ hơn về các tác phẩm văn học, thầy Tùng thường xuyên tổ chức các buổi ngoại khóa, đưa học sinh đến tham quan bảo tàng, di tích lịch sử. Đây là một ví dụ về tính nào trong hoạt động sư phạm?",
    "pa": [
     "Tính khoa học",
@@ -312,12 +339,13 @@
     "Cả ba đáp án trên"
    ],
    "dung": 2,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Đổi mới không gian và hình thức dạy học bằng cách gắn tác phẩm văn học với trải nghiệm thực tế tại bảo tàng, di tích lịch sử thể hiện tính sáng tạo của người giáo viên. Hai đặc điểm còn lại không phản ánh trực tiếp sự sáng tạo về hình thức tổ chức dạy học như phương án này.",
+   "deXuat": false,
+   "mucGoc": "1.1.4"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Cô Hà, giáo viên mầm non, luôn tạo ra không khí học tập vui vẻ, thân thiện, khuyến khích trẻ tự do khám phá, tìm hiểu thế giới xung quanh. Điều này thể hiện rõ nét tính nào trong hoạt động sư phạm của cô?",
    "pa": [
     "Tính khoa học",
@@ -327,11 +355,12 @@
    ],
    "dung": 1,
    "giaiThich": "Tạo không khí vui vẻ, thân thiện và khuyến khích trẻ tự khám phá là cách cô ứng xử linh hoạt, truyền cảm hứng cho người học. Đó là biểu hiện tính nghệ thuật của hoạt động sư phạm. Tính khoa học thể hiện ở việc dựa trên quy luật và tri thức, còn tính sáng tạo thể hiện ở việc tìm ra cái mới. Tình huống không nhấn mạnh hai khía cạnh này.",
-   "deXuat": false
+   "deXuat": false,
+   "mucGoc": "1.1.4"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Trong một buổi sinh hoạt lớp, thầy Hùng đã tổ chức trò chơi \"Giải mã ô chữ\" để giúp học sinh ôn lại kiến thức đã học một cách thú vị. Đây là một ví dụ về tính nào trong hoạt động sư phạm?",
    "pa": [
     "Tính khoa học",
@@ -341,11 +370,12 @@
    ],
    "dung": 1,
    "giaiThich": "Biến việc ôn tập thành trò chơi \"Giải mã ô chữ\" để học sinh hứng thú là cách tổ chức linh hoạt, hấp dẫn, tác động đến cảm xúc người học. Đây là biểu hiện tính nghệ thuật. Trò chơi ô chữ là hình thức quen thuộc, không phải cái mới do giáo viên tự nghĩ ra, nên không phải ví dụ điển hình của tính sáng tạo.",
-   "deXuat": false
+   "deXuat": false,
+   "mucGoc": "1.1.4"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Để đánh giá năng lực học sinh một cách toàn diện, cô Phương đã kết hợp nhiều hình thức kiểm tra, đánh giá khác nhau, như kiểm tra trắc nghiệm, tự luận, thuyết trình, làm dự án. Điều này thể hiện điều gì?",
    "pa": [
     "Tính khoa học",
@@ -355,11 +385,12 @@
    ],
    "dung": 0,
    "giaiThich": "Kết hợp nhiều hình thức kiểm tra, đánh giá (trắc nghiệm, tự luận, thuyết trình, dự án) để đánh giá năng lực toàn diện là làm theo nguyên tắc, yêu cầu của khoa học đánh giá giáo dục: khách quan, toàn diện, đa dạng công cụ. Vì vậy tình huống thể hiện tính khoa học.",
-   "deXuat": false
+   "deXuat": false,
+   "mucGoc": "1.1.4"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Vận dụng",
    "hoi": "Thầy Long, giáo viên thể dục, luôn tìm tòi các bài tập mới, sáng tạo để giúp học sinh phát triển toàn diện về thể chất và tinh thần. Đây là biểu hiện của tính nào trong hoạt động sư phạm?",
    "pa": [
     "Tính khoa học",
@@ -369,11 +400,12 @@
    ],
    "dung": 2,
    "giaiThich": "Luôn tìm tòi bài tập mới, sáng tạo để phát triển học sinh là biểu hiện trực tiếp của tính sáng tạo trong hoạt động sư phạm. Người giáo viên không lặp lại khuôn mẫu cũ mà liên tục đổi mới cách làm phù hợp đối tượng.",
-   "deXuat": false
+   "deXuat": false,
+   "mucGoc": "1.1.4"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nhóm năng lực nào sau đây không thuộc năng lực nghề nghiệp của giáo viên phổ thông?",
    "pa": [
     "Năng lực tìm hiểu và nắm vững đặc điểm học sinh.",
@@ -382,12 +414,13 @@
     "Năng lực nghiên cứu khoa học sư phạm ứng dụng."
    ],
    "dung": 1,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong hệ thống các nhóm năng lực nghề nghiệp cốt lõi của giáo viên phổ thông, hoạt động ngoại khóa là một bộ phận nằm trong nhóm năng lực tổ chức dạy học và giáo dục học sinh, không tách thành một nhóm năng lực lớn độc lập. Ba phương án còn lại đều là những nhóm năng lực nghề nghiệp chính của giáo viên.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Mục đích của việc tìm hiểu và nắm vững đặc điểm học sinh là gì?",
    "pa": [
     "Để giáo viên có cái nhìn tổng quan về học sinh.",
@@ -396,12 +429,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Tìm hiểu và nắm vững đặc điểm tâm sinh lý, hoàn cảnh học sinh giúp giáo viên có cái nhìn toàn diện, từ đó lựa chọn phương pháp dạy học phù hợp và hỗ trợ kịp thời từng em. Cả ba phương án đều đúng nên đáp án tổng hợp là chính xác.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu là một trong những cách thức để tìm hiểu, nắm vững học sinh?",
    "pa": [
     "Quan sát thái độ và hành vi của học sinh.",
@@ -410,12 +444,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Để nắm vững đặc điểm học sinh một cách khách quan và đa chiều, giáo viên cần kết hợp nhiều phương pháp như quan sát trực tiếp, trò chuyện với học sinh và trao đổi thông tin với phụ huynh. Mỗi phương án riêng lẻ chỉ là một kênh thu thập thông tin nên đáp án là tất cả các đáp án trên.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Vì sao giáo viên cần lập kế hoạch cụ thể để tìm hiểu học sinh?",
    "pa": [
     "Để tránh gây ra cảm giác khó chịu cho học sinh.",
@@ -424,12 +459,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Lập kế hoạch cụ thể giúp việc tìm hiểu học sinh diễn ra có mục đích, bài bản, tế nhị (không gây khó chịu) và góp phần tạo dựng niềm tin, mối quan hệ thân thiện với học sinh. Cả ba phương án đều đúng nên đáp án tổng hợp là chính xác.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Kỹ năng nào sau đây giúp giáo viên có cái nhìn đa chiều khi xem xét, đánh giá về một học sinh?",
    "pa": [
     "Kỹ năng thu thập và xử lý thông tin học sinh.",
@@ -438,12 +474,13 @@
     "Kỹ năng nghiên cứu khoa học."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Kỹ năng thu thập và xử lý thông tin từ nhiều nguồn (hồ sơ, quan sát, gia đình, bạn bè, giáo viên bộ môn) giúp giáo viên có cái nhìn khách quan, đa chiều khi đánh giá học sinh. Ba kỹ năng còn lại phục vụ trực tiếp cho giao tiếp, giảng dạy và nghiên cứu.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Trong nhóm năng lực tổ chức dạy học và giáo dục, yếu tố nào sau đây là quan trọng nhất?",
    "pa": [
     "Thiết kế kế hoạch dạy học và giáo dục học sinh.",
@@ -452,12 +489,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Thiết kế kế hoạch, tổ chức thực hiện và đánh giá kết quả là ba khâu liên hoàn, không thể tách rời và có tầm quan trọng ngang nhau trong năng lực tổ chức dạy học và giáo dục của giáo viên. Thiếu một khâu sẽ làm giảm chất lượng toàn bộ quá trình nên đáp án tổng hợp là đúng.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Mục tiêu của việc thiết kế kế hoạch dạy học và giáo dục là gì?",
    "pa": [
     "Xác định được nội dung cho buổi học.",
@@ -466,12 +504,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Thiết kế kế hoạch dạy học và giáo dục giúp giáo viên chủ động xác định nội dung trọng tâm, kiểm soát tiến độ giảng dạy – kiểm tra và tổ chức môi trường học tập tích cực cho học sinh. Cả ba phương án đều là mục tiêu thiết thực nên đáp án tổng hợp là đúng.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Đâu là một trong những yêu cầu của kế hoạch dạy học và giáo dục?",
    "pa": [
     "Giúp học sinh làm chủ kiến thức phổ thông.",
@@ -480,12 +519,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Kế hoạch dạy học và giáo dục theo định hướng phát triển phẩm chất, năng lực cần đáp ứng đồng thời mục tiêu làm chủ tri thức phổ thông, xây dựng nền tảng phát triển nhân cách toàn diện và giúp học sinh biết tự điều chỉnh hành vi. Cả ba phương án đều đúng nên đáp án là tất cả các đáp án trên.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Mô hình tổ chức hoạt động dạy học và giáo dục bao gồm những hoạt động nào?",
    "pa": [
     "Hoạt động khởi động.",
@@ -494,12 +534,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo cấu trúc kế hoạch bài dạy hiện hành (như Công văn 5512/BGDĐT), tiến trình tổ chức hoạt động dạy học gồm các chuỗi hoạt động cơ bản: khởi động (mở đầu), hình thành kiến thức mới, luyện tập và vận dụng. Ba phương án đầu đều là những hoạt động cốt lõi nên đáp án tổng hợp là đúng.",
+   "deXuat": false,
+   "mucGoc": "3.2.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Mục đích của việc đánh giá kết quả dạy học và giáo dục là gì?",
    "pa": [
     "Xác định mức độ hoàn thành nhiệm vụ rèn luyện của học sinh.",
@@ -508,12 +549,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Đánh giá kết quả dạy học và giáo dục vừa xác định mức độ đạt mục tiêu rèn luyện của học sinh, vừa cung cấp thông tin minh bạch, kịp thời cho gia đình, nhà trường và xã hội để phối hợp nâng cao chất lượng giáo dục. Cả ba phương án đều đúng nên đáp án tổng hợp là chính xác.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Hình thức đánh giá nào sau đây được sử dụng phổ biến trong giáo dục?",
    "pa": [
     "Đánh giá bằng nhận xét.",
@@ -522,12 +564,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong giáo dục phổ thông hiện nay, việc đánh giá học sinh kết hợp linh hoạt giữa đánh giá bằng nhận xét, đánh giá bằng điểm số và thông qua các bài kiểm tra, bài thi định kỳ. Cả ba hình thức đều phổ biến nên đáp án tổng hợp là đúng.",
+   "deXuat": false,
+   "mucGoc": "3.2.4"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Nghiên cứu khoa học sư phạm ứng dụng là gì?",
    "pa": [
     "Là một loại hình nghiên cứu trong giáo dục nhằm thực hiện một tác động hoặc can thiệp sư phạm và đánh giá ảnh hưởng của nó.",
@@ -536,12 +579,13 @@
     "Là một loại hình nghiên cứu về lịch sử phát triển của giáo dục."
    ],
    "dung": 0,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Nghiên cứu khoa học sư phạm ứng dụng là loại hình nghiên cứu thực tiễn do giáo viên thực hiện nhằm đưa ra một tác động hoặc giải pháp can thiệp sư phạm mới và đo lường, đánh giá hiệu quả của tác động đó. Ba phương án còn lại chỉ nêu các lĩnh vực nghiên cứu chuyên ngành chung, chưa phản ánh bản chất can thiệp ứng dụng.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu là một trong những bước thực hiện nghiên cứu khoa học sư phạm ứng dụng?",
    "pa": [
     "Xác định hiện trạng và nguyên nhân gây ra hạn chế trong dạy học.",
@@ -550,12 +594,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Quy trình nghiên cứu khoa học sư phạm ứng dụng bao gồm các bước liên hoàn từ suy ngẫm xác định hiện trạng – nguyên nhân, đề xuất giải pháp thay thế đến thiết kế nghiên cứu, thu thập và phân tích dữ liệu. Cả ba phương án đều là bước thiết yếu nên đáp án tổng hợp là đúng.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Vì sao giáo viên cần phối hợp với các lực lượng giáo dục?",
    "pa": [
     "Để tạo ra một môi trường giáo dục thống nhất và hiệu quả.",
@@ -564,12 +609,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Theo nguyên lí giáo dục nhà trường kết hợp giáo dục gia đình và xã hội (Chương 2, tr. 41, 57), sự phối hợp các lực lượng giáo dục giúp tạo môi trường giáo dục thống nhất, phát huy sức mạnh tổng hợp và nâng cao hiệu quả giáo dục. Cả ba phương án đều đúng nên đáp án tổng hợp là chính xác.",
+   "deXuat": false,
+   "mucGoc": "4.2.6"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu là một trong những hình thức phối hợp với các lực lượng giáo dục?",
    "pa": [
     "Phối hợp giữa giáo viên với giáo viên.",
@@ -578,12 +624,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Các hình thức phối hợp lực lượng giáo dục bao gồm phối hợp trong nội bộ nhà trường (giữa các giáo viên), phối hợp với gia đình (phụ huynh học sinh) và phối hợp với cộng đồng, cơ quan địa phương. Mỗi phương án riêng lẻ chỉ phản ánh một mối quan hệ nên đáp án là tất cả các đáp án trên.",
+   "deXuat": false,
+   "mucGoc": "4.2.6"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Giáo viên có vai trò gì trong việc tư vấn, tham vấn cho học sinh?",
    "pa": [
     "Định hướng nghề nghiệp cho học sinh.",
@@ -592,12 +639,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trong nhà trường phổ thông, công tác tư vấn, tham vấn học đường của giáo viên bao gồm hướng nghiệp, hỗ trợ tháo gỡ khó khăn tâm lý lứa tuổi và đồng hành cùng học sinh trong học tập, cuộc sống. Cả ba phương án đều đúng nên đáp án tổng hợp là chính xác.",
+   "deXuat": false,
+   "mucGoc": "1.2.1"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Thông hiểu",
    "hoi": "Vì sao giáo viên cần tự học, tự bồi dưỡng và phát triển bản thân?",
    "pa": [
     "Vì kiến thức là vô tận và luôn thay đổi.",
@@ -606,12 +654,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Trước sự phát triển nhanh chóng của tri thức nhân loại và yêu cầu đổi mới giáo dục, tự học và tự bồi dưỡng giúp giáo viên cập nhật kiến thức, nâng cao năng lực chuyên môn – nghiệp vụ và đáp ứng kỳ vọng của xã hội. Cả ba phương án đều đúng nên đáp án tổng hợp là chính xác.",
+   "deXuat": false,
+   "mucGoc": "1.2.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Đâu là một trong những cách thức tự học, tự bồi dưỡng của giáo viên?",
    "pa": [
     "Tham gia các lớp tập huấn, bồi dưỡng chuyên môn.",
@@ -620,12 +669,13 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Giáo viên phát triển nghề nghiệp thông qua nhiều con đường đa dạng như tham gia tập huấn, sinh hoạt chuyên môn trao đổi với đồng nghiệp và tự học ứng dụng công nghệ thông tin vào dạy học. Mỗi phương án riêng lẻ đều đúng nên đáp án là tất cả các đáp án trên.",
+   "deXuat": false,
+   "mucGoc": "1.2.3"
   },
   {
    "muc": "BS.6",
-   "mucDo": "",
+   "mucDo": "Nhận biết",
    "hoi": "Kỹ năng nào sau đây giúp giáo viên phát triển bản thân?",
    "pa": [
     "Kỹ năng giao tiếp.",
@@ -634,8 +684,9 @@
     "Tất cả các đáp án trên."
    ],
    "dung": 3,
-   "giaiThich": "",
-   "deXuat": false
+   "giaiThich": "Các kỹ năng mềm cốt lõi như giao tiếp, hợp tác làm việc nhóm và giải quyết vấn đề đều trực tiếp hỗ trợ giáo viên học hỏi từ đồng nghiệp, thích ứng đổi mới và phát triển bản thân toàn diện. Cả ba phương án đều đúng nên đáp án tổng hợp là chính xác.",
+   "deXuat": false,
+   "mucGoc": "1.2.3"
   }
  ]
 }
