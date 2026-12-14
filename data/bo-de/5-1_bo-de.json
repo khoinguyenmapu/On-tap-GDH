@@ -1,0 +1,202 @@
+{
+ "id": "5-1_bo-de",
+ "ten": "Bản chất của hoạt động trải nghiệm ở trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhà giáo dục trong hoạt động trải nghiệm có vai trò nào?",
+   "pa": [
+    "Người ra đề, tổ chức, đánh giá",
+    "Người định hướng, tổ chức, cầm tay chỉ việc học sinh",
+    "Người chiếm ưu thế, tổ chức, xây dựng các hoạt động",
+    "Người định hướng, tổ chức, thiết kế các hoạt động"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động trải nghiệm do nhà giáo dục định hướng, thiết kế và hướng dẫn; học sinh trực tiếp tham gia nên giáo viên không cầm tay chỉ việc."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Trải nghiệm (experience) được hiểu là gì theo giáo trình?",
+   "pa": [
+    "Quan sát, ghi nhớ, tái hiện, vận dụng về một sự vật hay sự kiện nào đó",
+    "Trải qua, làm qua, cảm nhận, tích luỹ, chiêm nghiệm về một sự vật hay sự kiện nào đó",
+    "Trải qua, làm qua, so sánh, đánh giá, kết luận về một sự vật hay sự kiện nào đó",
+    "Tìm hiểu, thu thập, xử lí, trình bày thông tin về một sự vật hay sự kiện nào đó"
+   ],
+   "dung": 1,
+   "giaiThich": "Trải nghiệm là trải qua, làm qua, cảm nhận, tích luỹ, chiêm nghiệm... về một sự vật hay sự kiện nào đó."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trải nghiệm được hiểu như một quá trình nào của cá nhân?",
+   "pa": [
+    "Cá nhân thu thập, tích luỹ kiến thức, kĩ năng qua quan sát, làm, cảm nhận, chiêm nghiệm và hình thành xúc cảm, kinh nghiệm mới",
+    "Cá nhân tiếp nhận kiến thức, kĩ năng qua nghe giảng, ghi chép, luyện tập và hình thành thói quen mới",
+    "Cá nhân thu thập, tích luỹ kiến thức qua quan sát, làm và hình thành kết luận khoa học mới",
+    "Cá nhân vận dụng kiến thức, kĩ năng qua thực hành, thử nghiệm và hình thành sản phẩm mới"
+   ],
+   "dung": 0,
+   "giaiThich": "Trải nghiệm là quá trình cá nhân thu thập, tích luỹ kiến thức, kĩ năng thông qua việc quan sát, làm, cảm nhận, chiêm nghiệm và hình thành xúc cảm, kinh nghiệm mới."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động trải nghiệm thể hiện sự đổi mới căn bản nào trong mục đích giáo dục của nhà trường phổ thông?",
+   "pa": [
+    "Phát triển kiến thức, kĩ năng học sinh, tạo sự hài hoà, cân đối giữa \"dạy học\" và \"giáo dục\"",
+    "Phát triển phẩm chất, năng lực học sinh, tạo sự hài hoà, cân đối giữa \"dạy chữ\" và \"dạy nghề\"",
+    "Phát triển phẩm chất, năng lực học sinh, tạo sự hài hoà, cân đối giữa \"dạy chữ\" và \"dạy người\"",
+    "Phát triển nhân cách, thể chất học sinh, tạo sự hài hoà, cân đối giữa \"dạy người\" và \"dạy nghề\""
+   ],
+   "dung": 2,
+   "giaiThich": "Hoạt động trải nghiệm thể hiện sự đổi mới căn bản trong mục đích giáo dục của nhà trường phổ thông là phát triển phẩm chất, năng lực học sinh, tạo sự hài hoà, cân đối giữa \"dạy chữ\" và \"dạy người\"."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động trải nghiệm là hình thức mới của hoạt động nào trong chương trình hiện hành trước đây?",
+   "pa": [
+    "Hoạt động giáo dục tập thể",
+    "Hoạt động ngoại khoá",
+    "Hoạt động giáo dục hướng nghiệp",
+    "Hoạt động giáo dục ngoài giờ lên lớp"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động trải nghiệm là hình thức mới của hoạt động giáo dục ngoài giờ lên lớp trong chương trình hiện hành, thể hiện sự đổi mới căn bản trong mục đích giáo dục."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Bộ Giáo dục và Đào tạo (2018), hoạt động trải nghiệm là hoạt động giáo dục do ai định hướng, thiết kế và hướng dẫn thực hiện?",
+   "pa": [
+    "Học sinh",
+    "Nhà giáo dục",
+    "Hiệu trưởng nhà trường",
+    "Cha mẹ học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động trải nghiệm là hoạt động giáo dục do nhà giáo dục định hướng, thiết kế và hướng dẫn thực hiện, tạo cơ hội cho học sinh tiếp cận thực tế, thể nghiệm các cảm xúc tích cực, khai thác kinh nghiệm đã có và huy động tổng hợp kiến thức, kĩ năng các môn học."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Bộ Giáo dục và Đào tạo (2018), học sinh chuyển hoá những kinh nghiệm đã trải qua thành gì thông qua hoạt động trải nghiệm?",
+   "pa": [
+    "Thói quen mới, hành vi mới, nề nếp mới góp phần phát huy tính tự giác và khả năng tuân thủ nội quy nhà trường",
+    "Tri thức mới, hiểu biết mới, kĩ năng mới góp phần nâng cao kết quả học tập các môn và khả năng thi cử",
+    "Tri thức mới, hiểu biết mới, kĩ năng mới góp phần phát huy tiềm năng sáng tạo và khả năng thích ứng với cuộc sống, môi trường và nghề nghiệp tương lai",
+    "Niềm tin mới, thái độ mới, hành vi mới góp phần phát huy tinh thần tập thể và khả năng hoà nhập cộng đồng"
+   ],
+   "dung": 2,
+   "giaiThich": "Học sinh chuyển hoá những kinh nghiệm đã trải qua thành tri thức mới, hiểu biết mới, kĩ năng mới góp phần phát huy tiềm năng sáng tạo và khả năng thích ứng với cuộc sống, môi trường và nghề nghiệp tương lai."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Học sinh thực hiện những nhiệm vụ nào trong hoạt động trải nghiệm theo Bộ Giáo dục và Đào tạo (2018)?",
+   "pa": [
+    "Thực hiện những nhiệm vụ do giáo viên bộ môn giao hoặc giải quyết những bài tập khó của các môn học",
+    "Thực hiện những nhiệm vụ được giao hoặc giải quyết những vấn đề của thực tiễn nghề nghiệp ở địa phương",
+    "Thực hiện những nhiệm vụ tự đề ra hoặc giải quyết những vấn đề của đời sống gia đình học sinh",
+    "Thực hiện những nhiệm vụ được giao hoặc giải quyết những vấn đề của thực tiễn đời sống nhà trường, gia đình, xã hội phù hợp với lứa tuổi"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động trải nghiệm giúp học sinh huy động tổng hợp kiến thức, kĩ năng của các môn học để thực hiện những nhiệm vụ được giao hoặc giải quyết những vấn đề của thực tiễn đời sống nhà trường, gia đình, xã hội phù hợp với lứa tuổi."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Bản chất của hoạt động trải nghiệm là gì?",
+   "pa": [
+    "Nhà giáo dục định hướng, tổ chức, hướng dẫn các loại hình hoạt động và mối quan hệ của học sinh; học sinh trực tiếp tham gia để chuyển hoá chuẩn mực giá trị thành niềm tin, thái độ, hành vi đúng đắn",
+    "Nhà giáo dục trực tiếp truyền đạt các chuẩn mực giá trị; học sinh tiếp nhận để chuyển hoá thành tri thức, kĩ năng nền tảng",
+    "Nhà giáo dục giám sát các hoạt động của học sinh; học sinh tự tham gia để hình thành thành tích và kết quả học tập",
+    "Nhà giáo dục thiết kế các môn học tự chọn; học sinh trực tiếp tham gia để mở rộng kiến thức và kĩ năng các môn học"
+   ],
+   "dung": 0,
+   "giaiThich": "Bản chất hoạt động trải nghiệm là nhà giáo dục định hướng, tổ chức, hướng dẫn các loại hình hoạt động và các mối quan hệ đa dạng, phong phú của học sinh; học sinh trực tiếp tham gia nhằm chuyển hoá tích cực các chuẩn mực giá trị thành niềm tin, thái độ, hành động, hành vi ứng xử đúng đắn trong thực tiễn."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động trải nghiệm là hoạt động của ai, do ai, vì ai, dưới vai trò chủ đạo của nhà giáo dục?",
+   "pa": [
+    "Của nhà giáo dục, do nhà giáo dục, vì học sinh",
+    "Của học sinh, do nhà giáo dục, vì nhà trường",
+    "Của học sinh, do học sinh, vì học sinh",
+    "Của tập thể lớp, do học sinh, vì nhà giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Hoạt động trải nghiệm là hoạt động của học sinh, do học sinh, vì học sinh dưới vai trò chủ đạo của nhà giáo dục, tạo điều kiện và cơ hội tối đa cho học sinh tham gia trực tiếp vào các hoạt động và mối quan hệ xã hội."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động trải nghiệm nhằm hình thành, phát triển điều gì cho học sinh?",
+   "pa": [
+    "Năng lực nhận thức và kĩ năng học tập",
+    "Năng lực thực tiễn và phẩm chất nhân cách",
+    "Phẩm chất đạo đức và thành tích học tập",
+    "Năng lực chuyên môn và phẩm chất nghề nghiệp"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động trải nghiệm tạo điều kiện và cơ hội tối đa cho học sinh tham gia trực tiếp vào các hoạt động và mối quan hệ xã hội nhằm hình thành, phát triển năng lực thực tiễn và phẩm chất nhân cách học sinh."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động trải nghiệm được tổ chức theo phương thức nào?",
+   "pa": [
+    "Phương thức trải nghiệm",
+    "Phương thức truyền thụ",
+    "Phương thức khám phá",
+    "Phương thức hợp tác"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động trải nghiệm là hoạt động giáo dục được tổ chức theo phương thức trải nghiệm."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo phương thức trải nghiệm, học sinh được tạo cơ hội tiếp xúc với đối tượng/nhiệm vụ học tập thông qua cách nào?",
+   "pa": [
+    "Hành động (thực hành, thử nghiệm, luyện tập...)",
+    "Suy ngẫm, hình thành xúc cảm",
+    "Đúc kết, rút ra kinh nghiệm mới",
+    "Các giác quan (quan sát, lắng nghe, cảm nhận, nếm, ngửi...)"
+   ],
+   "dung": 3,
+   "giaiThich": "Phương thức tổ chức nhằm huy động kinh nghiệm sẵn có, tạo cơ hội cho học sinh tiếp xúc (thông qua các giác quan: quan sát, lắng nghe, cảm nhận, nếm, ngửi...), thực hiện (thực hành, thử nghiệm, luyện tập...) với đối tượng/nhiệm vụ học tập; khuyến khích suy ngẫm, hình thành xúc cảm và đúc kết kinh nghiệm mới."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo phương thức trải nghiệm, học sinh \"thực hiện\" với đối tượng/nhiệm vụ học tập bằng cách nào?",
+   "pa": [
+    "Thực hành, thử nghiệm, luyện tập",
+    "Quan sát, lắng nghe, cảm nhận",
+    "Suy ngẫm, hình thành xúc cảm",
+    "Đúc kết kinh nghiệm, rút ra bài học"
+   ],
+   "dung": 0,
+   "giaiThich": "Thực hiện (thực hành, thử nghiệm, luyện tập...) với đối tượng/nhiệm vụ học tập là bước trong phương thức trải nghiệm, sau bước tiếp xúc bằng các giác quan."
+  },
+  {
+   "muc": "5.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Kết quả cuối cùng mà phương thức trải nghiệm hướng tới đối với học sinh là gì?",
+   "pa": [
+    "Hình thành kiến thức, kĩ năng và thành tích, kết quả mới",
+    "Hình thành thói quen, nề nếp và hành vi, kỉ luật mới",
+    "Hình thành niềm tin, thái độ và năng lực, sở trường mới",
+    "Hình thành kiến thức, kĩ năng và thái độ, giá trị mới"
+   ],
+   "dung": 3,
+   "giaiThich": "Qua việc huy động kinh nghiệm, tiếp xúc, thực hiện, suy ngẫm, hình thành xúc cảm và đúc kết kinh nghiệm mới, học sinh hình thành kiến thức, kĩ năng và thái độ, giá trị mới."
+  }
+ ]
+}

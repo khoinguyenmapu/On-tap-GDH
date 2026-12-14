@@ -1,0 +1,436 @@
+{
+ "id": "1-2-3_bo-de",
+ "ten": "Phát triển nghề nghiệp giáo viên phổ thông",
+ "ngay": "2026-12-11",
+ "cau": [
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, phát triển nghề nghiệp của giáo viên diễn ra khi nào?",
+   "pa": [
+    "Chủ yếu trong giai đoạn đào tạo ở trường sư phạm",
+    "Trong những năm đầu giáo viên mới vào nghề",
+    "Suốt quá trình nghề nghiệp của giáo viên",
+    "Khi giáo viên chưa đạt chuẩn nghề nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Phát triển nghề nghiệp là quá trình nâng cao phẩm chất và năng lực nghề nghiệp qua học tập, nghiên cứu và tích lũy kinh nghiệm, diễn ra suốt quá trình nghề nghiệp chứ không chỉ trong đào tạo. Các phương án còn lại thu hẹp thời gian, trái với ý \"không chỉ trong đào tạo\"."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động phát triển nghề nghiệp giáo viên có thể diễn ra theo hình thức nào?",
+   "pa": [
+    "Chỉ chính thức, theo quy định của ngành",
+    "Chủ yếu không chính thức, do giáo viên tự chọn",
+    "Cả chính thức và không chính thức",
+    "Chính thức, qua tổ chuyên môn và nhà trường"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu hoạt động phát triển có thể diễn ra theo nhiều hình thức, cả chính thức và không chính thức. Các phương án còn lại chỉ giữ một loại hình thức hoặc thêm từ tuyệt đối \"chỉ\", \"chủ yếu\"."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức nào được tài liệu xác định là nơi trực tiếp thực hiện bồi dưỡng giáo viên?",
+   "pa": [
+    "Sinh hoạt tổ, nhóm chuyên môn",
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Tự định hướng, tự bồi dưỡng",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Sinh hoạt tổ, nhóm chuyên môn là nơi trực tiếp thực hiện bồi dưỡng: phát hiện điểm mạnh, điểm yếu; nghiên cứu bài học, sinh hoạt chuyên đề, dự giờ. \"Bồi dưỡng, tập huấn thường xuyên\" là hội thảo, hội nghị, tư vấn chuyên gia; \"Tự định hướng\" là tự đánh giá, lập kế hoạch cá nhân; \"Kết nối đồng nghiệp\" là cộng đồng học tập, nhóm cố vấn."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức phát triển nghề nghiệp nào hiệu quả cao hơn khi có nhiều nhóm giáo viên cùng trường, cùng bộ phận tham gia?",
+   "pa": [
+    "Sinh hoạt tổ, nhóm chuyên môn",
+    "Ứng dụng công nghệ thông tin",
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu ghi hình thức kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp (cộng đồng học tập chuyên môn, nhóm cố vấn, quan sát lẫn nhau) có hiệu quả cao hơn khi có sự tham gia của nhiều nhóm giáo viên cùng trường, cùng bộ phận. Ba hình thức còn lại không gắn với nhận định này."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "\"Tự đánh giá phẩm chất, năng lực; đặt mục tiêu, xây dựng kế hoạch cá nhân\" là nội dung của hình thức nào?",
+   "pa": [
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp",
+    "Sinh hoạt tổ, nhóm chuyên môn",
+    "Tự định hướng, tự bồi dưỡng"
+   ],
+   "dung": 3,
+   "giaiThich": "Hình thức tự định hướng, tự bồi dưỡng gồm: tự đánh giá phẩm chất, năng lực; đặt mục tiêu, xây dựng kế hoạch cá nhân; tự học những nội dung còn hạn chế. \"Sinh hoạt tổ\" là phát hiện điểm mạnh, điểm yếu qua dự giờ, chuyên đề; hai hình thức còn lại dựa vào đồng nghiệp hoặc chương trình của ngành."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hội thảo, hội nghị và tư vấn của chuyên gia thuộc hình thức phát triển nghề nghiệp nào?",
+   "pa": [
+    "Sinh hoạt tổ, nhóm chuyên môn",
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp",
+    "Tự định hướng, tự bồi dưỡng"
+   ],
+   "dung": 1,
+   "giaiThich": "Chương trình bồi dưỡng, tập huấn thường xuyên được thực hiện theo quy định của ngành, gồm hội thảo, hội nghị, tư vấn của chuyên gia. \"Sinh hoạt tổ\" là nghiên cứu bài học, dự giờ; \"Kết nối đồng nghiệp\" là nhóm cố vấn, huấn luyện, quan sát lẫn nhau; \"Tự định hướng\" là tự đánh giá, tự học."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Tình huống",
+   "hoi": "Cô Lan học bằng giáo trình điện tử, bài giảng điện tử và tham gia khóa bồi dưỡng qua Internet. Cô đang phát triển nghề nghiệp theo hình thức nào?",
+   "pa": [
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Tự định hướng, tự bồi dưỡng",
+    "Ứng dụng công nghệ thông tin",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu xếp việc sử dụng học liệu số (giáo trình điện tử, bài giảng điện tử) và bồi dưỡng qua mạng Internet vào hình thức ứng dụng công nghệ thông tin. \"Tự định hướng\" là tự đánh giá, lập kế hoạch cá nhân; \"tập huấn thường xuyên\" là hội thảo, hội nghị, chuyên gia; \"kết nối đồng nghiệp\" là cộng đồng học tập, nhóm cố vấn."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phát triển nghề nghiệp là quá trình nâng cao phẩm chất và năng lực nghề nghiệp thông qua",
+   "pa": [
+    "tự học, dự giờ và sinh hoạt chuyên đề",
+    "học tập, giảng dạy và tự đánh giá",
+    "học tập, nghiên cứu và tích lũy kinh nghiệm",
+    "đào tạo, bồi dưỡng và tập huấn thường xuyên"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu định nghĩa phát triển nghề nghiệp là quá trình nâng cao phẩm chất và năng lực nghề nghiệp qua học tập, nghiên cứu và tích lũy kinh nghiệm. \"Tập huấn thường xuyên\", \"dự giờ, sinh hoạt chuyên đề\", \"tự đánh giá\" là nội dung của từng hình thức phát triển, không phải định nghĩa."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong phát triển nghề nghiệp, giáo viên cần bảo đảm phát triển đầy đủ những gì?",
+   "pa": [
+    "Các nhiệm vụ của giáo viên theo Điều lệ trường",
+    "Phẩm chất, năng lực, các tiêu chuẩn trong Chuẩn nghề nghiệp",
+    "Trình độ chuẩn được đào tạo theo Luật Nhà giáo",
+    "Nghĩa vụ và quyền của nhà giáo theo Luật Nhà giáo"
+   ],
+   "dung": 1,
+   "giaiThich": "Phát triển nghề nghiệp hướng tới phát triển đầy đủ phẩm chất, năng lực theo các tiêu chuẩn trong Chuẩn nghề nghiệp giáo viên. Các phương án khác là quy định về nghĩa vụ, nhiệm vụ hay trình độ, không phải đích của phát triển nghề nghiệp."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao giáo viên phải không ngừng học tập, nghiên cứu trong bối cảnh thế giới hiện đại?",
+   "pa": [
+    "Để giữ được vai trò chủ đạo trong quá trình dạy học, giáo dục",
+    "Để thay thế vai trò của các phương tiện thông tin hiện đại",
+    "Để giữ được vai trò quyết định chất lượng giáo dục",
+    "Để người học không phải tự tiếp thu kiến thức nữa"
+   ],
+   "dung": 0,
+   "giaiThich": "Người học có khả năng tiếp thu kiến thức qua các phương tiện thông tin hiện đại, nên giáo viên phải không ngừng học tập, nghiên cứu để giữ được vai trò chủ đạo trong quá trình dạy học, giáo dục."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phát triển nghề nghiệp giáo viên là yêu cầu và nhiệm vụ như thế nào đối với mỗi giáo viên?",
+   "pa": [
+    "Khuyến khích thực hiện trong giai đoạn đầu hoạt động nghề nghiệp",
+    "Bắt buộc phải thực hiện trong quá trình đào tạo ở trường sư phạm",
+    "Tự nguyện thực hiện theo nhu cầu của từng giáo viên và đơn vị",
+    "Bắt buộc phải thực hiện trong suốt quá trình hoạt động nghề nghiệp"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu phát triển nghề nghiệp giáo viên là yêu cầu và nhiệm vụ bắt buộc mà mỗi giáo viên phải thực hiện trong suốt quá trình hoạt động nghề nghiệp của mình."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phát triển nghề nghiệp giáo viên là quá trình tạo ra sự thay đổi ở đâu để gia tăng mức độ thích ứng với yêu cầu nghề nghiệp?",
+   "pa": [
+    "Trong chương trình đào tạo ở trường sư phạm",
+    "Trong lao động nghề nghiệp của mỗi giáo viên",
+    "Trong nội dung và phương pháp của nhà trường",
+    "Trong tổ chức và quản lí của tổ chuyên môn"
+   ],
+   "dung": 1,
+   "giaiThich": "Đây là quá trình tạo ra sự thay đổi trong lao động nghề nghiệp của mỗi giáo viên nhằm gia tăng mức độ thích ứng của bản thân với yêu cầu nghề nghiệp."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phát triển nghề nghiệp giáo viên, xét như hệ thống biện pháp, nhằm góp phần thực hiện điều gì?",
+   "pa": [
+    "Mục tiêu đào tạo của trường sư phạm",
+    "Mục tiêu phát triển của đội ngũ giáo viên",
+    "Mục tiêu giáo dục của nhà trường",
+    "Mục tiêu cải cách giáo dục của quốc gia"
+   ],
+   "dung": 2,
+   "giaiThich": "Phát triển nghề nghiệp giáo viên là hệ thống biện pháp tạo ra sự thay đổi trong phẩm chất, năng lực nghề nghiệp, gia tăng khả năng thích ứng, góp phần thực hiện mục tiêu giáo dục của nhà trường."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phát triển nghề nghiệp giáo viên phổ thông hiện nay cần đáp ứng yêu cầu nào?",
+   "pa": [
+    "Phát triển đầy đủ các tiêu chuẩn về phẩm chất, năng lực trong Chuẩn nghề nghiệp giáo viên",
+    "Phát triển đầy đủ các tiêu chuẩn về chuyên môn trong Chuẩn nghề nghiệp giáo viên",
+    "Phát triển một số phẩm chất, năng lực trọng tâm trong nhân cách giáo viên",
+    "Phát triển năng lực dạy học và giáo dục theo yêu cầu của từng cấp học"
+   ],
+   "dung": 0,
+   "giaiThich": "Có hai yêu cầu: đảm bảo phát triển đầy đủ phẩm chất, năng lực của giáo viên, và đảm bảo phát triển đầy đủ các tiêu chuẩn về phẩm chất, năng lực trong Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Việc phát triển nghề nghiệp giáo viên bằng các hoạt động chính thức và không chính thức được nêu theo nguồn nào?",
+   "pa": [
+    "Báo cáo của Uỷ ban quốc tế về giáo dục thế kỉ XXI",
+    "Tổ chức Hợp tác và Phát triển Kinh tế (OECD), 2009",
+    "Bautista và Ortega-Ruiz, 2015",
+    "Raja Roy Singh, 1994"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu dẫn OECD (2009) về việc phát triển nghề nghiệp có thể thực hiện bằng cả hoạt động chính thức và không chính thức. Bautista & Ortega-Ruiz (2015) nói về cộng đồng học tập chuyên môn."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phát triển nghề nghiệp giáo viên còn có thể thực hiện thông qua quá trình nào?",
+   "pa": [
+    "Đào tạo và bồi dưỡng ngắn hạn",
+    "Tự học và nghiên cứu thường xuyên",
+    "Đào tạo và bồi dưỡng lâu dài",
+    "Sinh hoạt chuyên môn và tập huấn"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu việc phát triển nghề nghiệp có thể thực hiện thông qua quá trình đào tạo và bồi dưỡng lâu dài."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tổ, nhóm chuyên môn có vai trò quan trọng nào đối với hiệu trưởng?",
+   "pa": [
+    "Thay hiệu trưởng quyết định các hoạt động của nhà trường",
+    "Giúp hiệu trưởng kiểm tra, đánh giá chất lượng giáo viên",
+    "Giúp hiệu trưởng xây dựng chương trình giáo dục nhà trường",
+    "Giúp hiệu trưởng điều hành và triển khai các hoạt động của nhà trường"
+   ],
+   "dung": 3,
+   "giaiThich": "Vai trò quan trọng của tổ, nhóm chuyên môn là giúp hiệu trưởng điều hành và triển khai thực hiện các hoạt động của nhà trường, trong đó trung tâm là hoạt động dạy học và giáo dục."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Tổ chuyên môn chịu trách nhiệm về những gì?",
+   "pa": [
+    "Chất lượng dạy học, giáo dục học sinh",
+    "Chất lượng bồi dưỡng, đánh giá giáo viên",
+    "Chất lượng quản lí, điều hành nhà trường",
+    "Chất lượng chương trình, kế hoạch giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Tổ chuyên môn chịu trách nhiệm về chất lượng dạy học, giáo dục học sinh, trực tiếp quản lí lao động và đoàn kết các giáo viên trong tổ theo nhiệm vụ quy định."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tổ chuyên môn trực tiếp thực hiện hoạt động bồi dưỡng giáo viên nhằm mục đích gì?",
+   "pa": [
+    "Phát hiện giáo viên giỏi để đề nghị khen thưởng và bổ nhiệm vị trí quản lí",
+    "Đánh giá xếp loại giáo viên hằng năm theo chuẩn nghề nghiệp",
+    "Phát hiện điểm mạnh, điểm yếu, thuận lợi, khó khăn của từng giáo viên để rèn luyện, phát triển năng lực",
+    "Hướng dẫn giáo viên mới hoàn thành chương trình tập sự theo quy định"
+   ],
+   "dung": 2,
+   "giaiThich": "Tổ chuyên môn là nơi trực tiếp bồi dưỡng giáo viên, phát hiện điểm mạnh, điểm yếu, thuận lợi, khó khăn của từng giáo viên để rèn luyện và phát triển năng lực chuyên môn, nghiệp vụ."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Bautista và Ortega-Ruiz (2015), cộng đồng học tập chuyên môn được xem là phương tiện để làm gì?",
+   "pa": [
+    "Thực hiện việc đánh giá giáo viên khách quan, tăng sự hài lòng của giáo viên, nâng cao uy tín nhà trường",
+    "Thực hiện việc bồi dưỡng chuyên môn, tăng sự hài lòng của phụ huynh, thúc đẩy thành tích học sinh",
+    "Thực hiện việc ra quyết định tập trung, tăng sự hài lòng của giáo viên, thúc đẩy thành tích nhà trường",
+    "Thực hiện việc ra quyết định mang tính hợp tác, tăng sự hài lòng của giáo viên, thúc đẩy thành tích học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Khi giáo viên cộng tác trong thực hành lớp học hiệu quả, cộng đồng học tập chuyên môn là phương tiện ra quyết định mang tính hợp tác, tăng cường sự hài lòng của giáo viên và thúc đẩy thành tích của học sinh."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động sinh hoạt chuyên môn theo hướng nào được tài liệu nêu?",
+   "pa": [
+    "Nghiên cứu bài học, sinh hoạt chuyên đề, thi giáo viên giỏi, thao giảng tập thể",
+    "Nghiên cứu bài học, sinh hoạt chuyên đề, nghiên cứu khoa học sư phạm ứng dụng, dự giờ học hỏi kinh nghiệm",
+    "Nghiên cứu chương trình, sinh hoạt chuyên đề, nghiên cứu khoa học, dự giờ đồng nghiệp",
+    "Nghiên cứu bài học, sinh hoạt chuyên đề, hội thảo khoa học, tập huấn tại chỗ"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu: sinh hoạt chuyên môn theo hướng nghiên cứu bài học, sinh hoạt chuyên đề, thực hiện nghiên cứu khoa học sư phạm ứng dụng, dự giờ, học hỏi kinh nghiệm của đồng nghiệp tại đơn vị hoặc cụm đơn vị."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nhận định nào đúng về việc giải quyết khó khăn chuyên môn thông qua tương tác, hợp tác thường xuyên giữa các giáo viên?",
+   "pa": [
+    "Hiệu quả hơn so với việc giải quyết theo từng cá nhân",
+    "Hiệu quả tương đương với việc giải quyết theo từng cá nhân",
+    "Chỉ hiệu quả khi có sự chỉ đạo trực tiếp của hiệu trưởng",
+    "Chỉ hiệu quả khi giáo viên cùng độ tuổi, cùng số năm kinh nghiệm"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu các vấn đề khó khăn trong chuyên môn có thể giải quyết hiệu quả hơn so với việc giải quyết theo từng cá nhân; giáo viên nhiều và ít kinh nghiệm cùng chia sẻ, củng cố, bổ sung cho nhau."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đợt tập huấn là cơ hội để giáo viên làm gì?",
+   "pa": [
+    "Trao đổi trực tiếp với chuyên gia và giao lưu với đồng nghiệp ở nhiều đơn vị, địa phương",
+    "Trao đổi trực tiếp với cha mẹ học sinh và giao lưu với đồng nghiệp cùng trường",
+    "Tự đánh giá năng lực và xây dựng kế hoạch phát triển nghề nghiệp cá nhân",
+    "Hợp tác nghiên cứu bài học và dự giờ đồng nghiệp trong cùng tổ chuyên môn"
+   ],
+   "dung": 0,
+   "giaiThich": "Những đợt tập huấn là cơ hội để giáo viên trực tiếp tiếp xúc, trao đổi với các chuyên gia, đồng thời giao lưu, học hỏi nghề nghiệp từ đồng nghiệp ở nhiều đơn vị, địa phương khác nhau."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mô hình hiệu quả đang được phổ biến gần đây ở Việt Nam trong hình thức kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp là gì?",
+   "pa": [
+    "Tổ chuyên môn liên trường do phòng giáo dục điều hành, giáo viên giỏi phụ trách bồi dưỡng",
+    "Cộng đồng học tập trực tuyến, giáo viên mới tự học qua học liệu số do sở giáo dục cung cấp",
+    "Cộng đồng học tập gồm nhóm cố vấn, huấn luyện, giáo viên có kinh nghiệm quan sát và huấn luyện giáo viên mới",
+    "Nhóm nghiên cứu bài học, giáo viên có kinh nghiệm chấm điểm giờ dạy của giáo viên mới"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu việc hình thành các cộng đồng học tập gồm các nhóm cố vấn, huấn luyện, trong đó các giáo viên có kinh nghiệm quan sát, huấn luyện cho giáo viên mới là mô hình hiệu quả đang phổ biến ở Việt Nam."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Học liệu số được tài liệu hiểu là gì?",
+   "pa": [
+    "Phần mềm và thiết bị công nghệ thông tin được dùng để tổ chức dạy học và giáo dục",
+    "Tài liệu, dữ liệu thông tin được số hoá, chỉ dùng cho việc bồi dưỡng giáo viên",
+    "Hệ thống mạng viễn thông phục vụ hoạt động học tập, tập huấn qua mạng",
+    "Tài liệu, dữ liệu thông tin, tài nguyên được số hoá, lưu trữ phục vụ dạy học và giáo dục học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Học liệu số là các tài liệu, dữ liệu thông tin, tài nguyên được số hoá, lưu trữ phục vụ cho việc dạy học và giáo dục học sinh."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Học liệu số là tập hợp phương tiện điện tử nào sau đây được tài liệu nêu?",
+   "pa": [
+    "Mạng Internet, thiết bị công nghệ thông tin, phần mềm quản lí",
+    "Bản trình chiếu, bảng dữ liệu, thí nghiệm mô phỏng",
+    "Google Drive, One Drive, Microsoft Teams",
+    "Hội thảo trực tuyến, tập huấn qua mạng, nhóm thảo luận"
+   ],
+   "dung": 1,
+   "giaiThich": "Học liệu số gồm giáo trình, sách giáo khoa, tài liệu tham khảo điện tử, bài kiểm tra đánh giá điện tử, bản trình chiếu, bảng dữ liệu, tệp âm thanh, hình ảnh, video, bài giảng điện tử, phần mềm dạy học, thí nghiệm mô phỏng... Các ứng dụng chia sẻ, thảo luận là phương tiện hỗ trợ trao đổi, không phải học liệu."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Google Drive, One Drive thuộc nhóm ứng dụng công nghệ thông tin nào được tài liệu nêu?",
+   "pa": [
+    "Các ứng dụng cho phép chia sẻ dữ liệu chung",
+    "Các ứng dụng thảo luận, trao đổi trực tuyến",
+    "Các ứng dụng tổ chức tập huấn qua mạng",
+    "Các ứng dụng quản lí học liệu điện tử"
+   ],
+   "dung": 0,
+   "giaiThich": "Google Drive, One Drive là ứng dụng chia sẻ dữ liệu chung; Zalo, Skype, Microsoft Teams, Google Meet là ứng dụng thảo luận, trao đổi trực tuyến."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Zalo, Skype, Microsoft Teams, Google Meet thuộc nhóm ứng dụng nào?",
+   "pa": [
+    "Các ứng dụng cho phép chia sẻ dữ liệu chung",
+    "Các ứng dụng quản lí học liệu số",
+    "Các ứng dụng thảo luận, trao đổi trực tuyến",
+    "Các ứng dụng thí nghiệm mô phỏng"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu xếp Zalo, Skype, Microsoft Teams, Google Meet vào các ứng dụng thảo luận, trao đổi trực tuyến, hỗ trợ lẫn nhau giữa các giáo viên trong nhóm chuyên môn."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ứng dụng công nghệ thông tin trong bồi dưỡng, tập huấn qua mạng là việc sử dụng những gì?",
+   "pa": [
+    "Thiết bị công nghệ thông tin, phần mềm, giáo trình điện tử và mạng nội bộ nhà trường",
+    "Thiết bị công nghệ thông tin, học liệu điện tử và các ứng dụng chia sẻ dữ liệu chung",
+    "Phần mềm, học liệu điện tử, mạng viễn thông và tư vấn trực tiếp của chuyên gia",
+    "Thiết bị công nghệ thông tin, phần mềm, học liệu điện tử và mạng viễn thông (chủ yếu là Internet)"
+   ],
+   "dung": 3,
+   "giaiThich": "Đó là sử dụng các thiết bị công nghệ thông tin, phần mềm, học liệu điện tử và mạng viễn thông (chủ yếu là mạng Internet) hỗ trợ các hoạt động học tập, tập huấn nhằm đổi mới nội dung, phương pháp, hình thức tổ chức tập huấn."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, chương trình đào tạo, bồi dưỡng nhà giáo KHÔNG gồm loại nào?",
+   "pa": [
+    "Đào tạo đáp ứng trình độ chuẩn",
+    "Bồi dưỡng theo nguyện vọng cá nhân",
+    "Bồi dưỡng thường xuyên",
+    "Bồi dưỡng theo chuẩn nghề nghiệp"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 1 Điều 29 gồm: đào tạo đáp ứng trình độ chuẩn, nâng cao trình độ; bồi dưỡng theo chuẩn nghề nghiệp; bồi dưỡng theo tiêu chuẩn, chức danh, chức vụ lãnh đạo, quản lý; bồi dưỡng thường xuyên."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, khi tham gia đào tạo, bồi dưỡng, nhà giáo có trách nhiệm ý thức về điều gì?",
+   "pa": [
+    "Tự học, học tập suốt đời, phát triển nghề nghiệp liên tục",
+    "Tự học, nghiên cứu khoa học, chuyển giao công nghệ",
+    "Tự học, tự bồi dưỡng, đổi mới phương pháp dạy học",
+    "Học tập suốt đời, nâng cao trình độ lý luận chính trị"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm c khoản 1 Điều 30: có ý thức tự học, học tập suốt đời, phát triển nghề nghiệp liên tục."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, thời gian tham gia đào tạo, bồi dưỡng theo chương trình quy định được tính thế nào?",
+   "pa": [
+    "Tính vào thời gian nghỉ hè hằng năm",
+    "Tính vào thời gian giữ hạng chức danh",
+    "Không tính vào thời gian công tác",
+    "Tính vào thời gian công tác liên tục"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm a khoản 2 Điều 30: thời gian tham gia đào tạo, bồi dưỡng theo chương trình tại khoản 1 Điều 29 được tính vào thời gian công tác liên tục của nhà giáo."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nội dung đánh giá định kỳ đối với nhà giáo dựa trên cơ sở nào?",
+   "pa": [
+    "Kết quả học tập của học sinh lớp nhà giáo phụ trách",
+    "Chuẩn nghề nghiệp nhà giáo và quy định pháp luật liên quan",
+    "Ý kiến nhận xét của tổ chuyên môn và cha mẹ học sinh",
+    "Số tiết dạy và số giờ bồi dưỡng thường xuyên"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 2 Điều 22: nội dung đánh giá đối với nhà giáo theo chuẩn nghề nghiệp nhà giáo và quy định khác của pháp luật có liên quan; khoản 1: đánh giá định kỳ theo năm hoặc năm học."
+  }
+ ]
+}

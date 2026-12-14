@@ -1,0 +1,566 @@
+{
+ "id": "1-1-2_bo-de",
+ "ten": "Vị trí, vai trò của giáo viên",
+ "ngay": "2026-12-11",
+ "cau": [
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, giáo viên là lực lượng như thế nào đối với thế hệ trẻ?",
+   "pa": [
+    "Chủ yếu truyền thụ tri thức",
+    "Trực tiếp quản lý và đánh giá",
+    "Gián tiếp định hướng và hỗ trợ",
+    "Trực tiếp giáo dục và đào tạo"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên là lực lượng trực tiếp giáo dục và đào tạo thế hệ trẻ, tức thế hệ tương lai của đất nước. Các phương án còn lại đổi \"trực tiếp\" thành \"gián tiếp\", hoặc thu hẹp vai trò thành quản lý, đánh giá hay truyền thụ tri thức."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, để nền văn hoá nhân loại và dân tộc trở thành cơ sở xây dựng nhân cách thế hệ trẻ, thế hệ trẻ phải được rèn luyện theo phương thức nào?",
+   "pa": [
+    "Phương thức giáo dục gia đình thông qua vai trò của cha mẹ",
+    "Phương thức giáo dục nhà trường thông qua vai trò của người giáo viên",
+    "Phương thức giáo dục xã hội thông qua vai trò của cộng đồng",
+    "Phương thức tự giáo dục thông qua các phương tiện công nghệ"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu đó là phương thức đặc biệt – phương thức giáo dục nhà trường thông qua vai trò người giáo viên. Gia đình, xã hội tham gia giáo dục nhưng không phải phương thức đặc biệt này."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì giai đoạn học ở nhà trường là giai đoạn nhân cách phát triển mạnh nhất, nên tác động của giáo viên có ý nghĩa gì?",
+   "pa": [
+    "Vừa kích thích vừa tham vấn học tập",
+    "Vừa truyền đạt vừa tổ chức hoạt động",
+    "Vừa đặt nền móng vừa định hướng",
+    "Vừa đánh giá vừa điều chỉnh rèn luyện"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu: giai đoạn học ở nhà trường là giai đoạn phát triển mạnh nhất của nhân cách, nên tác động của giáo viên vừa đặt nền móng vừa định hướng. Các phương án còn lại đều có trong tài liệu nhưng ở chỗ khác: \"truyền đạt và tổ chức\" là vai trò thứ nhất của giáo viên (hướng dẫn thế hệ trẻ lĩnh hội tri thức, kỹ năng, giá trị); \"kích thích, tham vấn, đánh giá, điều chỉnh\" là các việc giáo viên làm với hoạt động học tập, rèn luyện của học sinh, không phải ý nghĩa của tác động trong giai đoạn này."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình ảnh giáo viên là \"người chuyển giao ngọn đuốc của nền văn minh\" gắn với ai?",
+   "pa": [
+    "Chủ tịch Hồ Chí Minh",
+    "Phạm Văn Đồng",
+    "Comenxki",
+    "Ủy ban quốc tế về giáo dục thế kỷ XXI"
+   ],
+   "dung": 2,
+   "giaiThich": "Comenxki gọi giáo viên là người chuyển giao ngọn đuốc của nền văn minh. Chủ tịch Hồ Chí Minh coi nghề đào tạo những thế hệ sau là nghề vẻ vang nhất; Phạm Văn Đồng coi nghề dạy học là nghề sáng tạo bậc nhất; Ủy ban quốc tế nhấn mạnh vai trò quyết định của giáo viên trong chuẩn bị thế hệ trẻ."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Bên cạnh hình ảnh ngọn đuốc, giáo viên còn được ví là \"sợi dây chuyền\" giữa những gì?",
+   "pa": [
+    "Giữa các thế hệ",
+    "Giữa gia đình và nhà trường",
+    "Giữa các nền văn hóa",
+    "Giữa nhà trường và xã hội"
+   ],
+   "dung": 0,
+   "giaiThich": "Comenxki ví giáo viên là sợi dây chuyền giữa các thế hệ. Các phương án còn lại đổi đối tượng được nối, không có trong tài liệu; ý gần nhất là \"dấu nối văn hóa\" nhưng đó là mắt xích giữa văn hóa xã hội và việc tái sản xuất văn hóa ở thế hệ trẻ."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Báo cáo của Ủy ban quốc tế về giáo dục thế kỷ XXI, giáo viên giữ vai trò quyết định trong việc gì?",
+   "pa": [
+    "Đào tạo nguồn nhân lực chất lượng cho toàn xã hội",
+    "Bảo đảm chất lượng giáo dục cho mỗi quốc gia, dân tộc",
+    "Chuyển giao ngọn đuốc văn minh giữa các thế hệ",
+    "Chuẩn bị thế hệ trẻ xây dựng tương lai nhân loại"
+   ],
+   "dung": 3,
+   "giaiThich": "Báo cáo nhấn mạnh vai trò quyết định của giáo viên trong việc chuẩn bị thế hệ trẻ xây dựng tương lai nhân loại. Vai trò quyết định chất lượng giáo dục là nội dung Nghị quyết Trung ương 2 khóa VIII; \"ngọn đuốc văn minh\" là của Comenxki; \"nguồn nhân lực cho xã hội\" là mục đích giáo dục của hoạt động sư phạm."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Văn bản nào của Đảng được tài liệu dẫn khi khẳng định vai trò của đội ngũ giáo viên?",
+   "pa": [
+    "Nghị quyết Hội nghị Trung ương 3 khóa VIII",
+    "Nghị quyết Hội nghị Trung ương 2 khóa VII",
+    "Nghị quyết Hội nghị Trung ương 2 khóa VIII",
+    "Nghị quyết Hội nghị Trung ương 2 khóa IX"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu dẫn Nghị quyết Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa VIII. Các phương án còn lại sai số hội nghị (lần thứ ba) hoặc số khóa (VII, IX)."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết Trung ương 2 khóa VIII, đội ngũ giáo viên giữ vai trò quyết định điều gì?",
+   "pa": [
+    "Chất lượng giáo dục",
+    "Tương lai nhân loại",
+    "Sự phát triển xã hội",
+    "Nhân cách người học"
+   ],
+   "dung": 0,
+   "giaiThich": "Nghị quyết khẳng định đội ngũ giáo viên giữ vai trò quyết định chất lượng giáo dục; phần ý chính cần nhớ cũng nhắc lại ý nghề giáo quyết định chất lượng giáo dục. \"Tương lai nhân loại\" gắn với Báo cáo của Ủy ban quốc tế; hai phương án còn lại không phải nội dung Nghị quyết theo tài liệu."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết Trung ương 2 khóa VIII, đội ngũ giáo viên được xã hội đối xử như thế nào?",
+   "pa": [
+    "Được xã hội coi trọng",
+    "Được xã hội tôn vinh",
+    "Được xã hội ưu đãi",
+    "Được xã hội bảo vệ"
+   ],
+   "dung": 1,
+   "giaiThich": "Nghị quyết khẳng định đội ngũ giáo viên được xã hội tôn vinh. \"Được xã hội coi trọng\" là cách tài liệu giới thiệu nghề giáo ở phần mở đầu; \"ưu đãi\", \"bảo vệ\" không có trong Nghị quyết theo tài liệu."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, Chủ tịch Hồ Chí Minh nhận định gì về nghề đào tạo những thế hệ sau?",
+   "pa": [
+    "Là nghề cao quý nhất",
+    "Là nghề khó khăn nhất",
+    "Là nghề vẻ vang nhất",
+    "Là nghề sáng tạo bậc nhất"
+   ],
+   "dung": 2,
+   "giaiThich": "Chủ tịch Hồ Chí Minh coi nghề đào tạo những thế hệ sau là nghề vẻ vang nhất. \"Sáng tạo bậc nhất\" là nhận định của Phạm Văn Đồng về nghề dạy học; \"cao quý\" là cách tài liệu giới thiệu nghề giáo, không phải nhận định của Chủ tịch Hồ Chí Minh; \"khó khăn nhất\" không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ngoài định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giáo viên còn làm gì với hoạt động học tập, rèn luyện của học sinh?",
+   "pa": [
+    "Giúp đỡ, giám sát và uốn nắn",
+    "Giúp đỡ, đánh giá và điều chỉnh",
+    "Quản lý, đánh giá và điều chỉnh",
+    "Giúp đỡ, kiểm tra và xếp loại"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu liệt kê đủ: định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giúp đỡ, đánh giá và điều chỉnh. Các phương án còn lại thay một hoặc hai từ bằng \"kiểm tra, xếp loại\", \"quản lý\", \"giám sát, uốn nắn\"."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Phủ định",
+   "hoi": "Việc nào KHÔNG được tài liệu nêu trong vai trò của giáo viên đối với hoạt động học tập, rèn luyện của học sinh?",
+   "pa": [
+    "Kích thích",
+    "Định hướng",
+    "Tham vấn",
+    "Kiểm soát"
+   ],
+   "dung": 3,
+   "giaiThich": "Kiểm soát không có trong danh sách. Kích thích, tham vấn, định hướng đều thuộc các việc giáo viên làm với hoạt động học tập, rèn luyện của học sinh."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong xu hướng \"lấy người học làm trung tâm\", giáo viên vẫn giữ vai trò gì?",
+   "pa": [
+    "Vai trò chủ đạo",
+    "Vai trò trung tâm",
+    "Vai trò thứ yếu",
+    "Vai trò phụ trợ"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu khẳng định xu hướng này không làm giảm vai trò chủ đạo của giáo viên. \"Trung tâm\" là vị trí của người học trong xu hướng này; \"phụ trợ\", \"thứ yếu\" trái với tài liệu."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tài liệu cho rằng xu hướng \"lấy người học làm trung tâm\" đòi hỏi gì ở giáo viên?",
+   "pa": [
+    "Nhường quyền tổ chức cho học sinh",
+    "Càng cần trình độ chuyên môn cao",
+    "Chú trọng hơn kỹ năng quản lý lớp",
+    "Giảm bớt việc truyền thụ tri thức"
+   ],
+   "dung": 1,
+   "giaiThich": "Theo tài liệu, giáo viên càng cần trình độ chuyên môn cao để đảm nhiệm vai trò chủ đạo. Ba phương án còn lại không có trong tài liệu; \"nhường quyền tổ chức\" còn trái với vai trò tổ chức của giáo viên."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, giáo viên còn giáo dục nhân cách học sinh bằng gì?",
+   "pa": [
+    "Hệ thống nội quy của nhà trường",
+    "Chính tri thức chuyên môn của mình",
+    "Phương tiện dạy học hiện đại",
+    "Chính nhân cách mẫu mực của mình"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên giáo dục nhân cách học sinh bằng chính nhân cách mẫu mực của mình, phù hợp với ý nhân cách giáo viên là công cụ quan trọng nhất của hoạt động sư phạm. Tri thức và phương tiện dạy học là công cụ nhưng không phải điều tài liệu nêu ở ý này; nội quy không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Phần ý chính cần nhớ xác định vai trò cốt lõi của giáo viên trong nhà trường là gì?",
+   "pa": [
+    "Lực lượng trực tiếp, người truyền đạt và đánh giá",
+    "Lực lượng chủ đạo, người định hướng và tổ chức",
+    "Lực lượng chủ đạo, người quản lý và kiểm tra",
+    "Lực lượng hỗ trợ, người định hướng và tổ chức"
+   ],
+   "dung": 1,
+   "giaiThich": "Vai trò cốt lõi: giáo viên là lực lượng chủ đạo trong hoạt động giáo dục ở nhà trường, đồng thời là người định hướng và tổ chức. Các phương án còn lại thay \"chủ đạo\" bằng \"trực tiếp\", \"hỗ trợ\", hoặc thay \"định hướng và tổ chức\" bằng \"truyền đạt, đánh giá\", \"quản lý, kiểm tra\"."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo phần ý chính cần nhớ, điều gì là điều kiện cốt lõi vì nghề giáo giữ vai trò quyết định chất lượng giáo dục?",
+   "pa": [
+    "Rèn luyện nhân cách và năng lực nghề nghiệp",
+    "Bồi dưỡng chuyên môn và nghiệp vụ sư phạm",
+    "Rèn luyện phẩm chất và lối sống nhà giáo",
+    "Rèn luyện tri thức và kỹ năng giảng dạy"
+   ],
+   "dung": 0,
+   "giaiThich": "Phần ý chính ghi: rèn luyện nhân cách và năng lực nghề nghiệp là điều kiện cốt lõi. \"Bồi dưỡng chuyên môn, nghiệp vụ\" là quyền của nhà giáo theo Luật Giáo dục 2019; hai phương án còn lại đổi \"nhân cách và năng lực nghề nghiệp\" thành nội dung hẹp hơn."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Chủ tịch Hồ Chí Minh nói: “Nếu không có thầy giáo thì không có giáo dục, không có cán bộ thì nói gì đến ___ và ___”. Điền vào chỗ trống.",
+   "pa": [
+    "kinh tế / văn hóa",
+    "giáo dục / văn hóa",
+    "xã hội / văn hóa",
+    "vật chất / văn hóa"
+   ],
+   "dung": 0,
+   "giaiThich": "Câu nói đầy đủ nhắc tới kinh tế và văn hóa."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo nhà thơ Ấn Độ Tagore: “Giáo dục một người thầy được cả một ___”. Điền vào chỗ trống.",
+   "pa": [
+    "gia đình",
+    "xã hội",
+    "người đàn ông",
+    "người đàn bà"
+   ],
+   "dung": 1,
+   "giaiThich": "Tagore: “Giáo dục một người thầy được cả một xã hội”, nhấn mạnh vai trò của giáo viên đối với xã hội."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Cụm từ nào miêu tả rõ nhất vai trò, trọng trách của giáo viên?",
+   "pa": [
+    "“Dũng sĩ áo trắng”",
+    "“Bàn tay thầm lặng”",
+    "“Sợi dây chuyền giữa các thế hệ”",
+    "“Người bảo vệ công lý”"
+   ],
+   "dung": 2,
+   "giaiThich": "Comenxki gọi giáo viên là người chuyển giao ngọn đuốc của nền văn minh, “sợi dây chuyền giữa các thế hệ”."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hồ Chí Minh nói: “Người thầy giáo tốt là những ___”. Điền vào chỗ trống.",
+   "pa": [
+    "anh hùng vô danh",
+    "chiến sĩ mặt trận",
+    "người lính vẻ vang",
+    "anh hùng áo vải"
+   ],
+   "dung": 0,
+   "giaiThich": "Câu nói của Hồ Chí Minh: người thầy giáo tốt là những anh hùng vô danh."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo F. Đixtecvec: “người giáo viên giỏi biết dạy cho trò ___ chân lí”. Điền vào chỗ trống.",
+   "pa": [
+    "khám phá",
+    "nghiên cứu",
+    "tìm kiếm",
+    "đi tìm"
+   ],
+   "dung": 3,
+   "giaiThich": "Câu nói: người giáo viên bình thường mang chân lí đến cho trò, người giáo viên giỏi biết dạy cho trò đi tìm chân lí."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, chức năng chính của giáo viên là gì?",
+   "pa": [
+    "Đặt nền móng và định hướng cho học sinh",
+    "Hướng dẫn thế hệ trẻ lĩnh hội tri thức và giá trị",
+    "Hình thành và phát triển toàn diện nhân cách",
+    "Làm mắt xích giữa văn hóa xã hội và thế hệ trẻ"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu chức năng chính của giáo viên là hình thành và phát triển toàn diện nhân cách; trách nhiệm này thuộc về toàn xã hội, gia đình và nhà trường, trong đó đội ngũ giáo viên có trách nhiệm lớn nhất. Các phương án còn lại là những ý có thật nhưng thuộc gạch đầu dòng khác trong vai trò của giáo viên: \"đặt nền móng và định hướng\" là ý nghĩa tác động của giáo viên trong giai đoạn học ở nhà trường; \"hướng dẫn lĩnh hội tri thức, giá trị\" là vai trò truyền đạt và tổ chức; \"mắt xích\" là vai trò dấu nối văn hóa."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhận định \"Không một hệ thống giáo dục nào có thể vươn cao quá tầm những giáo viên làm việc cho nó\" là của ai?",
+   "pa": [
+    "Tagore",
+    "Raja Roy Singh",
+    "Cômenxki",
+    "A. F. Đixtecvec"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhận định này của Raja Roy Singh (1994). Tagore nói về việc giáo dục một người thầy được cả một xã hội; Cômenxki gọi giáo viên là người chuyển giao ngọn đuốc văn minh; Đixtecvec nói về giáo viên giỏi biết dạy trò đi tìm chân lí."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Raja Roy Singh, thành công của các cuộc cải cách giáo dục phụ thuộc dứt khoát vào những yếu tố nào?",
+   "pa": [
+    "\"Ý chí muốn thay đổi\" cũng như chương trình giáo dục",
+    "Chất lượng giáo viên cũng như điều kiện cơ sở vật chất",
+    "\"Ý chí muốn thay đổi\" cũng như chất lượng giáo viên",
+    "Chất lượng giáo viên cũng như sự đồng thuận của gia đình"
+   ],
+   "dung": 2,
+   "giaiThich": "Raja Roy Singh nhấn mạnh thành công cải cách giáo dục phụ thuộc dứt khoát vào \"ý chí muốn thay đổi\" cũng như chất lượng giáo viên. Các phương án nhiễu thay một vế bằng chương trình, cơ sở vật chất, sự đồng thuận của gia đình – những yếu tố không được nêu."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhận định \"người giáo viên bình thường mang chân lí đến cho trò\" là của ai?",
+   "pa": [
+    "Raja Roy Singh",
+    "Cômenxki",
+    "Tagore",
+    "A. F. Đixtecvec"
+   ],
+   "dung": 3,
+   "giaiThich": "Đó là nhận định của nhà sư phạm dân chủ người Đức A. F. Đixtecvec. Raja Roy Singh nói về tầm vóc hệ thống giáo dục theo tầm giáo viên; Cômenxki nói về chức vụ quang vinh; Tagore nói về giáo dục một người thầy được cả xã hội."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Câu \"Đảng và nhân dân ta giao phó việc dạy dỗ con em mình cho các giáo viên...\" được tài liệu gắn với ai?",
+   "pa": [
+    "Cố Tổng Bí thư Lê Duẩn",
+    "Cố Chủ tịch Hồ Chí Minh",
+    "Cố Thủ tướng Phạm Văn Đồng",
+    "Nhà thơ Tagore"
+   ],
+   "dung": 0,
+   "giaiThich": "Câu này là của Cố Tổng Bí thư Lê Duẩn, nói về việc phó thác cho giáo viên sứ mệnh đào tạo thế hệ tương lai cho cả dân tộc. Hồ Chí Minh nói về nghề vẻ vang và \"không có thầy giáo thì không có giáo dục\"; Phạm Văn Đồng nói nghề dạy học là nghề sáng tạo bậc nhất (ở mục khác)."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Lê Duẩn, việc giao phó con em cho các giáo viên cũng là phó thác cho họ sứ mệnh gì?",
+   "pa": [
+    "Giữ gìn và phát huy tinh hoa văn hoá của dân tộc",
+    "Xây dựng chủ nghĩa xã hội và chủ nghĩa cộng sản",
+    "Đào tạo thế hệ tương lai cho cả dân tộc",
+    "Chuẩn bị nguồn nhân lực cho công cuộc xây dựng đất nước"
+   ],
+   "dung": 2,
+   "giaiThich": "Lê Duẩn nói giao phó con em cho giáo viên cũng là phó thác sứ mệnh đào tạo thế hệ tương lai cho cả dân tộc. \"Xây dựng chủ nghĩa xã hội và chủ nghĩa cộng sản\" là lời Hồ Chí Minh về nghề đào tạo thế hệ sau."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Hồ Chí Minh, vấn đề then chốt quyết định chất lượng giáo dục là gì?",
+   "pa": [
+    "Xây dựng đội ngũ giáo viên được xã hội tôn vinh và có địa vị cao trong xã hội",
+    "Xây dựng đội ngũ đông đảo người làm công tác giáo dục yêu nghề, yêu trường, hết lòng thương yêu học sinh",
+    "Xây dựng đội ngũ giáo viên có ý chí muốn thay đổi và tiến hành cải cách giáo dục",
+    "Xây dựng đội ngũ giáo viên có trình độ chuyên môn cao theo xu hướng lấy người học làm trung tâm"
+   ],
+   "dung": 1,
+   "giaiThich": "Hồ Chí Minh chỉ rõ vấn đề then chốt là xây dựng đội ngũ đông đảo người làm công tác giáo dục yêu nghề, yêu trường, hết lòng thương yêu, chăm sóc, giáo dục học sinh. \"Được xã hội tôn vinh\" là ý của Nghị quyết TW2 khóa VIII; \"ý chí muốn thay đổi\" là của Raja Roy Singh."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Cômenxki coi chức vụ mà xã hội trao cho người giáo viên là chức vụ như thế nào?",
+   "pa": [
+    "Quang vinh, dưới ánh mặt trời không có chức vụ nào ưu việt hơn",
+    "Vẻ vang nhất, dù tên tuổi không được đăng trên báo",
+    "Sáng tạo bậc nhất, vì sáng tạo ra những con người sáng tạo",
+    "Cao quý nhất, vì chuyển giao ngọn đuốc cho thế hệ sau mãi mãi"
+   ],
+   "dung": 0,
+   "giaiThich": "Cômenxki coi đó là chức vụ quang vinh mà dưới ánh mặt trời này không có chức vụ nào ưu việt cho bằng. \"Vẻ vang nhất\" là lời Hồ Chí Minh; \"sáng tạo bậc nhất\" là lời Phạm Văn Đồng."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Báo cáo của Uỷ ban quốc tế về giáo dục thế kỉ XXI, giáo viên cần rèn luyện cho thế hệ trẻ một trí tuệ nghiêm túc cùng với những gì?",
+   "pa": [
+    "Tình cảm sâu sắc, tinh thần đoàn kết và tính sáng tạo ngày càng cao",
+    "Ý thức toàn cầu hoá, thông cảm lẫn nhau và tính độc lập ngày càng cao",
+    "Tình cảm sâu sắc, thông cảm lẫn nhau và tính tự giác ngày càng cao",
+    "Tình cảm sâu sắc, thông cảm lẫn nhau và tính độc lập ngày càng cao"
+   ],
+   "dung": 3,
+   "giaiThich": "Báo cáo nêu giáo viên phải rèn luyện cho thế hệ trẻ trí tuệ nghiêm túc, tình cảm sâu sắc, thông cảm lẫn nhau cùng với tính độc lập ngày càng cao. Các phương án nhiễu thay một từ khóa (đoàn kết, sáng tạo, toàn cầu hoá, tự giác)."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tác động giáo dục của giáo viên trong nhà trường ảnh hưởng đến phát triển nhân cách người học như thế nào?",
+   "pa": [
+    "Vừa sâu sắc vừa toàn diện",
+    "Vừa sâu sắc vừa nhanh chóng",
+    "Vừa toàn diện vừa tự phát",
+    "Vừa trực tiếp vừa ngắn hạn"
+   ],
+   "dung": 0,
+   "giaiThich": "Vì tác động có mục đích, kế hoạch, chương trình, nội dung, phương pháp khoa học, phù hợp từng lứa tuổi nên ảnh hưởng đến phát triển nhân cách vừa sâu sắc vừa toàn diện."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong quá trình giáo dục có nhiều nhân tố tham gia, giáo dục nhà trường đóng vai trò chủ đạo và giáo viên là lực lượng gì?",
+   "pa": [
+    "Quyết định",
+    "Duy nhất",
+    "Trung tâm",
+    "Nòng cốt"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu giáo dục nhà trường đóng vai trò chủ đạo và giáo viên là lực lượng nòng cốt. \"Trung tâm\" gắn với xu hướng lấy người học làm trung tâm; \"quyết định\" gắn với đội ngũ giáo viên quyết định chất lượng giáo dục; \"duy nhất\" là tuyệt đối hoá, không đúng."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, thành tựu khoa học công nghệ đối với vai trò của giáo viên như thế nào?",
+   "pa": [
+    "Tạo thuận lợi cho hoạt động giáo dục và dần thay thế khâu truyền đạt tri thức",
+    "Tạo thuận lợi cho hoạt động giáo dục nhưng không thể thay thế giáo viên",
+    "Tạo thuận lợi cho hoạt động giáo dục nên làm giảm vai trò chủ đạo của giáo viên",
+    "Hỗ trợ giáo viên truyền đạt tri thức nhưng không hỗ trợ khâu giáo dục phẩm chất"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu khẳng định thành tựu khoa học công nghệ tạo điều kiện thuận lợi cho hoạt động giáo dục nhưng không thể thay thế vai trò người giáo viên."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao thành tựu khoa học công nghệ không thể thay thế vai trò người giáo viên?",
+   "pa": [
+    "Giáo viên là người duy nhất truyền đạt được tri thức khoa học, kĩ năng, kĩ xảo cho người học",
+    "Giáo viên truyền đạt tri thức chính xác và nhanh hơn các thiết bị công nghệ hiện đại",
+    "Giáo viên còn bồi dưỡng thế giới quan khoa học, lí tưởng, niềm tin và phẩm chất đạo đức cho người học",
+    "Giáo viên nắm quyền kiểm tra, đánh giá mọi hoạt động học tập và rèn luyện của người học"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo viên không chỉ truyền đạt tri thức, kĩ năng, phát triển trí tuệ mà còn giáo dục, bồi dưỡng thế giới quan khoa học, lí tưởng, niềm tin, phẩm chất đạo đức và phát triển năng lực sáng tạo của công dân. Các phương án nhiễu hoặc tuyệt đối hoá (\"duy nhất\") hoặc nêu những ý không được tài liệu dùng để lí giải."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo dục nhà trường đóng vai trò gì trong việc giáo dục con người?",
+   "pa": [
+    "Quan trọng",
+    "Trọng yếu",
+    "Chủ đạo",
+    "Thiết yếu"
+   ],
+   "dung": 2,
+   "giaiThich": "Đề 2, câu 4. Tài liệu: trong quá trình giáo dục có nhiều nhân tố tham gia (nhà trường, gia đình, xã hội…), giáo dục nhà trường đóng vai trò chủ đạo, còn giáo viên là lực lượng nòng cốt. “Quan trọng”, “trọng yếu”, “thiết yếu” không phải từ tài liệu dùng."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Phủ định",
+   "hoi": "Đâu KHÔNG PHẢI là yếu tố mà người giáo viên cần giáo dục cho thế hệ trẻ?",
+   "pa": [
+    "Truyền đạt kiến thức, kinh nghiệm",
+    "Hướng dẫn các phương pháp học tập",
+    "Nâng cao phẩm chất đạo đức",
+    "Bồi dưỡng thế giới quan khoa học"
+   ],
+   "dung": 1,
+   "giaiThich": "Đề 2, câu 16. Tài liệu: giáo viên không chỉ truyền đạt tri thức khoa học, kĩ năng, kĩ xảo mà còn giáo dục, bồi dưỡng thế giới quan khoa học, lí tưởng, niềm tin đúng đắn, khơi dậy và phát triển phẩm chất đạo đức. “Hướng dẫn các phương pháp học tập” không nằm trong danh sách này."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo có vị trí như thế nào trong ngành giáo dục?",
+   "pa": [
+    "Lực lượng tiên phong của ngành giáo dục",
+    "Lực lượng chủ đạo của ngành giáo dục",
+    "Lực lượng quyết định của ngành giáo dục",
+    "Lực lượng nòng cốt của ngành giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 3: nhà giáo là lực lượng nòng cốt của ngành giáo dục, có vị thế quan trọng trong xã hội. \"Quyết định\" là chữ dùng cho vai trò đối với chất lượng giáo dục (khoản 2); \"chủ đạo\" là vai trò của Nhà nước (Điều 6)."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo có vai trò quyết định trong việc gì?",
+   "pa": [
+    "Xây dựng xã hội học tập",
+    "Xây dựng nền văn hóa tiên tiến",
+    "Xây dựng nguồn nhân lực",
+    "Bảo đảm chất lượng giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 2 Điều 3: nhà giáo có vai trò quyết định trong việc bảo đảm chất lượng giáo dục; có vai trò quan trọng (không phải quyết định) trong xây dựng nguồn nhân lực, xã hội học tập, xã hội số và nền văn hóa."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Phủ định",
+   "hoi": "Lĩnh vực nào KHÔNG được Luật Nhà giáo 2025 nêu là nơi nhà giáo có vai trò quan trọng?",
+   "pa": [
+    "Xây dựng nền kinh tế tri thức",
+    "Xây dựng xã hội học tập, xã hội số",
+    "Xây dựng nền văn hóa đậm đà bản sắc dân tộc",
+    "Xây dựng nguồn nhân lực"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 2 Điều 3 nêu vai trò quan trọng trong xây dựng nguồn nhân lực, xã hội học tập, xã hội số và nền văn hóa tiên tiến, đậm đà bản sắc dân tộc. \"Nền kinh tế tri thức\" không có trong điều này."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo có vị thế quan trọng trong xã hội và được đối xử thế nào?",
+   "pa": [
+    "Được tôn trọng, ưu đãi, khen thưởng",
+    "Được tin tưởng, bảo vệ, đãi ngộ",
+    "Được tôn trọng, bảo vệ, tôn vinh",
+    "Được ưu tiên, bảo vệ, tôn vinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 1 Điều 3: nhà giáo có vị thế quan trọng trong xã hội, được tôn trọng, bảo vệ, tôn vinh."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, ai giữ vai trò chủ đạo trong xây dựng và phát triển đội ngũ nhà giáo?",
+   "pa": [
+    "Bộ Giáo dục và Đào tạo",
+    "Nhà nước",
+    "Toàn xã hội",
+    "Cơ sở giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 1 Điều 6: Nhà nước giữ vai trò chủ đạo trong xây dựng và phát triển đội ngũ nhà giáo; bảo đảm số lượng, cơ cấu và chất lượng đội ngũ."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, ngày Nhà giáo Việt Nam là ngày nào?",
+   "pa": [
+    "Ngày 20 tháng 11 hằng năm",
+    "Ngày 19 tháng 5 hằng năm",
+    "Ngày 5 tháng 9 hằng năm",
+    "Ngày 15 tháng 10 hằng năm"
+   ],
+   "dung": 0,
+   "giaiThich": "Điều 32 Luật Nhà giáo 2025: ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam."
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "id": "bs-6_nhiem-vu-quyen-han-gv",
+ "ten": "50 câu TN về Nhiệm vụ và quyền hạn của GV",
+ "ngay": "2026-12-14",
+ "cau": [
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Đâu là nhiệm vụ chung của giáo viên theo Luật Giáo dục 2019?",
+   "pa": [
+    "Tổ chức các hoạt động dạy học, giáo dục theo kế hoạch.",
+    "Gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường.",
+    "Tham gia công tác phổ cập giáo dục THCS, THPT ở địa phương.",
+    "Phối hợp với các tổ chức để tổ chức hoạt động giáo dục."
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Nhiệm vụ nào sau đây không phải là nhiệm vụ chung của giáo viên?",
+   "pa": [
+    "Giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục.",
+    "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
+    "Tham gia tập huấn, bồi dưỡng chuyên môn, nghiệp vụ.",
+    "Không ngừng học tập, rèn luyện để nâng cao trình độ."
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên THCS, THPT có nhiệm vụ đặc biệt nào so với giáo viên khác?",
+   "pa": [
+    "Tổ chức các hoạt động dạy học, giáo dục theo kế hoạch giáo dục của nhà trường và kế hoạch giáo dục của tổ chuyên môn.",
+    "Gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường.",
+    "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
+    "Không ngừng học tập, rèn luyện để nâng cao trình độ."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Đâu là một trong những nhiệm vụ của giáo viên THCS, THPT?",
+   "pa": [
+    "Tham gia công tác phổ cập giáo dục THCS, THPT ở địa phương.",
+    "Giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục.",
+    "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo.",
+    "Không ngừng học tập, rèn luyện để nâng cao trình độ."
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên có được phép đối xử bất công với người học không?",
+   "pa": [
+    "Có",
+    "Không"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên có trách nhiệm gì đối với việc nâng cao trình độ chuyên môn, nghiệp vụ?",
+   "pa": [
+    "Không ngừng học tập, rèn luyện để nâng cao trình độ.",
+    "Chỉ cần hoàn thành chương trình đào tạo ban đầu.",
+    "Không cần thiết phải tham gia tập huấn, bồi dưỡng.",
+    "Tùy thuộc vào ý muốn cá nhân."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên có nhiệm vụ phối hợp với tổ chức nào để tổ chức hoạt động giáo dục?",
+   "pa": [
+    "Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam.",
+    "Hội Phụ huynh học sinh.",
+    "Ủy ban nhân dân địa phương.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên có trách nhiệm gì đối với sức khỏe của bản thân?",
+   "pa": [
+    "Học tập rèn luyện để nâng cao sức khỏe.",
+    "Chỉ cần đảm bảo không bị bệnh nghiêm trọng.",
+    "Không cần thiết phải quan tâm đến sức khỏe cá nhân.",
+    "Tùy thuộc vào thể trạng từng người."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Ngoài các nhiệm vụ đã nêu, giáo viên còn có nhiệm vụ nào khác không?",
+   "pa": [
+    "Không có nhiệm vụ nào khác.",
+    "Các nhiệm vụ khác theo quy định của pháp luật.",
+    "Chỉ có các nhiệm vụ được quy định trong Luật Giáo dục 2019.",
+    "Tùy thuộc vào yêu cầu của từng trường học."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Đâu là quyền hạn chung của giáo viên theo Luật Giáo dục 2019?",
+   "pa": [
+    "Được tự chủ thực hiện nhiệm vụ chuyên môn.",
+    "Được đào tạo nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ.",
+    "Được thay đổi chức danh nghề nghiệp.",
+    "Được hưởng các quyền lợi về vật chất và tinh thần theo quy định."
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Quyền hạn nào sau đây không phải là quyền hạn chung của giáo viên?",
+   "pa": [
+    "Được giảng dạy theo chuyên ngành đào tạo.",
+    "Được bảo vệ nhân phẩm, danh dự.",
+    "Được hưởng lương, chế độ phụ cấp, chính sách ưu đãi (nếu có) theo quy định.",
+    "Được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định."
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên THCS, THPT có quyền hạn đặc biệt nào so với giáo viên khác?",
+   "pa": [
+    "Được tự chủ thực hiện nhiệm vụ chuyên môn.",
+    "Được giảng dạy theo chuyên ngành đào tạo.",
+    "Được đào tạo nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ.",
+    "Được bảo vệ nhân phẩm, danh dự."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Đâu là một trong những quyền hạn của giáo viên THCS, THPT?",
+   "pa": [
+    "Được thay đổi chức danh nghề nghiệp.",
+    "Được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định.",
+    "Được bảo vệ nhân phẩm, danh dự.",
+    "Được giảng dạy theo chuyên ngành đào tạo."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên có được phép hợp đồng thỉnh giảng và nghiên cứu khoa học không?",
+   "pa": [
+    "Không",
+    "Có, với điều kiện đảm bảo thực hiện đầy đủ nhiệm vụ nơi mình công tác."
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên có quyền được bảo vệ nhân phẩm, danh dự không?",
+   "pa": [
+    "Không",
+    "Có"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên THCS, THPT có được hưởng lương, chế độ phụ cấp, chính sách ưu đãi không?",
+   "pa": [
+    "Không",
+    "Có, theo quy định."
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên THCS, THPT có được học tập, bồi dưỡng nâng cao trình độ chính trị, chuyên môn, nghiệp vụ không?",
+   "pa": [
+    "Không",
+    "Có, và được hưởng nguyên lương."
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Cô Lan, giáo viên môn Toán, luôn tìm tòi các phương pháp giảng dạy mới, sử dụng hình ảnh trực quan sinh động để giúp học sinh dễ hiểu bài hơn. Điều này thể hiện rõ nét tính nào trong hoạt động sư phạm của cô?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Trong một buổi học, thầy Nam nhận thấy một học sinh có biểu hiện buồn bã, không tập trung. Thầy đã nhẹ nhàng hỏi han, tìm hiểu nguyên nhân và có biện pháp hỗ trợ kịp thời. Hành động này của thầy thể hiện điều gì?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Để chuẩn bị cho bài giảng về lịch sử Việt Nam, cô Hoa đã dày công nghiên cứu tài liệu, tìm kiếm thông tin mới nhất và thiết kế bài giảng một cách logic, khoa học. Điều này thể hiện rõ nhất tính nào trong hoạt động sư phạm của cô?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Thầy Bình, giáo viên môn Ngữ Văn, thường xuyên tổ chức các hoạt động thảo luận nhóm, đóng vai để học sinh được tự do thể hiện ý kiến, phát triển tư duy sáng tạo. Đây là biểu hiện của tính nào trong hoạt động sư phạm?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Trong quá trình giảng dạy, cô Mai nhận thấy một số học sinh gặp khó khăn trong việc tiếp thu kiến thức. Cô đã kiên nhẫn tìm hiểu, đưa ra các phương pháp hỗ trợ phù hợp với từng đối tượng. Điều này thể hiện điều gì?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Để giúp học sinh hiểu rõ hơn về các tác phẩm văn học, thầy Tùng thường xuyên tổ chức các buổi ngoại khóa, đưa học sinh đến tham quan bảo tàng, di tích lịch sử. Đây là một ví dụ về tính nào trong hoạt động sư phạm?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Cô Hà, giáo viên mầm non, luôn tạo ra không khí học tập vui vẻ, thân thiện, khuyến khích trẻ tự do khám phá, tìm hiểu thế giới xung quanh. Điều này thể hiện rõ nét tính nào trong hoạt động sư phạm của cô?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 1,
+   "giaiThich": "Tạo không khí vui vẻ, thân thiện và khuyến khích trẻ tự khám phá là cách cô ứng xử linh hoạt, truyền cảm hứng cho người học. Đó là biểu hiện tính nghệ thuật của hoạt động sư phạm. Tính khoa học thể hiện ở việc dựa trên quy luật và tri thức, còn tính sáng tạo thể hiện ở việc tìm ra cái mới. Tình huống không nhấn mạnh hai khía cạnh này.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Trong một buổi sinh hoạt lớp, thầy Hùng đã tổ chức trò chơi \"Giải mã ô chữ\" để giúp học sinh ôn lại kiến thức đã học một cách thú vị. Đây là một ví dụ về tính nào trong hoạt động sư phạm?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 1,
+   "giaiThich": "Biến việc ôn tập thành trò chơi \"Giải mã ô chữ\" để học sinh hứng thú là cách tổ chức linh hoạt, hấp dẫn, tác động đến cảm xúc người học. Đây là biểu hiện tính nghệ thuật. Trò chơi ô chữ là hình thức quen thuộc, không phải cái mới do giáo viên tự nghĩ ra, nên không phải ví dụ điển hình của tính sáng tạo.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Để đánh giá năng lực học sinh một cách toàn diện, cô Phương đã kết hợp nhiều hình thức kiểm tra, đánh giá khác nhau, như kiểm tra trắc nghiệm, tự luận, thuyết trình, làm dự án. Điều này thể hiện điều gì?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 0,
+   "giaiThich": "Kết hợp nhiều hình thức kiểm tra, đánh giá (trắc nghiệm, tự luận, thuyết trình, dự án) để đánh giá năng lực toàn diện là làm theo nguyên tắc, yêu cầu của khoa học đánh giá giáo dục: khách quan, toàn diện, đa dạng công cụ. Vì vậy tình huống thể hiện tính khoa học.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Thầy Long, giáo viên thể dục, luôn tìm tòi các bài tập mới, sáng tạo để giúp học sinh phát triển toàn diện về thể chất và tinh thần. Đây là biểu hiện của tính nào trong hoạt động sư phạm?",
+   "pa": [
+    "Tính khoa học",
+    "Tính nghệ thuật",
+    "Tính sáng tạo",
+    "Cả ba đáp án trên"
+   ],
+   "dung": 2,
+   "giaiThich": "Luôn tìm tòi bài tập mới, sáng tạo để phát triển học sinh là biểu hiện trực tiếp của tính sáng tạo trong hoạt động sư phạm. Người giáo viên không lặp lại khuôn mẫu cũ mà liên tục đổi mới cách làm phù hợp đối tượng.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Nhóm năng lực nào sau đây không thuộc năng lực nghề nghiệp của giáo viên phổ thông?",
+   "pa": [
+    "Năng lực tìm hiểu và nắm vững đặc điểm học sinh.",
+    "Năng lực tổ chức các hoạt động ngoại khóa.",
+    "Năng lực tổ chức dạy học và giáo dục học sinh.",
+    "Năng lực nghiên cứu khoa học sư phạm ứng dụng."
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Mục đích của việc tìm hiểu và nắm vững đặc điểm học sinh là gì?",
+   "pa": [
+    "Để giáo viên có cái nhìn tổng quan về học sinh.",
+    "Để giáo viên có thể áp dụng các phương pháp dạy học phù hợp.",
+    "Để giáo viên có thể hỗ trợ và giúp đỡ học sinh một cách tốt nhất.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Đâu là một trong những cách thức để tìm hiểu, nắm vững học sinh?",
+   "pa": [
+    "Quan sát thái độ và hành vi của học sinh.",
+    "Trao đổi trực tiếp với học sinh.",
+    "Giao tiếp và trao đổi với phụ huynh.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Vì sao giáo viên cần lập kế hoạch cụ thể để tìm hiểu học sinh?",
+   "pa": [
+    "Để tránh gây ra cảm giác khó chịu cho học sinh.",
+    "Để đảm bảo việc tìm hiểu học sinh diễn ra một cách hiệu quả.",
+    "Để xây dựng mối quan hệ tốt đẹp với học sinh.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Kỹ năng nào sau đây giúp giáo viên có cái nhìn đa chiều khi xem xét, đánh giá về một học sinh?",
+   "pa": [
+    "Kỹ năng thu thập và xử lý thông tin học sinh.",
+    "Kỹ năng giao tiếp sư phạm.",
+    "Kỹ năng tổ chức hoạt động dạy học.",
+    "Kỹ năng nghiên cứu khoa học."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Trong nhóm năng lực tổ chức dạy học và giáo dục, yếu tố nào sau đây là quan trọng nhất?",
+   "pa": [
+    "Thiết kế kế hoạch dạy học và giáo dục học sinh.",
+    "Tổ chức hoạt động dạy học và giáo dục học sinh theo kế hoạch.",
+    "Đánh giá kết quả dạy học và giáo dục học sinh.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Mục tiêu của việc thiết kế kế hoạch dạy học và giáo dục là gì?",
+   "pa": [
+    "Xác định được nội dung cho buổi học.",
+    "Đảm bảo tiến độ học tập và kiểm tra.",
+    "Tạo ra một môi trường học tập tốt hơn.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Đâu là một trong những yêu cầu của kế hoạch dạy học và giáo dục?",
+   "pa": [
+    "Giúp học sinh làm chủ kiến thức phổ thông.",
+    "Giúp học sinh hình thành nền móng cho sự phát triển toàn diện về nhân cách.",
+    "Giúp học sinh tự điều chỉnh hành vi và hoàn thiện phẩm chất, năng lực.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Mô hình tổ chức hoạt động dạy học và giáo dục bao gồm những hoạt động nào?",
+   "pa": [
+    "Hoạt động khởi động.",
+    "Hoạt động hình thành kiến thức.",
+    "Hoạt động luyện tập.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Mục đích của việc đánh giá kết quả dạy học và giáo dục là gì?",
+   "pa": [
+    "Xác định mức độ hoàn thành nhiệm vụ rèn luyện của học sinh.",
+    "Cung cấp thông tin chính xác, kịp thời cho phụ huynh và các bên liên quan.",
+    "Giúp các tổ chức xã hội nắm bắt thông tin chính xác về tình hình giáo dục.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Hình thức đánh giá nào sau đây được sử dụng phổ biến trong giáo dục?",
+   "pa": [
+    "Đánh giá bằng nhận xét.",
+    "Đánh giá bằng điểm số.",
+    "Đánh giá bằng các bài kiểm tra, bài thi.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Nghiên cứu khoa học sư phạm ứng dụng là gì?",
+   "pa": [
+    "Là một loại hình nghiên cứu trong giáo dục nhằm thực hiện một tác động hoặc can thiệp sư phạm và đánh giá ảnh hưởng của nó.",
+    "Là một loại hình nghiên cứu về tâm lý học sinh.",
+    "Là một loại hình nghiên cứu về phương pháp dạy học.",
+    "Là một loại hình nghiên cứu về lịch sử phát triển của giáo dục."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Đâu là một trong những bước thực hiện nghiên cứu khoa học sư phạm ứng dụng?",
+   "pa": [
+    "Xác định hiện trạng và nguyên nhân gây ra hạn chế trong dạy học.",
+    "Đề xuất giải pháp thay thế.",
+    "Thiết kế nghiên cứu và thu thập dữ liệu.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Vì sao giáo viên cần phối hợp với các lực lượng giáo dục?",
+   "pa": [
+    "Để tạo ra một môi trường giáo dục thống nhất và hiệu quả.",
+    "Để tận dụng được sức mạnh tổng hợp của các lực lượng giáo dục.",
+    "Để nâng cao chất lượng giáo dục.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Đâu là một trong những hình thức phối hợp với các lực lượng giáo dục?",
+   "pa": [
+    "Phối hợp giữa giáo viên với giáo viên.",
+    "Phối hợp giữa giáo viên với phụ huynh.",
+    "Phối hợp giữa giáo viên với các cơ quan địa phương.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Giáo viên có vai trò gì trong việc tư vấn, tham vấn cho học sinh?",
+   "pa": [
+    "Định hướng nghề nghiệp cho học sinh.",
+    "Giải quyết các vấn đề tâm lý của học sinh.",
+    "Hỗ trợ học sinh trong học tập và cuộc sống.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Vì sao giáo viên cần tự học, tự bồi dưỡng và phát triển bản thân?",
+   "pa": [
+    "Vì kiến thức là vô tận và luôn thay đổi.",
+    "Vì để đáp ứng yêu cầu ngày càng cao của xã hội đối với giáo viên.",
+    "Vì để nâng cao năng lực chuyên môn và nghiệp vụ.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Đâu là một trong những cách thức tự học, tự bồi dưỡng của giáo viên?",
+   "pa": [
+    "Tham gia các lớp tập huấn, bồi dưỡng chuyên môn.",
+    "Trao đổi kinh nghiệm với đồng nghiệp.",
+    "Ứng dụng công nghệ thông tin vào giảng dạy.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.6",
+   "mucDo": "",
+   "hoi": "Kỹ năng nào sau đây giúp giáo viên phát triển bản thân?",
+   "pa": [
+    "Kỹ năng giao tiếp.",
+    "Kỹ năng làm việc nhóm.",
+    "Kỹ năng giải quyết vấn đề.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  }
+ ]
+}

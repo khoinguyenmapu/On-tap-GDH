@@ -1,0 +1,189 @@
+{
+ "id": "3-2-5_dieu-kien-to-chuc-hoat-dong-giao-duc",
+ "ten": "Điều kiện tổ chức hoạt động giáo dục trong nhà trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Điều kiện tổ chức hoạt động giáo dục trong nhà trường phổ thông gồm mấy nhóm điều kiện?",
+   "pa": [
+    "Ba nhóm",
+    "Bốn nhóm",
+    "Năm nhóm",
+    "Sáu nhóm"
+   ],
+   "dung": 1,
+   "giaiThich": "Bốn nhóm: 1) tổ chức và quản lí nhà trường phổ thông; 2) đội ngũ cán bộ quản lí, giáo viên, nhân viên; 3) nguồn lực kinh phí, cơ sở vật chất, thiết bị dạy học, giáo dục; 4) xã hội hoá giáo dục."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhà trường phổ thông có sứ mệnh gì?",
+   "pa": [
+    "Truyền thụ tri thức khoa học cho học sinh phổ thông đáp ứng yêu cầu thi cử và tuyển sinh",
+    "Giáo dục đạo đức, lối sống cho học sinh phổ thông đáp ứng yêu cầu của địa phương",
+    "Hình thành, phát triển nhân cách cho học sinh phổ thông đáp ứng yêu cầu phát triển kinh tế – xã hội",
+    "Đào tạo nguồn nhân lực cho học sinh phổ thông đáp ứng yêu cầu phát triển kinh tế – xã hội"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhà trường phổ thông có sứ mệnh hình thành, phát triển nhân cách cho học sinh phổ thông đáp ứng yêu cầu phát triển kinh tế – xã hội trong điều kiện thực tiễn nhất định."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc tổ chức và quản lí nhà trường phổ thông cần thực hiện theo những căn cứ nào?",
+   "pa": [
+    "Quy định của pháp luật, Quy chế dân chủ ở cơ sở, chủ trương, đường lối của Đảng, pháp luật của Nhà nước, chỉ đạo của cấp uỷ, chính quyền, cơ quan quản lí giáo dục",
+    "Quy định của pháp luật, Quy chế dân chủ ở cơ sở, chủ trương của nhà trường, kế hoạch của tổ chuyên môn, chỉ đạo của hiệu trưởng",
+    "Quy định của Điều lệ trường, Quy chế chuyên môn, đường lối của Đảng, chỉ đạo của hiệu trưởng và hội đồng trường",
+    "Quy định của pháp luật, Quy chế dân chủ ở cơ sở, đề nghị của cha mẹ học sinh, chỉ đạo của cơ quan quản lí giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Cần tổ chức và quản lí theo quy định của pháp luật, thực hiện Quy chế dân chủ ở cơ sở, chấp hành chủ trương, đường lối của Đảng, pháp luật của Nhà nước, sự lãnh đạo, chỉ đạo của cấp uỷ Đảng, chính quyền địa phương và cơ quan quản lí giáo dục các cấp."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Cơ cấu tổ chức bộ máy và quản lí hoạt động giáo dục của nhà trường theo quy định của văn bản nào?",
+   "pa": [
+    "Luật Giáo dục do Quốc hội ban hành",
+    "Chương trình giáo dục phổ thông 2018",
+    "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+    "Điều lệ trường tiểu học, Điều lệ trường trung học do Bộ Giáo dục và Đào tạo ban hành"
+   ],
+   "dung": 3,
+   "giaiThich": "Cơ cấu tổ chức bộ máy và quản lí hoạt động giáo dục theo quy định của Điều lệ trường tiểu học, Điều lệ trường trung học do Bộ Giáo dục và Đào tạo ban hành."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Lực lượng chủ đạo trong quản lí và tổ chức hoạt động giáo dục trong nhà trường phổ thông là gì?",
+   "pa": [
+    "Đội ngũ cán bộ quản lí, giáo viên, nhân viên",
+    "Đội ngũ giáo viên và cha mẹ học sinh",
+    "Tập thể học sinh và tổ chức Đoàn, Đội",
+    "Cấp uỷ Đảng và chính quyền địa phương"
+   ],
+   "dung": 0,
+   "giaiThich": "Đội ngũ cán bộ quản lí, giáo viên, nhân viên là lực lượng chủ đạo trong quản lí và tổ chức hoạt động giáo dục trong nhà trường phổ thông."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đội ngũ cán bộ quản lí, giáo viên, nhân viên cần đảm bảo yêu cầu nào?",
+   "pa": [
+    "Đủ về số lượng, đồng bộ về chất lượng, đạt yêu cầu về cơ cấu trình độ đào tạo và chuẩn nghề nghiệp",
+    "Đủ về số lượng, đồng bộ về cơ cấu, đạt yêu cầu về kinh nghiệm công tác và chuẩn nghề nghiệp",
+    "Đủ về số lượng, đồng bộ về cơ cấu, đạt yêu cầu về chất lượng trình độ đào tạo và chuẩn nghề nghiệp",
+    "Đủ về số lượng, ổn định về cơ cấu, đạt yêu cầu về chất lượng trình độ đào tạo và chuẩn nghề nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Cần đảm bảo đủ về số lượng, đồng bộ về cơ cấu, đạt yêu cầu về chất lượng trình độ đào tạo và chuẩn nghề nghiệp."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Bao nhiêu phần trăm giáo viên phải có trình độ được đào tạo đạt chuẩn hoặc trên chuẩn, xếp loại đạt trở lên theo Chuẩn nghề nghiệp?",
+   "pa": [
+    "90%",
+    "95%",
+    "80%",
+    "100%"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu 100% giáo viên phải có trình độ được đào tạo đạt chuẩn hoặc trên chuẩn, xếp loại đạt trở lên theo Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Về giáo viên, điều kiện nào được tài liệu nêu cho việc dạy học theo chương trình giáo dục phổ thông?",
+   "pa": [
+    "Được đảm bảo các nhiệm vụ theo quy định của Điều lệ trường phổ thông và pháp luật; được bồi dưỡng về nội dung chương trình",
+    "Được đảm bảo các quyền theo quy định của Điều lệ trường phổ thông và pháp luật; được bồi dưỡng, tập huấn về dạy học theo chương trình",
+    "Được đảm bảo các quyền theo quy định của Điều lệ trường phổ thông; được đào tạo lại về dạy học theo chương trình",
+    "Được đảm bảo các quyền theo quy định của pháp luật; được tập huấn về quản lí nhà trường theo chương trình"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên được đảm bảo các quyền theo quy định của Điều lệ trường phổ thông và của pháp luật; được bồi dưỡng, tập huấn về dạy học theo chương trình giáo dục phổ thông."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Yêu cầu đối với nhân viên trong nhà trường phổ thông là gì?",
+   "pa": [
+    "Có trình độ sư phạm đảm bảo quy định, được bồi dưỡng về phương pháp dạy học liên quan đến nhiệm vụ của mỗi vị trí",
+    "Có trình độ chuyên môn đảm bảo quy định, được đào tạo về nội dung chương trình giáo dục phổ thông của mỗi cấp học",
+    "Có trình độ chuyên môn đảm bảo quy định, được tập huấn về quản lí nhà trường liên quan đến nhiệm vụ của mỗi vị trí",
+    "Có trình độ chuyên môn đảm bảo quy định, được bồi dưỡng về nội dung chương trình giáo dục phổ thông liên quan đến nhiệm vụ của mỗi vị trí"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhân viên có trình độ chuyên môn đảm bảo quy định, được bồi dưỡng về nội dung chương trình giáo dục phổ thông có liên quan đến nhiệm vụ của mỗi vị trí trong nhà trường."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Nguồn lực cơ sở vật chất, thiết bị dạy học, giáo dục phải bảo đảm theo quy định của cơ quan nào?",
+   "pa": [
+    "Uỷ ban nhân dân tỉnh",
+    "Bộ Giáo dục và Đào tạo",
+    "Sở Giáo dục và Đào tạo",
+    "Hiệu trưởng nhà trường"
+   ],
+   "dung": 1,
+   "giaiThich": "Địa điểm, diện tích, quy mô nhà trường, các khối phòng, thư viện, khu sân chơi, hạ tầng kĩ thuật và thiết bị dạy học tối thiểu bảo đảm theo quy định của Bộ Giáo dục và Đào tạo."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Nguồn lực cơ sở vật chất của nhà trường phổ thông gồm khối nào KHÔNG được tài liệu nêu?",
+   "pa": [
+    "Khối phòng thí nghiệm chuyên sâu",
+    "Khối phòng hỗ trợ học tập",
+    "Khối phòng hành chính – quản trị",
+    "Khối phục vụ sinh hoạt"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu: địa điểm, diện tích, quy mô; khối phòng học tập; khối phòng hỗ trợ học tập; thư viện; khối phòng hành chính – quản trị; khu sân chơi, thể dục thể thao; khối phụ trợ; khối phục vụ sinh hoạt; hạ tầng kĩ thuật và thiết bị dạy học tối thiểu."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo dục được tài liệu xác định là sự nghiệp của ai?",
+   "pa": [
+    "Của Đảng, của Nhà nước và của nhà trường",
+    "Của Nhà nước, của ngành giáo dục và của toàn dân",
+    "Của Đảng, của Nhà nước và của toàn dân",
+    "Của Đảng, của ngành giáo dục và của gia đình"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo dục là sự nghiệp của Đảng, của Nhà nước và của toàn dân – nội dung của xã hội hoá giáo dục."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trách nhiệm của các cấp uỷ Đảng, chính quyền địa phương trong xã hội hoá giáo dục là gì?",
+   "pa": [
+    "Quản lí trực tiếp hoạt động chuyên môn; bảo đảm điều kiện thực hiện chương trình; thực hiện nghiêm chính sách đối với học sinh",
+    "Lãnh đạo, chỉ đạo thực hiện chương trình; bảo đảm điều kiện thực hiện chương trình; thực hiện nghiêm chính sách đối với giáo viên và cán bộ quản lí giáo dục",
+    "Lãnh đạo, chỉ đạo thực hiện chương trình; huy động nguồn lực từ xã hội; thực hiện chính sách đối với cha mẹ học sinh",
+    "Xây dựng chương trình giáo dục địa phương; bảo đảm điều kiện thực hiện chương trình; thực hiện nghiêm chính sách đối với giáo viên"
+   ],
+   "dung": 1,
+   "giaiThich": "Cấp uỷ Đảng, chính quyền địa phương có trách nhiệm lãnh đạo, chỉ đạo thực hiện chương trình giáo dục phổ thông; bảo đảm điều kiện thực hiện chương trình; thực hiện nghiêm túc các chính sách của Đảng, Nhà nước đối với giáo viên và cán bộ quản lí giáo dục."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nhà trường cần chủ động làm gì để huy động các nguồn lực cho hoạt động giáo dục?",
+   "pa": [
+    "Tham mưu với cấp uỷ Đảng, chính quyền và phối hợp với các cá nhân, tổ chức ở địa phương",
+    "Báo cáo với cơ quan quản lí giáo dục và đề nghị cấp trên cấp kinh phí, cơ sở vật chất",
+    "Tự huy động đóng góp từ cha mẹ học sinh và các nhà hảo tâm trong địa phương",
+    "Phối hợp với các tổ chức Đoàn, Đội và hội phụ huynh trong nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhà trường chủ động tham mưu với cấp uỷ Đảng, chính quyền và phối hợp với các cá nhân, tổ chức ở địa phương để huy động đa dạng các nguồn lực tham gia hoạt động giáo dục và hỗ trợ kinh phí, cơ sở vật chất, xây dựng môi trường giáo dục lành mạnh, an toàn."
+  }
+ ]
+}

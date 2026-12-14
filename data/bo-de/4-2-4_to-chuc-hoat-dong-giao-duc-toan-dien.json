@@ -1,0 +1,449 @@
+{
+ "id": "4-2-4_to-chuc-hoat-dong-giao-duc-toan-dien",
+ "ten": "Tổ chức các hoạt động giáo dục toàn diện học sinh lớp chủ nhiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "4.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động giáo dục toàn diện cho học sinh lớp chủ nhiệm gồm những nội dung lớn nào?",
+   "pa": [
+    "Tổ chức hoạt động học tập; tổ chức hoạt động thi đua và các hoạt động khen thưởng",
+    "Tổ chức hoạt động học tập; tổ chức hoạt động trải nghiệm và các hoạt động giáo dục",
+    "Tổ chức hoạt động dạy học; tổ chức hoạt động trải nghiệm và các hoạt động quản lí",
+    "Tổ chức hoạt động học tập; tổ chức hoạt động tập thể và các hoạt động phối hợp"
+   ],
+   "dung": 1,
+   "giaiThich": "Tổ chức các hoạt động giáo dục toàn diện gồm: 1) tổ chức hoạt động học tập; 2) tổ chức hoạt động trải nghiệm và các hoạt động giáo dục."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Kết quả hoạt động học tập của học sinh thể hiện ở những điều gì?",
+   "pa": [
+    "Kết quả nắm vững tri thức, kĩ năng, kĩ xảo và kết quả phát triển phẩm chất, năng lực",
+    "Kết quả nắm vững tri thức, kĩ năng, kĩ xảo và kết quả xếp loại học lực, hạnh kiểm",
+    "Kết quả nắm vững tri thức, điểm số các môn học và kết quả phát triển phẩm chất, năng lực",
+    "Kết quả hoàn thành nhiệm vụ học tập và kết quả tham gia các phong trào thi đua"
+   ],
+   "dung": 0,
+   "giaiThich": "Kết quả hoạt động học tập không những thể hiện ở kết quả nắm vững tri thức, kĩ năng, kĩ xảo mà còn thể hiện ở kết quả phát triển phẩm chất và năng lực ở học sinh."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Để nâng cao kết quả hoạt động học tập, giáo viên chủ nhiệm cần chú trọng mấy biện pháp?",
+   "pa": [
+    "Bốn biện pháp",
+    "Sáu biện pháp",
+    "Năm biện pháp",
+    "Ba biện pháp"
+   ],
+   "dung": 2,
+   "giaiThich": "Năm biện pháp: xây dựng và thực hiện nề nếp, nội quy, yêu cầu học tập; đổi mới phương pháp dạy học; phát động phong trào thi đua học tập; tổ chức phụ đạo học sinh yếu kém, bồi dưỡng học sinh giỏi; sử dụng hiệu quả các biện pháp tâm lí – giao tiếp."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi xây dựng nội quy học tập, giáo viên nên làm gì để nội quy có hiệu quả kép?",
+   "pa": [
+    "Tham khảo ý kiến của cha mẹ học sinh để nội quy có sự thống nhất giữa nhà trường và gia đình",
+    "Tự xây dựng nội quy chặt chẽ rồi phổ biến đến học sinh để nội quy được thực hiện nghiêm túc",
+    "Tham khảo nội quy của các lớp khác để nội quy có sự thống nhất giữa các lớp trong trường",
+    "Tham khảo ý kiến đóng góp của học sinh để nội quy có sự thống nhất giữa giáo viên và học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên nên tham khảo ý kiến đóng góp từ phía học sinh. Một nội quy có sự thống nhất giữa giáo viên và học sinh sẽ có hiệu quả kép; mỗi học sinh được đóng góp ý kiến sẽ khắc ghi và tuân thủ nghiêm túc."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nội quy, yêu cầu học tập cần thống nhất với học sinh hướng vào những vấn đề nào?",
+   "pa": [
+    "Chuyên cần; tinh thần thái độ học tập; kết quả học tập; sử dụng, bảo vệ, chuẩn bị đồ dùng học tập; quy định thi đua",
+    "Chuyên cần; tinh thần thái độ học tập; tổ chức học tập; sử dụng, bảo vệ, chuẩn bị đồ dùng học tập; quy định khen thưởng, kỉ luật",
+    "Chuyên cần; tinh thần thái độ học tập; tổ chức học tập; trang phục, tác phong; quy định khen thưởng, kỉ luật",
+    "Chuyên cần; phương pháp học tập; tổ chức học tập; sử dụng, bảo vệ, chuẩn bị đồ dùng học tập; quy định kiểm tra"
+   ],
+   "dung": 1,
+   "giaiThich": "Nội quy học tập hướng vào chuyên cần; tinh thần thái độ học tập; tổ chức học tập; sử dụng, bảo vệ và chuẩn bị đồ dùng học tập; quy định khen thưởng, kỉ luật việc thực hiện nội quy học tập."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc theo dõi, kiểm tra, nhận xét tình hình thực hiện nội quy học tập cần tiến hành như thế nào?",
+   "pa": [
+    "Định kì, chặt chẽ, có khen, chê công khai",
+    "Thường xuyên, linh hoạt, có khen, chê đúng mức",
+    "Thường xuyên, chặt chẽ, có khen, chê kịp thời",
+    "Thường xuyên, nghiêm khắc, có khen, phạt kịp thời"
+   ],
+   "dung": 2,
+   "giaiThich": "Việc theo dõi, kiểm tra, nhận xét tình hình thực hiện nội quy học tập của học sinh phải được tiến hành thường xuyên, chặt chẽ, có khen, chê kịp thời."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc đề ra nhiệm vụ học tập phù hợp cho học sinh có ý nghĩa gì?",
+   "pa": [
+    "Là điều kiện duy nhất để học sinh tuân thủ nội quy học tập",
+    "Là cơ sở chính để giáo viên đánh giá kết quả học tập của học sinh",
+    "Là yêu cầu bắt buộc theo quy định của Điều lệ nhà trường",
+    "Là một trong những yếu tố thúc đẩy tính tích cực học tập"
+   ],
+   "dung": 3,
+   "giaiThich": "Việc đề ra nhiệm vụ học tập phù hợp cho học sinh là một trong những yếu tố thúc đẩy tính tích cực học tập."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điều gì xảy ra khi học sinh khá giỏi hoàn thành nhiệm vụ mà không được giao thêm bài tập?",
+   "pa": [
+    "Gây mất trật tự và ảnh hưởng đến những học sinh khác ở trên lớp",
+    "Làm giảm động lực học tập của chính học sinh khá giỏi đó",
+    "Dẫn tới việc học sinh sao nhãng nhiệm vụ và vi phạm kỉ luật",
+    "Làm mất đi tính hiệu quả trong học tập của đại bộ phận học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Nếu học sinh khá giỏi hoàn thành xong nhiệm vụ mà không được giao thêm bài tập sẽ gây mất trật tự và ảnh hưởng đến những học sinh khác. Còn khi giao nhiệm vụ khó, không phù hợp tầm hiểu biết thì học sinh sao nhãng nhiệm vụ và dẫn tới vi phạm kỉ luật."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi học sinh được giao nhiệm vụ khó và không phù hợp với tầm hiểu biết thì hệ quả là gì?",
+   "pa": [
+    "Học sinh gây mất trật tự và ảnh hưởng đến những học sinh khác ở trên lớp",
+    "Học sinh cố gắng hơn và tiến bộ nhanh trong học tập",
+    "Học sinh sao nhãng nhiệm vụ và dẫn tới vi phạm kỉ luật",
+    "Học sinh chuyển sang hoạt động nhóm để hoàn thành nhiệm vụ"
+   ],
+   "dung": 2,
+   "giaiThich": "Khi học sinh được giao nhiệm vụ khó và không phù hợp với tầm hiểu biết thì học sinh sẽ sao nhãng nhiệm vụ và dẫn tới vi phạm kỉ luật."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm phối hợp với giáo viên bộ môn đổi mới phương pháp dạy học nhằm mục đích gì?",
+   "pa": [
+    "Khuyến khích sự cạnh tranh, tích cực, chủ động, sáng tạo, ý thức kỉ luật, rèn luyện khả năng tự quản của học sinh",
+    "Khuyến khích sự chuyên cần, tích cực, chủ động, sáng tạo, ý thức vươn lên, rèn luyện khả năng tự học của học sinh",
+    "Khuyến khích sự chuyên cần, ghi nhớ, chủ động, sáng tạo, ý thức vươn lên, rèn luyện khả năng hợp tác của học sinh",
+    "Khuyến khích sự chuyên cần, tích cực, chủ động, ý thức tuân thủ, rèn luyện khả năng tự học của học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên chủ nhiệm phối hợp với các giáo viên bộ môn tích cực đổi mới phương pháp dạy học nhằm khuyến khích sự chuyên cần, tích cực, chủ động, sáng tạo và ý thức vươn lên, rèn luyện khả năng tự học của học sinh."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi đổi mới phương pháp dạy học, giáo viên cần làm cho học sinh thực hiện nhiệm vụ học tập như thế nào?",
+   "pa": [
+    "Tất cả học sinh ở các loại trình độ khác nhau đều thực hiện nhiệm vụ bằng nhiều hình thức: nghĩ, nói, viết dưới sự hướng dẫn của giáo viên",
+    "Một số học sinh tích cực thực hiện nhiệm vụ bằng hình thức nói, các học sinh còn lại nghe và ghi chép",
+    "Tất cả học sinh có trình độ khá, giỏi thực hiện nhiệm vụ bằng nhiều hình thức dưới sự hướng dẫn của giáo viên",
+    "Tất cả học sinh tự thực hiện nhiệm vụ bằng hình thức viết, giáo viên chỉ kiểm tra kết quả sau cùng"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên không chỉ bằng lòng với một vài học sinh thường xuyên tích cực trả lời mà phải làm cho tất cả học sinh ở các loại trình độ khác nhau đều thực hiện các nhiệm vụ học tập bằng nhiều hình thức: nghĩ, nói, viết... dưới sự hướng dẫn của giáo viên."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phong trào thi đua học tập có tác dụng gì?",
+   "pa": [
+    "Kích thích, động viên học sinh cạnh tranh, khẳng định vị trí của lớp, lôi cuốn những học sinh giỏi tham gia",
+    "Kích thích, động viên học sinh nỗ lực vươn lên, khẳng định vị trí của mình, loại bỏ những học sinh chưa có ý thức",
+    "Kích thích, động viên giáo viên đổi mới, khẳng định vị trí của lớp, lôi cuốn các lực lượng giáo dục tham gia",
+    "Kích thích, động viên học sinh nỗ lực vươn lên, khẳng định vị trí của mình, lôi cuốn những học sinh chưa có ý thức học tập"
+   ],
+   "dung": 3,
+   "giaiThich": "Phong trào thi đua học tập có tác dụng kích thích, động viên học sinh nỗ lực vươn lên, khẳng định vị trí của mình, lôi cuốn những học sinh chưa có ý thức trong học tập."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Phong trào thi đua học tập trên lớp nào được tài liệu nêu làm ví dụ?",
+   "pa": [
+    "Học tập dành nhiều điểm tốt, tuần học tốt, phát biểu xây dựng bài",
+    "Học tập dành nhiều điểm tốt, tuần học tốt, xây dựng trường học thân thiện",
+    "Học tập dành nhiều điểm tốt, ngày hội đọc sách, phát biểu xây dựng bài",
+    "Học tập dành nhiều điểm giỏi, tuần học tốt, đôi bạn cùng tiến"
+   ],
+   "dung": 0,
+   "giaiThich": "Các phong trào thi đua học tập trên lớp như phong trào học tập dành nhiều điểm tốt, phong trào tuần học tốt, phong trào phát biểu xây dựng bài..."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Phong trào thi đua \"Xây dựng trường học thân thiện, học sinh tích cực\" do ai phát động và trong giai đoạn nào?",
+   "pa": [
+    "Bộ Giáo dục và Đào tạo phát động, giai đoạn 2018 – 2023",
+    "Trung ương Đoàn phát động, giai đoạn 2008 – 2013",
+    "Bộ Giáo dục và Đào tạo phát động, giai đoạn 2006 – 2010",
+    "Bộ Giáo dục và Đào tạo phát động, giai đoạn 2008 – 2013"
+   ],
+   "dung": 3,
+   "giaiThich": "Phong trào thi đua \"Xây dựng trường học thân thiện, học sinh tích cực\" trong các trường phổ thông giai đoạn 2008 – 2013 do Bộ Giáo dục và Đào tạo phát động."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phong trào \"Xây dựng trường học thân thiện, học sinh tích cực\" hướng tới điều gì?",
+   "pa": [
+    "Dạy và học có chất lượng cao, đồng đều giữa các địa phương, giúp các em đạt thành tích trong học tập",
+    "Dạy và học có hiệu quả, phù hợp với đặc điểm lứa tuổi học sinh ở mỗi địa phương, giúp các em tự tin trong học tập",
+    "Dạy và học có hiệu quả, phù hợp với yêu cầu chương trình của Bộ, giúp các em tự giác trong học tập",
+    "Dạy học theo hướng đổi mới phương pháp, phù hợp với đặc điểm giáo viên ở mỗi trường, giúp các em tự tin hơn"
+   ],
+   "dung": 1,
+   "giaiThich": "Phong trào hướng tới \"Dạy và học có hiệu quả, phù hợp với đặc điểm lứa tuổi của học sinh ở mỗi địa phương, giúp các em tự tin trong học tập\"."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm phối hợp với tổ chức nào để phát động các đợt thi đua theo chủ điểm?",
+   "pa": [
+    "Hội Liên hiệp Thanh niên Việt Nam hoặc Hội Khuyến học",
+    "Đoàn Thanh niên Cộng sản Hồ Chí Minh hoặc ban đại diện cha mẹ học sinh",
+    "Đoàn Thanh niên Cộng sản Hồ Chí Minh hoặc Đội Thiếu niên Tiền phong Hồ Chí Minh",
+    "Công đoàn nhà trường hoặc Đội Thiếu niên Tiền phong Hồ Chí Minh"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo viên chủ nhiệm cần kết hợp với Đoàn Thanh niên Cộng sản Hồ Chí Minh hoặc Đội Thiếu niên Tiền phong Hồ Chí Minh phát động các đợt thi đua theo chủ điểm với nội dung thi đua cụ thể."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Qua các đợt thi đua, ai thường xuyên động viên tinh thần học tập của học sinh bằng các hình thức khen thưởng?",
+   "pa": [
+    "Giáo viên chủ nhiệm",
+    "Hiệu trưởng",
+    "Tổng phụ trách Đội",
+    "Ban đại diện cha mẹ học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Thông qua các đợt thi đua, hiệu trưởng thường xuyên động viên tinh thần học tập của học sinh bằng các hình thức khen thưởng."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Để việc khen thưởng đối với học sinh có ý nghĩa giáo dục cao, cần đặt ra điều gì?",
+   "pa": [
+    "Tiêu chuẩn khen thưởng một mức độ cao, ít hình thức chọn lọc, tiến hành cuối năm học, khen ở trường; chú ý nêu gương học sinh giỏi",
+    "Tiêu chuẩn khen thưởng nhiều mức độ, nhiều hình thức rộng rãi, tiến hành đột xuất, khen ở lớp; chú ý nêu gương học sinh giỏi",
+    "Tiêu chuẩn khen thưởng nhiều mức độ, nhiều hình thức rộng rãi, tiến hành định kì (tuần, tháng, học kì, cuối năm), khen ở lớp, ở trường; chú ý nêu gương, xây dựng điển hình học tốt",
+    "Tiêu chuẩn khen thưởng nhiều mức độ, hình thức vật chất, tiến hành định kì, khen ở trường; chú ý tránh nêu gương để không gây áp lực"
+   ],
+   "dung": 2,
+   "giaiThich": "Động viên, khen thưởng có ý nghĩa giáo dục cao, vì vậy cần đặt ra các tiêu chuẩn khen thưởng với nhiều mức độ và nhiều hình thức rộng rãi, tiến hành thường xuyên định kì tuần, tháng, học kì, cuối năm, khen ở lớp, ở trường; hết sức chú ý nêu gương và xây dựng những điển hình học tốt."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Kế hoạch bồi dưỡng học sinh giỏi, phụ đạo học sinh kém của lớp gồm những nội dung nào?",
+   "pa": [
+    "Xác định đối tượng, xây dựng nội dung bồi dưỡng và phụ đạo, kiểm tra, đánh giá sự tiến bộ của học sinh trong từng giai đoạn",
+    "Xác định đối tượng, xây dựng nội dung bồi dưỡng và phụ đạo, thông báo kết quả cho cha mẹ học sinh sau mỗi học kì",
+    "Xác định đối tượng, xây dựng chương trình bồi dưỡng riêng, kiểm tra, đánh giá sự tiến bộ của học sinh cuối năm học",
+    "Xác định nguyên nhân, xây dựng nội dung bồi dưỡng và phụ đạo, kiểm tra, đánh giá sự tiến bộ của học sinh trong từng giai đoạn"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm xây dựng kế hoạch bồi dưỡng học sinh giỏi, phụ đạo học sinh kém như: xác định đối tượng, xây dựng nội dung bồi dưỡng và phụ đạo, kiểm tra, đánh giá sự tiến bộ của học sinh trong từng giai đoạn."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đối với học sinh yếu, kém, giáo viên cần làm gì trước khi tổ chức phụ đạo?",
+   "pa": [
+    "Tổ chức phụ đạo ngay để khắc phục lỗ hổng kiến thức, đề ra bài tập khó để tạo động lực học tập",
+    "Yêu cầu học sinh tự khắc phục lỗ hổng kiến thức, đề ra bài tập vừa sức, khen khi có tiến bộ rõ rệt",
+    "Cải tiến phương pháp dạy học, đề ra bài tập vừa sức, báo cáo với cha mẹ học sinh để phối hợp kèm cặp",
+    "Tìm cách khắc phục lỗ hổng kiến thức bằng cải tiến phương pháp dạy học, đề ra bài tập vừa sức, khen kịp thời khi có tiến bộ dù nhỏ"
+   ],
+   "dung": 3,
+   "giaiThich": "Đối với học sinh yếu, kém phải tìm mọi cách khắc phục những lỗ hổng về kiến thức bằng cách cải tiến phương pháp dạy học, đề ra những bài tập vừa sức, khen kịp thời khi có sự tiến bộ dù nhỏ. Nếu đã làm mà không có hiệu quả (hoặc rất ít) thì cần tổ chức phụ đạo."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phụ đạo học sinh yếu, kém được tổ chức khi nào?",
+   "pa": [
+    "Khi giáo viên đã tiến hành các biện pháp tích cực mà vẫn không có hiệu quả hoặc có rất ít hiệu quả",
+    "Ngay khi phát hiện học sinh có kết quả học tập thấp hơn mặt bằng chung của lớp",
+    "Khi cha mẹ học sinh có yêu cầu và nhà trường đồng ý tổ chức phụ đạo",
+    "Vào cuối mỗi học kì, sau khi có kết quả kiểm tra định kì của học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Nếu giáo viên đã tiến hành những biện pháp tích cực mà vẫn không có hiệu quả (hoặc có rất ít) thì cần tổ chức phụ đạo cho học sinh."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đối với học sinh giỏi, giáo viên chủ nhiệm cần làm gì?",
+   "pa": [
+    "Tổ chức các kì thi chọn lọc và bồi dưỡng trước kì thi",
+    "Giao thêm nhiều bài tập khó và để học sinh tự bồi dưỡng",
+    "Phát hiện các học sinh có năng khiếu về bộ môn và bồi dưỡng thường xuyên",
+    "Phối hợp với cha mẹ học sinh để tổ chức bồi dưỡng ngoài giờ"
+   ],
+   "dung": 2,
+   "giaiThich": "Đối với học sinh giỏi, phát hiện các học sinh có năng khiếu về bộ môn và bồi dưỡng thường xuyên."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục đích của việc sử dụng các biện pháp tâm lí – giao tiếp trong giáo dục là gì?",
+   "pa": [
+    "Động viên tinh thần, kiểm soát hành vi, lôi cuốn học sinh tham gia giờ học trong bầu không khí kỉ luật, nghiêm túc; khích lệ cạnh tranh",
+    "Động viên tinh thần, tư tưởng, cổ vũ học sinh tham gia giờ học trong bầu không khí thi đua sôi nổi; khích lệ tinh thần vượt khó",
+    "Động viên tinh thần, tư tưởng, lôi cuốn học sinh tham gia hoạt động ngoại khoá trong bầu không khí vui tươi; khích lệ sáng tạo",
+    "Động viên tinh thần, tư tưởng, cổ vũ, lôi cuốn học sinh tham gia giờ học trong bầu không khí sư phạm dân chủ, cởi mở; khích lệ đối thoại, tinh thần cầu thị, học hỏi"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên chủ nhiệm sử dụng có hiệu quả các biện pháp tâm lí – giao tiếp nhằm động viên tinh thần, tư tưởng, cổ vũ, lôi cuốn học sinh tham gia vào giờ học trong bầu không khí sư phạm dân chủ, cởi mở; khích lệ sự đối thoại cũng như tinh thần cầu thị, học hỏi trong học sinh."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động nhóm trong dạy học hợp tác được coi là gì?",
+   "pa": [
+    "Môi trường dạy học có tính cạnh tranh",
+    "Môi trường dạy học có tính đa mục đích",
+    "Phương pháp dạy học có tính đặc thù",
+    "Hình thức dạy học có tính bắt buộc"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên chủ nhiệm coi trọng việc tổ chức các hình thức dạy học hợp tác, trong đó hoạt động nhóm được coi là môi trường dạy học có tính đa mục đích."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động nhóm giúp học sinh \"học để biết\", \"học để làm\" và \"học để cùng chung sống\" như thế nào?",
+   "pa": [
+    "Rèn kĩ năng sống cốt lõi (học để biết); dạy kiến thức (học để làm); hình thành thái độ hợp tác tích cực (học để cùng chung sống)",
+    "Dạy kiến thức (học để biết); hình thành thái độ hợp tác tích cực (học để làm); rèn kĩ năng sống cốt lõi (học để cùng chung sống)",
+    "Dạy kiến thức (học để biết); rèn kĩ năng sống cốt lõi (học để cùng chung sống); hình thành thái độ cạnh tranh tích cực (học để làm)",
+    "Dạy kiến thức (học để biết); rèn kĩ năng sống cốt lõi (học để làm); hình thành thái độ hợp tác tích cực để hoà nhập cộng đồng (học để cùng chung sống)"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động nhóm vừa dạy kiến thức (học để biết), rèn các kĩ năng sống cốt lõi (học để làm), vừa hình thành thái độ hợp tác tích cực với người khác, cần thiết cho sự hoà nhập vào cuộc sống cộng đồng sau này (học để cùng chung sống)."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Kĩ năng sống cốt lõi được rèn qua hoạt động nhóm gồm những kĩ năng nào?",
+   "pa": [
+    "Kĩ năng cùng tham gia, lắng nghe, diễn đạt, thể hiện ý kiến, lập kế hoạch học tập",
+    "Kĩ năng cùng tham gia, lắng nghe, diễn đạt, thể hiện ý kiến, quản lí một tập thể nhóm người",
+    "Kĩ năng cùng tham gia, lắng nghe, thuyết phục, thể hiện ý kiến, quản lí thời gian",
+    "Kĩ năng tự học, lắng nghe, diễn đạt, thể hiện ý kiến, quản lí một tập thể nhóm người"
+   ],
+   "dung": 1,
+   "giaiThich": "Các kĩ năng sống cốt lõi như kĩ năng cùng tham gia, kĩ năng lắng nghe, kĩ năng diễn đạt, thể hiện ý kiến, kĩ năng quản lí một tập thể nhóm người."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động trải nghiệm và các hoạt động giáo dục khác có đặc điểm nào so với hoạt động dạy học các môn học?",
+   "pa": [
+    "Được tổ chức song song và độc lập với dạy học các môn học nhưng thống nhất trong mục đích hình thành, phát triển toàn diện nhân cách học sinh",
+    "Được tổ chức lồng ghép và phụ thuộc vào dạy học các môn học nhưng thống nhất trong mục đích hình thành, phát triển toàn diện nhân cách",
+    "Được tổ chức song song và độc lập với dạy học các môn học, có mục đích riêng là phát triển kĩ năng sống cho học sinh",
+    "Được tổ chức song song với dạy học các môn học nhưng là hoạt động tự chọn, không thuộc hoạt động giáo dục tổng thể"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động trải nghiệm và các hoạt động giáo dục khác là bộ phận của hoạt động giáo dục tổng thể ở trường phổ thông, được tổ chức song song và độc lập với hoạt động dạy học các môn học nhưng tạo nên sự thống nhất trong mục đích giáo dục hình thành, phát triển toàn diện nhân cách học sinh."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Tên chương trình hoạt động trải nghiệm ở tiểu học và ở trung học cơ sở, trung học phổ thông là gì?",
+   "pa": [
+    "Hoạt động trải nghiệm, hướng nghiệp (tiểu học); Hoạt động trải nghiệm (THCS, THPT)",
+    "Hoạt động giáo dục tập thể (tiểu học); Hoạt động trải nghiệm, hướng nghiệp (THCS, THPT)",
+    "Hoạt động trải nghiệm (tiểu học); Hoạt động trải nghiệm, hướng nghiệp (THCS, THPT)",
+    "Hoạt động trải nghiệm (tiểu học, THCS); Hoạt động trải nghiệm, hướng nghiệp (THPT)"
+   ],
+   "dung": 2,
+   "giaiThich": "Chương trình Hoạt động trải nghiệm ở cấp tiểu học và Hoạt động trải nghiệm, hướng nghiệp ở cấp trung học cơ sở, trung học phổ thông là chương trình hoạt động giáo dục bắt buộc."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Chương trình Hoạt động trải nghiệm được xây dựng theo các mạch nội dung như thế nào?",
+   "pa": [
+    "Từ cơ bản ở các lớp đầu cấp đến chuyên sâu, hướng nghiệp ở các lớp cuối cấp",
+    "Từ đơn giản ở các lớp đầu cấp đến nâng cao, mở rộng dần ở các lớp cuối cấp",
+    "Từ nâng cao ở các lớp đầu cấp đến đơn giản, thực hành ở các lớp cuối cấp",
+    "Từ đơn giản ở các lớp đầu cấp đến chuyên sâu, cố định ở các lớp cuối cấp"
+   ],
+   "dung": 1,
+   "giaiThich": "Chương trình hoạt động giáo dục bắt buộc này được xây dựng theo các mạch nội dung từ đơn giản ở các lớp đầu cấp đến nâng cao, mở rộng dần ở các lớp cuối cấp."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo viên chủ nhiệm thiết kế và tổ chức các hoạt động trải nghiệm theo những loại hình nào?",
+   "pa": [
+    "Sinh hoạt dưới cờ, hoạt động giáo dục theo chủ đề, sinh hoạt lớp",
+    "Sinh hoạt dưới cờ, hoạt động giáo dục theo chủ đề, sinh hoạt Đội",
+    "Sinh hoạt dưới cờ, hoạt động câu lạc bộ, sinh hoạt lớp",
+    "Sinh hoạt tập thể, hoạt động giáo dục theo chủ đề, sinh hoạt lớp"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm có nhiệm vụ thiết kế và tổ chức các hoạt động trải nghiệm theo các loại hình hoạt động gồm Sinh hoạt dưới cờ, hoạt động giáo dục theo chủ đề và Sinh hoạt lớp."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo viên chủ nhiệm là người phụ trách chính loại hình nào trong Chương trình Hoạt động trải nghiệm?",
+   "pa": [
+    "Tiết Sinh hoạt dưới cờ",
+    "Hoạt động giáo dục theo chủ đề",
+    "Tiết Sinh hoạt lớp",
+    "Hoạt động hướng nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo viên chủ nhiệm là người phụ trách chính tiết Sinh hoạt lớp theo Chương trình Hoạt động trải nghiệm."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục đích của các hoạt động giáo dục, trải nghiệm ngoại khoá là gì?",
+   "pa": [
+    "Củng cố, bổ sung, đánh giá kiến thức các môn học, giáo dục giá trị sống, rèn luyện kĩ năng thi cử",
+    "Mở rộng kiến thức môn học, nâng cao thành tích thi đua, giáo dục giá trị sống, rèn luyện thể chất",
+    "Củng cố, bổ sung, mở rộng kiến thức môn học, phục vụ kì thi, giáo dục giá trị sống, rèn luyện kĩ năng sống",
+    "Củng cố, bổ sung, mở rộng, nâng cao, vận dụng kiến thức môn học vào thực tiễn, giáo dục giá trị sống, rèn luyện kĩ năng sống"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động ngoại khoá nhằm củng cố, bổ sung, mở rộng, nâng cao và vận dụng các kiến thức của các môn học vào thực tiễn, giáo dục các giá trị sống, rèn luyện kĩ năng sống cho học sinh."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Các lĩnh vực hoạt động giáo dục ngoại khoá gồm những lĩnh vực nào?",
+   "pa": [
+    "Chính trị – xã hội; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; học tập – nghiên cứu; định hướng nghề nghiệp",
+    "Chính trị – xã hội; khoa học – công nghệ; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; hướng nghiệp",
+    "Đạo đức – lối sống; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; định hướng nghề nghiệp",
+    "Chính trị – xã hội; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; định hướng nghề nghiệp"
+   ],
+   "dung": 3,
+   "giaiThich": "Các lĩnh vực hoạt động: chính trị – xã hội; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; định hướng nghề nghiệp."
+  },
+  {
+   "muc": "4.2.4",
+   "mucDo": "Phủ định",
+   "hoi": "Đâu KHÔNG PHẢI là biện pháp để giáo viên chủ nhiệm tổ chức hoạt động giáo dục toàn diện cho lớp học?",
+   "pa": [
+    "Phát động phong trào thi đua",
+    "Bồi dưỡng học sinh giỏi",
+    "Xây dựng nề nếp nghiêm túc",
+    "Đổi mới nội quy liên tục"
+   ],
+   "dung": 3,
+   "giaiThich": "Câu hỏi giáo trình trang 132. Năm biện pháp tài liệu nêu: xây dựng và thực hiện nề nếp, nội quy, yêu cầu học tập; đổi mới phương pháp dạy học; phát động phong trào thi đua; phụ đạo học sinh yếu kém, bồi dưỡng học sinh giỏi; dùng biện pháp tâm lí – giao tiếp. Tài liệu nói đổi mới phương pháp dạy học, không nói “đổi mới nội quy liên tục”."
+  }
+ ]
+}

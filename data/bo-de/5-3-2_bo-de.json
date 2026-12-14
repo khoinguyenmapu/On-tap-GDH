@@ -1,0 +1,306 @@
+{
+ "id": "5-3-2_bo-de",
+ "ten": "Loại hình tổ chức hoạt động trải nghiệm ở trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.3.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức hoạt động giáo dục theo chủ đề trong tổ chức hoạt động trải nghiệm được tổ chức thành 2 dạng nào?",
+   "pa": [
+    "Tuần – tháng",
+    "Thường xuyên – định kỳ",
+    "Quý – năm học",
+    "Học kỳ - năm học"
+   ],
+   "dung": 1,
+   "giaiThich": "Theo đề ôn, giáo dục theo chủ đề gồm hai dạng: thường xuyên và định kỳ."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Chương trình Hoạt động trải nghiệm được xây dựng trên nguyên tắc nào đối với các loại hình hoạt động giáo dục trước đây?",
+   "pa": [
+    "Nguyên tắc thay thế, hoàn toàn khác biệt về nội dung và phương thức thực hiện",
+    "Nguyên tắc kế thừa, nhưng có đổi mới trong nội dung và phương thức thực hiện",
+    "Nguyên tắc kế thừa, giữ nguyên nội dung và phương thức thực hiện",
+    "Nguyên tắc tích hợp, gộp các loại hình thành một hoạt động duy nhất"
+   ],
+   "dung": 1,
+   "giaiThich": "Chương trình Hoạt động trải nghiệm được xây dựng trên nguyên tắc kế thừa, vì vậy các loại hình hoạt động giáo dục như Sinh hoạt dưới cờ, Sinh hoạt lớp, Hoạt động giáo dục theo chủ đề, Hoạt động câu lạc bộ... tiếp tục được sử dụng nhưng có đổi mới trong nội dung và phương thức thực hiện."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Loại hình tổ chức hoạt động trải nghiệm gồm những loại nào?",
+   "pa": [
+    "Sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động giáo dục theo chủ đề; hoạt động câu lạc bộ",
+    "Sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động giáo dục theo chủ đề; hoạt động thi đua",
+    "Sinh hoạt dưới cờ; sinh hoạt Đội; hoạt động giáo dục theo chủ đề; hoạt động câu lạc bộ",
+    "Sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động ngoại khoá; hoạt động câu lạc bộ"
+   ],
+   "dung": 0,
+   "giaiThich": "Bốn loại hình: sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động giáo dục theo chủ đề; hoạt động câu lạc bộ."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Sinh hoạt dưới cờ là hoạt động giáo dục như thế nào trong trường?",
+   "pa": [
+    "Hoạt động giáo dục tự chọn, hoạt động tập thể lớn trong phạm vi khối lớp",
+    "Hoạt động giáo dục bắt buộc, hoạt động tập thể lớn trong phạm vi toàn trường",
+    "Hoạt động giáo dục bắt buộc, hoạt động tập thể nhỏ trong phạm vi từng lớp học",
+    "Hoạt động giáo dục bắt buộc, hoạt động tập thể trong phạm vi từng cấp học"
+   ],
+   "dung": 1,
+   "giaiThich": "Sinh hoạt dưới cờ là hoạt động giáo dục bắt buộc ở trường phổ thông, là hoạt động tập thể lớn trong phạm vi toàn trường nhằm thực hiện mục đích giáo dục nhân cách học sinh."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động sinh hoạt dưới cờ gồm những nội dung nào?",
+   "pa": [
+    "Sơ kết hoạt động tuần; khen ngợi, nhắc nhở học sinh; chuẩn bị cho hoạt động của tuần, tháng tiếp theo",
+    "Nghi lễ trang nghiêm (kéo cờ, chào cờ); trao đổi, thảo luận chủ đề; chia sẻ kinh nghiệm cá nhân",
+    "Nghi lễ trang nghiêm (kéo cờ, chào cờ, hát quốc ca); đánh giá những việc đã làm, phát động thi đua; lồng ghép giáo dục đạo đức, tư tưởng, văn hoá, nếp sống, hành vi",
+    "Sinh hoạt theo sở thích, năng khiếu; hoạt động văn nghệ, thể thao; hoạt động hướng nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Sinh hoạt dưới cờ gồm hoạt động mang tính trang nghiêm của nghi lễ như \"kéo cờ\", \"chào cờ\", \"hát quốc ca\"; hoạt động đánh giá những việc đã làm, phát động thi đua; lồng ghép hoạt động giáo dục đạo đức, tư tưởng, văn hoá, nếp sống, hành vi cũng như xây dựng môi trường văn hoá nhà trường."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Sinh hoạt dưới cờ được tổ chức vào thời điểm nào và với thời lượng bao nhiêu?",
+   "pa": [
+    "Ngày thứ Hai hằng tuần, thời lượng 2 tiết",
+    "Ngày thứ Bảy hằng tuần, thời lượng 1 tiết",
+    "Tiết cuối tuần, thời lượng 1 tiết",
+    "Ngày thứ Hai hằng tuần, thời lượng 1 tiết"
+   ],
+   "dung": 3,
+   "giaiThich": "Sinh hoạt dưới cờ được tổ chức vào ngày thứ Hai hằng tuần, trong thời lượng 1 tiết, có thể vào buổi sáng hoặc buổi chiều tuỳ điều kiện nhà trường."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nội dung hoạt động của tiết Sinh hoạt dưới cờ gắn liền với những nội dung nào?",
+   "pa": [
+    "Nội dung sơ kết hoạt động trong tuần và chuẩn bị cho hoạt động của tuần tiếp theo",
+    "Nội dung các môn học và hoạt động giáo dục của từng khối lớp trong trường",
+    "Nội dung hoạt động của chủ điểm giáo dục chung và các nội dung của chủ đề hoạt động trải nghiệm của cấp/lớp",
+    "Nội dung của các câu lạc bộ theo sở thích, năng khiếu của học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Nội dung hoạt động của tiết Sinh hoạt dưới cờ gắn liền với nội dung hoạt động của chủ điểm giáo dục chung và các nội dung của chủ đề hoạt động trải nghiệm của cấp/lớp."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đặc điểm nào sau đây là của Sinh hoạt dưới cờ?",
+   "pa": [
+    "Hoạt động mang tính chuyên sâu, chỉ có hoạt động hành chính; nội dung do từng lớp tự lựa chọn",
+    "Hoạt động mang tính tổng hợp, vừa có nghi lễ vừa có hoạt động hành chính và hoạt động giáo dục theo chủ đề; nội dung thường gắn với các ngày lễ lớn trong năm",
+    "Hoạt động mang tính cố định về hình thức; nội dung không gắn với các chủ đề hoạt động trải nghiệm",
+    "Hoạt động mang tính tự chọn, theo sở thích, năng khiếu của học sinh; nội dung gắn với định hướng nghề nghiệp"
+   ],
+   "dung": 1,
+   "giaiThich": "Sinh hoạt dưới cờ mang tính tổng hợp (nghi lễ + hành chính + hoạt động giáo dục theo chủ đề); linh hoạt về hình thức, phương pháp, nội dung; có tính định hướng, mở đầu cho chuỗi hoạt động trải nghiệm xuyên suốt tuần/tháng; nội dung chung cho học sinh các khối lớp, thường gắn với các ngày lễ lớn trong năm."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Sinh hoạt lớp là dạng hoạt động giáo dục như thế nào?",
+   "pa": [
+    "Dạng hoạt động giáo dục tập thể theo quy mô lớp học, thường được tổ chức vào tiết cuối của tuần học",
+    "Dạng hoạt động giáo dục tập thể theo quy mô toàn trường, thường được tổ chức vào đầu tuần học",
+    "Dạng hoạt động giáo dục tự chọn theo nhóm sở thích, thường được tổ chức ngoài giờ học",
+    "Dạng hoạt động giáo dục cá nhân theo kế hoạch của giáo viên, thường được tổ chức vào cuối học kì"
+   ],
+   "dung": 0,
+   "giaiThich": "Sinh hoạt lớp là dạng hoạt động giáo dục tập thể theo quy mô lớp học, thường được tổ chức vào tiết học cuối cùng của tuần học và có thể được tổ chức trong hoặc ngoài lớp học."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Sinh hoạt lớp đóng vai trò quan trọng nào?",
+   "pa": [
+    "Tổ chức các hoạt động nghi lễ và phát động thi đua của toàn trường",
+    "Phát triển các năng khiếu đặc biệt cho học sinh theo nhu cầu, sở thích",
+    "Thực hiện các hoạt động hướng nghiệp cho học sinh theo kế hoạch của nhà trường",
+    "Đánh giá và triển khai các công việc, hoạt động của lớp, của trường trong tuần, tháng, học kì hay sau mỗi chủ đề giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Sinh hoạt lớp đóng vai trò quan trọng trong việc đánh giá cũng như triển khai các công việc, hoạt động của lớp, của trường diễn ra trong tuần, tháng, học kì, hay sau mỗi chủ đề giáo dục; tạo cơ hội để học sinh phát huy tính tự giác, tinh thần hợp tác, năng lực điều hành, tự quản."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc triển khai nội dung tiết Sinh hoạt lớp được thực hiện theo mấy phần chính?",
+   "pa": [
+    "Hai phần: phần nội dung mang tính hành chính của lớp học và phần nội dung hoạt động trải nghiệm theo chủ đề giáo dục",
+    "Hai phần: phần nghi lễ trang nghiêm và phần nội dung hoạt động trải nghiệm theo chủ đề giáo dục",
+    "Ba phần: sơ kết tuần, thảo luận chủ đề và kế hoạch tuần tiếp theo của lớp",
+    "Hai phần: phần nội dung giáo dục địa phương và phần nội dung hoạt động theo sở thích của học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Hai phần chính: phần 1 là nội dung mang tính hành chính của lớp học (sơ kết hoạt động tuần, khen ngợi, nhắc nhở, chuẩn bị cho hoạt động tuần và tháng tiếp theo); phần 2 là nội dung hoạt động trải nghiệm theo chủ đề giáo dục."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phần nội dung mang tính hành chính của Sinh hoạt lớp gồm những gì?",
+   "pa": [
+    "Tổ chức hoạt động trải nghiệm theo chủ đề giáo dục đã xác định theo kế hoạch của trường, lớp",
+    "Đánh giá kết quả học tập các môn học của học sinh và xếp loại học sinh cuối tuần",
+    "Phát động thi đua, kéo cờ, chào cờ và hát quốc ca đầu tuần của toàn trường",
+    "Sơ kết hoạt động trong tuần của lớp, khen ngợi, nhắc nhở học sinh, chuẩn bị cho các hoạt động của tuần và tháng tiếp theo"
+   ],
+   "dung": 3,
+   "giaiThich": "Phần 1 của Sinh hoạt lớp là nội dung mang tính hành chính của lớp học: sơ kết hoạt động trong tuần của lớp, khen ngợi, nhắc nhở học sinh, chuẩn bị (phổ biến, thảo luận, bàn bạc kế hoạch và biện pháp thực hiện nhiệm vụ) cho các hoạt động của tuần và tháng tiếp theo."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phần nội dung hoạt động trải nghiệm theo chủ đề trong Sinh hoạt lớp cần đảm bảo điều gì?",
+   "pa": [
+    "Tuân thủ kế hoạch giáo dục của nhà trường để học sinh đạt thành tích thi đua; không tích hợp nội dung giáo dục địa phương",
+    "Tuân thủ chương trình Hoạt động trải nghiệm của khối, lớp để học sinh đạt yêu cầu cần đạt; có thể tích hợp, lồng ghép nội dung giáo dục địa phương, thời sự",
+    "Tuân thủ chương trình các môn học của khối, lớp để học sinh đạt kết quả cao; có thể tích hợp nội dung hướng nghiệp",
+    "Tuân thủ nội dung do hiệu trưởng phê duyệt; không lồng ghép nội dung thời sự của lớp, trường và xã hội"
+   ],
+   "dung": 1,
+   "giaiThich": "Phần 2: nội dung hoạt động trải nghiệm theo chủ đề giáo dục (đã xác định theo kế hoạch của trường, lớp), đảm bảo tuân thủ chương trình Hoạt động trải nghiệm của khối, lớp ở cấp học để học sinh đạt yêu cầu cần đạt; những nội dung liên quan đến giáo dục địa phương, nội dung mang tính thời sự của lớp, trường và xã hội có thể được tích hợp, lồng ghép vào chủ đề."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong Chương trình Hoạt động trải nghiệm, loại hình nào là loại hình chủ đạo, có đánh giá kết quả của học sinh theo mục tiêu, yêu cầu cần đạt?",
+   "pa": [
+    "Sinh hoạt dưới cờ",
+    "Sinh hoạt lớp",
+    "Hoạt động giáo dục theo chủ đề",
+    "Hoạt động câu lạc bộ"
+   ],
+   "dung": 2,
+   "giaiThich": "Hoạt động giáo dục theo chủ đề là loại hình chủ đạo trong các loại hình tổ chức hoạt động trải nghiệm, chịu trách nhiệm chính trong đánh giá kết quả của học sinh theo mục tiêu, yêu cầu cần đạt của chương trình Hoạt động trải nghiệm (2018)."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động giáo dục theo chủ đề gồm những dạng hoạt động nào?",
+   "pa": [
+    "Hoạt động trải nghiệm trong lớp và hoạt động trải nghiệm ngoài lớp",
+    "Hoạt động trải nghiệm thường xuyên và hoạt động trải nghiệm định kì",
+    "Hoạt động trải nghiệm bắt buộc và hoạt động trải nghiệm tự chọn",
+    "Hoạt động trải nghiệm tập thể và hoạt động trải nghiệm cá nhân"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động giáo dục theo chủ đề bao gồm hai dạng hoạt động trải nghiệm thường xuyên và định kì."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động giáo dục theo chủ đề thường xuyên được tổ chức như thế nào?",
+   "pa": [
+    "Theo khoảng thời gian nhất định (1–2 hoạt động/học kì), thường theo quy mô khối lớp hoặc trường",
+    "Hằng tuần theo quy mô toàn trường, vào ngày thứ Hai, trong suốt thời gian của chủ đề (thường từ 1 đến 2 tuần)",
+    "Hằng tuần theo quy mô lớp, xếp tiết trong thời khoá biểu, diễn ra trong suốt thời gian của chủ đề (thường từ 3 đến 4 tuần)",
+    "Hằng tháng theo quy mô khối lớp, xếp tiết ngoài thời khoá biểu, diễn ra trong suốt thời gian của chủ đề"
+   ],
+   "dung": 2,
+   "giaiThich": "Hoạt động giáo dục theo chủ đề thường xuyên là hoạt động được tổ chức hằng tuần theo quy mô lớp, được xếp tiết trong thời khoá biểu diễn ra trong suốt thời gian của chủ đề (thường từ 3 đến 4 tuần); do giáo viên – nhà giáo dục thiết kế và tổ chức trên lớp."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động giáo dục theo chủ đề định kì được tổ chức như thế nào?",
+   "pa": [
+    "Hằng tuần theo quy mô lớp, xếp tiết trong thời khoá biểu, ví dụ thảo luận nhóm, đóng vai, trò chơi",
+    "Hằng tháng theo quy mô lớp, vào tiết cuối tuần, ví dụ sơ kết tuần, chuẩn bị tuần mới",
+    "Hằng năm theo quy mô toàn trường, vào đầu năm học, ví dụ chào cờ, khai giảng, tổng kết",
+    "Theo một khoảng thời gian nhất định (như 1–2 hoạt động/học kì), thường theo quy mô khối lớp/trường, ví dụ tham quan, dã ngoại, trải nghiệm làng nghề"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động giáo dục theo chủ đề định kì được tổ chức theo một khoảng thời gian nhất định, ví như 1 hoạt động/học kì hoặc 2 hoạt động/học kì, thường tổ chức theo quy mô khối lớp/trường (ví dụ: tham quan, dã ngoại hay trải nghiệm ở làng nghề địa phương)."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động giáo dục theo chủ đề định kì đòi hỏi điều gì?",
+   "pa": [
+    "Chuẩn bị kĩ về mục tiêu, nội dung, phương thức, phương tiện, điều kiện thực hiện; sự hỗ trợ, phối hợp của ban giám hiệu, giáo viên chủ nhiệm, cha mẹ học sinh và các tổ chức",
+    "Chuẩn bị đơn giản về mục tiêu, nội dung, vì học sinh đã quen với các hoạt động thường xuyên",
+    "Chuẩn bị kĩ về nội dung kiến thức, do giáo viên bộ môn chịu trách nhiệm chính trong tổ chức",
+    "Chuẩn bị kĩ về kinh phí và phương tiện, do cha mẹ học sinh chịu trách nhiệm chính trong tổ chức"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động trải nghiệm định kì đòi hỏi sự chuẩn bị kĩ về mục tiêu, nội dung hoạt động, phương thức, phương tiện và điều kiện thực hiện; cần sự hỗ trợ, phối hợp của ban giám hiệu nhà trường, giáo viên chủ nhiệm và cha mẹ học sinh cũng như của các tổ chức, cơ sở liên quan."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điền vào chỗ trống: \"Hoạt động câu lạc bộ được thực hiện (1)……; có tính chất (2)……\"",
+   "pa": [
+    "Ngoài giờ học chính khoá của các môn học và hoạt động trải nghiệm; là hoạt động tự chọn, không bắt buộc",
+    "Trong giờ học chính khoá của các môn học; là hoạt động bắt buộc đối với mọi học sinh",
+    "Vào tiết cuối của tuần học; là hoạt động bắt buộc theo quy mô lớp học",
+    "Vào ngày thứ Hai hằng tuần; là hoạt động bắt buộc theo quy mô toàn trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động câu lạc bộ được thực hiện ngoài giờ học chính khoá của các môn học và hoạt động trải nghiệm; là hoạt động tự chọn không bắt buộc."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động câu lạc bộ thường là các hoạt động theo điều gì?",
+   "pa": [
+    "Kế hoạch, mục tiêu và yêu cầu của nhà trường",
+    "Nội dung, chương trình và thời khoá biểu của lớp",
+    "Quy định, chỉ tiêu và đánh giá của giáo viên",
+    "Nhu cầu, sở thích, năng khiếu và có tính định hướng nghề nghiệp"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động câu lạc bộ thường là các hoạt động theo nhu cầu, sở thích, năng khiếu và hoạt động mang tính định hướng nghề nghiệp; học sinh được phát triển các năng khiếu đặc biệt."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Qua hoạt động câu lạc bộ, học sinh phát triển những kĩ năng mới nào?",
+   "pa": [
+    "Kĩ năng ghi nhớ, tái hiện, vận dụng, phân tích, tổng hợp và đánh giá",
+    "Kĩ năng thiết kế, tổ chức, giao tiếp, hợp tác, làm việc nhóm, ra quyết định và giải quyết vấn đề",
+    "Kĩ năng quan sát, thực hành, thử nghiệm, luyện tập, suy ngẫm và đúc kết",
+    "Kĩ năng thiết kế, tổ chức, tự học, cạnh tranh, làm việc độc lập và quản lí thời gian"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động của câu lạc bộ tạo cơ hội để học sinh chia sẻ hiểu biết, kĩ năng; qua đó phát triển các kĩ năng mới như kĩ năng thiết kế, tổ chức, giao tiếp, hợp tác, làm việc nhóm, ra quyết định và giải quyết vấn đề."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Các câu lạc bộ theo sở thích, năng khiếu nào được tài liệu nêu làm ví dụ?",
+   "pa": [
+    "Tin học, robot, nghiên cứu khoa học, thể dục thể thao, tình nguyện, văn học dân gian, các loại hình nghệ thuật",
+    "Tin học, robot, bảo vệ môi trường, thể dục thể thao, vui chơi giải trí, văn học dân gian, ngoại ngữ",
+    "Tin học, robot, nghiên cứu khoa học, thể dục thể thao, vui chơi giải trí, văn học dân gian, các loại hình nghệ thuật, ngoại ngữ",
+    "Tin học, thiết kế, nghiên cứu khoa học, thể dục thể thao, vui chơi giải trí, âm nhạc, các môn học tự chọn"
+   ],
+   "dung": 2,
+   "giaiThich": "Các câu lạc bộ theo sở thích, năng khiếu như: tin học, robot, nghiên cứu khoa học, thể dục thể thao, vui chơi giải trí, văn học dân gian, các loại hình nghệ thuật, ngoại ngữ..."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Phủ định",
+   "hoi": "Đâu KHÔNG THUỘC loại hình tổ chức hoạt động trải nghiệm bắt buộc?",
+   "pa": [
+    "Hoạt động câu lạc bộ",
+    "Hoạt động giáo dục theo chủ đề",
+    "Sinh hoạt lớp",
+    "Sinh hoạt dưới cờ"
+   ],
+   "dung": 0,
+   "giaiThich": "Đề 1, câu 47. Tài liệu: có bốn loại hình là sinh hoạt dưới cờ, sinh hoạt lớp, hoạt động giáo dục theo chủ đề và hoạt động câu lạc bộ; trong đó hoạt động câu lạc bộ là loại hình tự chọn, không bắt buộc."
+  }
+ ]
+}

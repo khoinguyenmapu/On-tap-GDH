@@ -1,0 +1,33 @@
+{
+ "id": "5-6-2_thiet-ke-noi-dung-hoat-dong",
+ "ten": "Thiết kế nội dung hoạt động của chủ đề",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.6.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi thiết kế nội dung hoạt động chi tiết của chủ đề, giáo viên căn cứ vào đâu?",
+   "pa": [
+    "Các mục tiêu, yêu cầu cần đạt của chủ đề và nội dung các môn học trong chương trình của lớp học sinh",
+    "Các mục tiêu của nhà trường và nội dung hoạt động trong kế hoạch giáo dục của lớp học sinh",
+    "Các yêu cầu cần đạt của chủ đề và điều kiện cơ sở vật chất, nguồn lực của lớp học sinh",
+    "Các mục tiêu, yêu cầu cần đạt của chủ đề và nội dung hoạt động trong chương trình Hoạt động trải nghiệm của lớp học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Khi thiết kế nội dung hoạt động chi tiết của chủ đề cần căn cứ vào các mục tiêu, yêu cầu cần đạt của chủ đề và phản ánh nội dung hoạt động trong chương trình Hoạt động trải nghiệm của lớp học sinh."
+  },
+  {
+   "muc": "5.6.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc liệt kê đầy đủ các nội dung hoạt động chính của chủ đề nhằm mục đích gì?",
+   "pa": [
+    "Định hướng cho lựa chọn phương thức tổ chức và thiết kế tiến trình hoạt động, chuẩn bị điều kiện, học liệu phục vụ tổ chức hoạt động",
+    "Định hướng cho đánh giá kết quả học sinh và thiết kế công cụ đo lường, thang điểm cho từng hoạt động",
+    "Định hướng cho lựa chọn tên chủ đề và xác định yêu cầu cần đạt phù hợp với năng lực học sinh",
+    "Định hướng cho phân công nhiệm vụ cho học sinh và huy động các lực lượng giáo dục tham gia"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên cần liệt kê đầy đủ các nội dung hoạt động chính của chủ đề để định hướng cho việc lựa chọn phương thức tổ chức và thiết kế tiến trình hoạt động, chuẩn bị các điều kiện, học liệu phục vụ cho việc tổ chức các hoạt động."
+  }
+ ]
+}

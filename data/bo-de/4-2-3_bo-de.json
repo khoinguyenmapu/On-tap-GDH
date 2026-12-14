@@ -1,0 +1,826 @@
+{
+ "id": "4-2-3_bo-de",
+ "ten": "Xây dựng và giáo dục tập thể học sinh lớp chủ nhiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong một tập thể học sinh, thỉnh thoảng có học sinh không tuân theo kỷ luật của lớp. Ta gọi đây là nhóm học sinh nào?",
+   "pa": [
+    "Thụ động",
+    "Tích cực",
+    "Cá biệt",
+    "Mâu thuẫn"
+   ],
+   "dung": 2,
+   "giaiThich": "Học sinh không tuân theo kỷ luật lớp được xếp vào nhóm cá biệt; nhóm tích cực là chỗ dựa của giáo viên, nhóm thụ động ít tham gia hoạt động."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Cách phân công đội ngũ cán bộ lớp nào dân chủ hơn các cách còn lại?",
+   "pa": [
+    "Dựa trên ý kiến từ phía phụ huynh học sinh",
+    "Dựa trên quyết định chủ quan của giáo viên chủ nhiệm",
+    "Dựa trên kết quả học tập của ứng cử viên",
+    "Dựa trên kết quả bầu chọn của tất cả học sinh trong lớp"
+   ],
+   "dung": 3,
+   "giaiThich": "Đội ngũ cán bộ lớp là cán bộ tự quản do tập thể bầu chọn nên bầu chọn của toàn lớp là dân chủ nhất."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Phủ định",
+   "hoi": "Lớp 10/5 có học sinh chưa hòa nhập đầu năm học. Mục tiêu nào KHÔNG góp phần khắc phục thách thức trên?",
+   "pa": [
+    "Đảm bảo 100% học sinh tích cực giao tiếp, trao đổi trong tiết sinh hoạt lớp",
+    "Đảm bảo 100% học sinh có tinh thần làm việc nhóm trong các hoạt động giáo dục do giáo viên tổ chức",
+    "Đảm bảo 100% học sinh phát biểu ít nhất 1 lần trong tiết học",
+    "Đảm bảo 100% học sinh tham gia hoạt động sinh hoạt tập thể tại lớp trong tháng 12"
+   ],
+   "dung": 2,
+   "giaiThich": "Ba mục tiêu còn lại hướng tới tham gia, hợp tác, giao tiếp trong tập thể lớp để hòa nhập; phát biểu trong tiết học là mục tiêu học tập, không trực tiếp giúp hòa nhập."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ý nào là mục tiêu ngắn hạn để tập thể học sinh phát triển?",
+   "pa": [
+    "Tổ chức thực địa môn học",
+    "Tổ chức cắm trại cho lớp học vào cuối năm",
+    "Thi tốt nghiệp THPT quốc gia",
+    "Hoàn thành bài tập về nhà môn Vật Lý"
+   ],
+   "dung": 3,
+   "giaiThich": "Mục tiêu ngắn hạn đơn giản, thực hiện trong thời gian ngắn (1 tuần, 1 tháng). Thực địa, cắm trại cuối năm, thi tốt nghiệp đòi hỏi nhiều thời gian chuẩn bị nên là mục tiêu dài hạn."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Tập thể là gì?",
+   "pa": [
+    "Một cộng đồng mang tính chất cục bộ",
+    "Một cộng đồng xã hội mang tính độc lập, riêng lẻ",
+    "Một cộng đồng xã hội đặc biệt",
+    "Một cộng đồng ngắn hạn"
+   ],
+   "dung": 2,
+   "giaiThich": "Tập thể là một cộng đồng xã hội đặc biệt, có cùng mục đích, hoạt động chung, tổ chức chặt chẽ và quan hệ phụ thuộc giữa các thành viên."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Phủ định",
+   "hoi": "Đâu KHÔNG PHẢI là đặc trưng của một tập thể học sinh?",
+   "pa": [
+    "Có hệ thống các quan hệ phức hợp",
+    "Có hoạt động chung",
+    "Có mục đích chung",
+    "Có tiêu chí chung"
+   ],
+   "dung": 3,
+   "giaiThich": "Đặc trưng của tập thể học sinh: có mục đích chung, hoạt động chung, hệ thống quan hệ phức tạp, đội ngũ cán bộ tự quản do tập thể bầu chọn. “Tiêu chí chung” không thuộc các đặc trưng này."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Lực lượng nào hỗ trợ giáo viên chủ nhiệm đắc lực nhất trong việc quản lí lớp học?",
+   "pa": [
+    "Bộ phận thiết bị",
+    "Ban cán sự lớp",
+    "Hiệu trưởng nhà trường",
+    "Bộ phận giáo vụ"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên chủ nhiệm xây dựng đội ngũ cán bộ lớp có năng lực để phát triển sức mạnh tự quản của tập thể; ban cán sự lớp là lực lượng hỗ trợ trực tiếp."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Tập thể là gì theo tài liệu?",
+   "pa": [
+    "Một cộng đồng xã hội đặc biệt, hình thái tổ chức xã hội tập hợp những người có cùng quê hương, lứa tuổi, tổ chức chặt chẽ và hệ thống quan hệ bình đẳng giữa các thành viên",
+    "Một cộng đồng xã hội đặc biệt, hình thái tổ chức xã hội tập hợp những người có cùng mục đích, hoạt động chung, tổ chức chặt chẽ và hệ thống quan hệ phụ thuộc giữa các thành viên",
+    "Một nhóm xã hội thông thường, hình thái tổ chức tập hợp những người có cùng mục đích, hoạt động chung, tổ chức lỏng lẻo và quan hệ tự do giữa các thành viên",
+    "Một cộng đồng xã hội đặc biệt, hình thái tổ chức tập hợp những người cùng lớp, cùng trường, có cùng sở thích và hệ thống quan hệ tình cảm giữa các thành viên"
+   ],
+   "dung": 1,
+   "giaiThich": "Tập thể là một cộng đồng xã hội đặc biệt, là hình thái tổ chức xã hội tập hợp những người có cùng mục đích, có hoạt động chung, có tổ chức chặt chẽ và hệ thống quan hệ phụ thuộc giữa các thành viên."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Tập thể học sinh có chức năng gì?",
+   "pa": [
+    "Tổ chức, tập hợp, giáo dục học sinh nhằm hướng tới việc thực hiện mục đích giáo dục",
+    "Quản lí, kiểm soát, xếp loại học sinh nhằm hướng tới việc thực hiện mục tiêu của nhà trường",
+    "Tổ chức, tập hợp, đánh giá học sinh nhằm hướng tới việc thực hiện mục đích thi đua của lớp",
+    "Giảng dạy, giáo dục, tư vấn học sinh nhằm hướng tới việc thực hiện mục đích của giáo viên chủ nhiệm"
+   ],
+   "dung": 0,
+   "giaiThich": "Tập thể học sinh là một tổ chức giáo dục có kỉ luật chặt chẽ, có nguyên tắc hoạt động nhất định, có chức năng tổ chức, tập hợp, giáo dục học sinh nhằm hướng tới việc thực hiện mục đích giáo dục."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Tập thể học sinh có mấy đặc trưng chủ yếu?",
+   "pa": [
+    "Ba đặc trưng",
+    "Năm đặc trưng",
+    "Bốn đặc trưng",
+    "Sáu đặc trưng"
+   ],
+   "dung": 2,
+   "giaiThich": "Bốn đặc trưng: có mục đích chung; có hoạt động chung; có hệ thống các quan hệ phức hợp; có đội ngũ cán bộ tự quản do tập thể bầu chọn."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục đích chung của tập thể học sinh gồm những mục đích nào?",
+   "pa": [
+    "Học tập, lao động, rèn luyện, đạt thành tích thi đua, học hỏi, giúp đỡ lẫn nhau, chuẩn bị năng lực để thi vào trường tốt",
+    "Học tập, lao động, rèn luyện, trau dồi đạo đức, cạnh tranh, giúp đỡ lẫn nhau, chuẩn bị năng lực để tham gia lao động xã hội",
+    "Học tập, vui chơi, rèn luyện, trau dồi đạo đức, học hỏi, giúp đỡ lẫn nhau, chuẩn bị phẩm chất để thực hiện nội quy trường",
+    "Học tập, lao động, rèn luyện, trau dồi đạo đức, học hỏi, giúp đỡ lẫn nhau, chuẩn bị năng lực và phẩm chất để tham gia lao động xã hội"
+   ],
+   "dung": 3,
+   "giaiThich": "Đó là mục đích học tập, lao động, rèn luyện, trau dồi đạo đức, học hỏi, giúp đỡ lẫn nhau, tích cực chuẩn bị đầy đủ năng lực và phẩm chất để tham gia vào cuộc sống, vào quá trình lao động xã hội."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Các hoạt động chung của tập thể học sinh gồm những hoạt động nào?",
+   "pa": [
+    "Học tập, lao động, xã hội – công ích, văn hoá – thể thao, thi đua, khen thưởng",
+    "Học tập, lao động, xã hội – công ích, văn hoá – thể thao, vui chơi, giải trí",
+    "Học tập, lao động, đoàn thể – chính trị, văn hoá – thể thao, vui chơi, giải trí",
+    "Học tập, kiểm tra, xã hội – công ích, văn hoá – nghệ thuật, vui chơi, giải trí"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động học tập, lao động, xã hội – công ích, văn hoá – thể thao, vui chơi, giải trí... phù hợp với đặc điểm tâm lí lứa tuổi, trình độ nhận thức, vốn sống, kinh nghiệm và điều kiện của số đông học sinh."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hệ thống quan hệ phức hợp trong tập thể học sinh gồm những quan hệ nào?",
+   "pa": [
+    "Nghĩa vụ – quyền lợi, chỉ huy – phục tùng, thi đua – cạnh tranh, tình cảm, trách nhiệm",
+    "Nghĩa vụ – quyền lợi, thầy – trò, phối hợp – tương tác, tình cảm, trách nhiệm",
+    "Nghĩa vụ – quyền lợi, chỉ huy – phục tùng, phối hợp – tương tác, tình cảm, trách nhiệm",
+    "Bình đẳng – dân chủ, chỉ huy – phục tùng, phối hợp – tương tác, tình cảm, trách nhiệm"
+   ],
+   "dung": 2,
+   "giaiThich": "Học sinh thực hiện các quan hệ đa dạng như quan hệ nghĩa vụ – quyền lợi, quan hệ chỉ huy – phục tùng, quan hệ phối hợp, tương tác, quan hệ tình cảm, trách nhiệm..."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điền vào chỗ trống: \"Đội ngũ cán bộ tự quản của tập thể học sinh do (1)…… bầu chọn; có chức năng (2)……\"",
+   "pa": [
+    "Do giáo viên chủ nhiệm chỉ định; có chức năng tổ chức và lãnh đạo tập thể học sinh",
+    "Do tập thể bầu chọn; có chức năng hỗ trợ giáo viên chủ nhiệm quản lí kỉ luật",
+    "Do nhà trường phê duyệt; có chức năng tổ chức và lãnh đạo hoạt động của giáo viên",
+    "Do tập thể bầu chọn; có chức năng tổ chức và lãnh đạo tập thể học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Đội ngũ cán bộ tự quản do tập thể bầu chọn có chức năng tổ chức và lãnh đạo tập thể học sinh."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong trường phổ thông, tập thể học sinh là gì đối với học sinh?",
+   "pa": [
+    "Môi trường tâm lí – xã hội trực tiếp ảnh hưởng đến học sinh",
+    "Môi trường vật chất – kĩ thuật trực tiếp quyết định đến học sinh",
+    "Môi trường tự nhiên – xã hội gián tiếp ảnh hưởng đến học sinh",
+    "Môi trường học tập – giảng dạy trực tiếp ảnh hưởng đến học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Trong trường phổ thông, tập thể học sinh là môi trường tâm lí – xã hội trực tiếp ảnh hưởng đến học sinh; mọi tác động tốt hay xấu đều ảnh hưởng đến học sinh thông qua tập thể của họ."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Những phẩm chất nhân cách nào chỉ có thể hình thành trong môi trường giáo dục tập thể?",
+   "pa": [
+    "Tinh thần tập thể, tính kỉ luật, ý thức trách nhiệm, tinh thần cạnh tranh, năng lực tự học",
+    "Tinh thần tập thể, tính tự lập, ý thức trách nhiệm, tinh thần hợp tác, năng lực tự ý thức",
+    "Tinh thần tập thể, tính kỉ luật, ý thức trách nhiệm, tinh thần hợp tác, năng lực tự ý thức",
+    "Tinh thần đoàn kết, tính kỉ luật, ý thức công dân, tinh thần hợp tác, năng lực tự quản"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhiều phẩm chất quan trọng của nhân cách như tinh thần tập thể, tính kỉ luật, ý thức trách nhiệm, tinh thần hợp tác, năng lực tự ý thức... chỉ có thể hình thành trong môi trường giáo dục tập thể."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hai nhu cầu đặc trưng của lứa tuổi học sinh phổ thông chịu sự chi phối mạnh mẽ từ tập thể là gì?",
+   "pa": [
+    "Nhu cầu tự khẳng định và nhu cầu học tập",
+    "Nhu cầu tự khẳng định và nhu cầu giao lưu",
+    "Nhu cầu giao lưu và nhu cầu được thừa nhận",
+    "Nhu cầu tự lập và nhu cầu vui chơi, giải trí"
+   ],
+   "dung": 1,
+   "giaiThich": "Với lứa tuổi học sinh phổ thông, các đặc điểm tâm lí nổi bật như nhu cầu tự khẳng định và nhu cầu giao lưu chịu sự chi phối mạnh mẽ từ tập thể mà học sinh tham gia."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tập thể học sinh được tài liệu xác định là gì đối với việc hình thành nhân cách thế hệ trẻ?",
+   "pa": [
+    "Con đường không thể thiếu được, một phương tiện đặc biệt quan trọng và hiệu quả",
+    "Con đường duy nhất, một phương pháp quan trọng và hiệu quả",
+    "Con đường quan trọng, một điều kiện cần thiết và đủ",
+    "Con đường thuận lợi, một hình thức đặc biệt quan trọng và hiệu quả"
+   ],
+   "dung": 0,
+   "giaiThich": "Tập thể học sinh là một phương tiện đặc biệt quan trọng và hiệu quả trong việc giáo dục học sinh; đó là con đường không thể thiếu được để hình thành nhân cách cho thế hệ trẻ."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tập thể học sinh tiếp nhận yêu cầu, chuẩn mực xã hội rồi chuyển hoá thành gì để điều chỉnh hành vi cá nhân?",
+   "pa": [
+    "Quy định và nội quy chung của nhà trường dưới dạng văn bản, quy chế kỉ luật",
+    "Yêu cầu và chuẩn mực riêng của từng cá nhân dưới dạng ý thức tự giác, thói quen",
+    "Yêu cầu và chuẩn mực của giáo viên chủ nhiệm dưới dạng kế hoạch, mệnh lệnh",
+    "Yêu cầu và chuẩn mực nội bộ của tập thể dưới dạng dư luận tập thể, truyền thống tập thể"
+   ],
+   "dung": 3,
+   "giaiThich": "Tập thể học sinh tiếp nhận những yêu cầu, chuẩn mực xã hội, chuyển hoá thành yêu cầu, chuẩn mực nội bộ của tập thể dưới dạng dư luận tập thể, truyền thống tập thể... qua đó điều chỉnh hành vi ứng xử của cá nhân."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Các yếu tố của tập thể có tác dụng là phương tiện giáo dục, quy định, kiểm soát, điều chỉnh hành vi học sinh gồm những yếu tố nào?",
+   "pa": [
+    "Truyền thống, dư luận, hệ thống viễn cảnh, kỉ luật tập thể, đội ngũ cán bộ lớp, các phần tử tích cực, vai trò lãnh đạo sư phạm của giáo viên chủ nhiệm",
+    "Truyền thống, dư luận, hệ thống viễn cảnh, kỉ luật tập thể, đội ngũ cán bộ lớp, các phần tử tích cực, vai trò quản lí của hiệu trưởng",
+    "Truyền thống, dư luận, hệ thống mục tiêu, kỉ luật tập thể, đội ngũ cán bộ lớp, các phần tử tích cực, vai trò lãnh đạo sư phạm",
+    "Truyền thống, thi đua, hệ thống viễn cảnh, kỉ luật tập thể, đội ngũ cán bộ lớp, các phần tử cá biệt, vai trò lãnh đạo sư phạm"
+   ],
+   "dung": 0,
+   "giaiThich": "Các yếu tố gồm truyền thống của tập thể, dư luận tập thể, hệ thống viễn cảnh của tập thể, kỉ luật tập thể, đội ngũ cán bộ lớp, các phần tử tích cực và vai trò lãnh đạo sư phạm của giáo viên chủ nhiệm."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Tập thể học sinh ở trường phổ thông hình thành và phát triển qua mấy giai đoạn?",
+   "pa": [
+    "Ba giai đoạn: hình thành; phát triển; hoàn thiện",
+    "Bốn giai đoạn: hình thành; phát triển; vững mạnh; ổn định",
+    "Hai giai đoạn: hình thành; phát triển vững mạnh",
+    "Ba giai đoạn: hình thành; phát triển; phát triển vững mạnh"
+   ],
+   "dung": 3,
+   "giaiThich": "Ba giai đoạn: tập thể hình thành; tập thể phát triển; tập thể phát triển vững mạnh."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đặc trưng của giai đoạn tập thể hình thành là gì?",
+   "pa": [
+    "Tập thể phân hoá thành ba nhóm; đã có hoạt động chung, quan hệ được thiết lập; tổ chức, kỉ luật còn yếu",
+    "Tính tổ chức, kỉ luật rời rạc; học sinh chưa hiểu biết nhau, chưa có quan hệ và hoạt động chung, chưa tự đề ra yêu cầu",
+    "Dư luận tập thể được củng cố vững chắc; tổ chức chặt chẽ, kỉ luật tự giác; yêu cầu trở thành yêu cầu của tập thể",
+    "Học sinh đã hiểu biết nhau; có quan hệ chung nhưng chưa có hoạt động chung; kỉ luật do giáo viên đề ra"
+   ],
+   "dung": 1,
+   "giaiThich": "Giai đoạn hình thành đặc trưng bởi tính tổ chức, kỉ luật rời rạc; học sinh chưa hiểu biết nhau, chưa có các mối quan hệ và hoạt động chung, chưa tự đề ra yêu cầu của tập thể."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tập thể ở giai đoạn hình thành thường xảy ra ở đâu trong thực tiễn nhà trường phổ thông?",
+   "pa": [
+    "Ở các lớp cuối cấp, một thời gian dài sau khi bắt đầu tập hợp",
+    "Ở các lớp có nhiều học sinh cá biệt, sau khi thay đổi giáo viên chủ nhiệm",
+    "Ở các lớp đầu cấp, một thời gian ngắn sau khi bắt đầu tập hợp",
+    "Ở các lớp giữa cấp, một thời gian ngắn sau khi bắt đầu năm học"
+   ],
+   "dung": 2,
+   "giaiThich": "Trong thực tiễn nhà trường phổ thông, tập thể ở giai đoạn này thường xảy ra ở các lớp đầu cấp một thời gian ngắn sau khi bắt đầu tập hợp."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điền vào chỗ trống: \"Giai đoạn tập thể phát triển được đặc trưng bởi sự phân hoá thành (1)…… nhóm, gồm: (2)……\"",
+   "pa": [
+    "Ba nhóm: phần tử tích cực làm hạt nhân nòng cốt; thành viên trung bình; thành viên chậm tiến, cá biệt",
+    "Ba nhóm: phần tử tích cực làm hạt nhân nòng cốt; thành viên thụ động; thành viên chậm tiến, cá biệt",
+    "Hai nhóm: phần tử tích cực làm hạt nhân nòng cốt và thành viên thụ động",
+    "Ba nhóm: cán bộ lớp; thành viên thụ động; thành viên chậm tiến, cá biệt"
+   ],
+   "dung": 1,
+   "giaiThich": "Giai đoạn phát triển đặc trưng bởi sự phân hoá tập thể thành 3 nhóm: nhóm phần tử tích cực làm hạt nhân nòng cốt hưởng ứng yêu cầu của nhà giáo dục; nhóm thành viên thụ động; nhóm thành viên chậm tiến, cá biệt."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ở giai đoạn tập thể phát triển, tình trạng tổ chức, kỉ luật chung như thế nào?",
+   "pa": [
+    "Đã chặt chẽ, vì đã có hoạt động chung, quan hệ được thiết lập và tự đề ra một số yêu cầu",
+    "Còn rời rạc, vì chưa có hoạt động chung, quan hệ chưa được thiết lập và chưa tự đề ra yêu cầu",
+    "Vẫn còn yếu, dù đã có hoạt động chung, quan hệ được thiết lập và tự đề ra một số yêu cầu",
+    "Rất vững chắc, vì đã có dư luận tập thể, kỉ luật tự giác và yêu cầu của tập thể"
+   ],
+   "dung": 2,
+   "giaiThich": "Ở giai đoạn phát triển, tập thể đã có hoạt động chung, các mối quan hệ được thiết lập và tự đề ra một số yêu cầu hoạt động nhưng tình trạng tổ chức, kỉ luật chung vẫn còn yếu."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đặc trưng cơ bản của giai đoạn tập thể phát triển vững mạnh là gì?",
+   "pa": [
+    "Dư luận tập thể được hình thành và củng cố vững chắc; tổ chức chặt chẽ, kỉ luật tự giác",
+    "Tập thể phân hoá thành ba nhóm; đã có hoạt động chung; tổ chức, kỉ luật chung còn yếu",
+    "Tính tổ chức, kỉ luật rời rạc; học sinh chưa hiểu biết nhau; chưa tự đề ra yêu cầu",
+    "Truyền thống tập thể được xác lập; tổ chức chặt chẽ; kỉ luật do giáo viên chủ nhiệm đảm bảo"
+   ],
+   "dung": 0,
+   "giaiThich": "Đặc trưng cơ bản của giai đoạn phát triển vững mạnh là dư luận tập thể được hình thành, củng cố ngày một vững chắc; tập thể đã có tổ chức chặt chẽ và kỉ luật tự giác."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ở giai đoạn tập thể phát triển vững mạnh, yêu cầu giáo dục có sự chuyển hoá quan trọng nào?",
+   "pa": [
+    "Từ yêu cầu của tập thể thành yêu cầu của giáo viên chủ nhiệm",
+    "Từ yêu cầu của nhà trường thành yêu cầu của giáo viên hoặc các thành phần cốt cán",
+    "Từ yêu cầu của cá nhân học sinh thành yêu cầu của các nhóm tự phát",
+    "Từ yêu cầu của giáo viên hoặc các thành phần cốt cán thành yêu cầu của tập thể"
+   ],
+   "dung": 3,
+   "giaiThich": "Yêu cầu giáo dục lúc này đạt được sự chuyển hoá quan trọng từ yêu cầu của giáo viên hoặc của các thành phần cốt cán thành yêu cầu của tập thể."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tác động sư phạm của giáo viên chủ nhiệm nhất thiết phải hướng đến điều gì?",
+   "pa": [
+    "Xây dựng tập thể học sinh đạt trình độ phát triển ở giai đoạn phát triển vững mạnh",
+    "Xây dựng tập thể học sinh đạt trình độ phát triển ở giai đoạn phát triển, có ba nhóm rõ rệt",
+    "Xây dựng tập thể học sinh đạt trình độ phát triển ở giai đoạn hình thành, có kỉ luật chặt chẽ",
+    "Xây dựng tập thể học sinh có kết quả học tập cao nhất so với các lớp khác trong trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Tập thể ở giai đoạn phát triển vững mạnh là tập thể với đầy đủ ý nghĩa về phương diện giáo dục học; tác động sư phạm của giáo viên chủ nhiệm nhất thiết phải hướng đến việc xây dựng tập thể đạt trình độ ở giai đoạn này."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Các biện pháp cơ bản xây dựng và giáo dục tập thể học sinh gồm mấy biện pháp?",
+   "pa": [
+    "Ba biện pháp",
+    "Năm biện pháp",
+    "Bốn biện pháp",
+    "Sáu biện pháp"
+   ],
+   "dung": 2,
+   "giaiThich": "Bốn biện pháp: (1) tổ chức mạng lưới tự quản vững mạnh; (2) đề ra các mục tiêu phát triển tập thể theo từng giai đoạn; (3) giáo dục kỉ luật tích cực; (4) giáo dục truyền thống tốt và dư luận tập thể lành mạnh."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi lựa chọn và phân công đội ngũ cán bộ lớp, giáo viên chủ nhiệm có thể dựa trên cơ sở nào?",
+   "pa": [
+    "Kết quả học tập, rèn luyện trước đó, đề nghị của cha mẹ học sinh hoặc chỉ định của giáo viên chủ nhiệm",
+    "Hồ sơ học bạ, trao đổi, thông tin từ giáo viên bộ môn hoặc bầu chọn của ban đại diện cha mẹ học sinh",
+    "Kết quả học tập trước đó, thông tin từ giáo viên chủ nhiệm các năm trước hoặc chỉ định của nhà trường",
+    "Kết quả học tập, rèn luyện trước đó, trao đổi, thông tin từ giáo viên chủ nhiệm các năm trước hoặc bầu chọn của học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Việc lựa chọn và phân công có thể dựa trên cơ sở tham khảo kết quả học tập, rèn luyện trước đó, qua trao đổi, nhận thông tin từ giáo viên chủ nhiệm các năm học trước hoặc thông qua bầu chọn của học sinh trong lớp."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc một số giáo viên chủ nhiệm khuyến khích học sinh tự nhận nhiệm vụ nhằm mục đích gì?",
+   "pa": [
+    "Giảm bớt khối lượng công việc của giáo viên chủ nhiệm, tăng cường sự gắn bó và khả năng quản lí của học sinh",
+    "Kích thích nhu cầu bộc lộ và khẳng định mình, tăng cường trách nhiệm, sự gắn bó và khả năng sáng tạo của học sinh",
+    "Kích thích tinh thần thi đua giữa các học sinh, tăng cường kỉ luật và khả năng chấp hành nội quy",
+    "Tạo sự công bằng giữa các học sinh, tăng cường trách nhiệm và khả năng tuân thủ của học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Khuyến khích học sinh tự nhận nhiệm vụ là cách kích thích nhu cầu bộc lộ và khẳng định mình, từ đó tăng cường tinh thần trách nhiệm, sự gắn bó và khả năng sáng tạo của học sinh đối với công việc đã tự lựa chọn."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao giáo viên chủ nhiệm cần quy định rõ chức năng, nhiệm vụ từng vị trí trong đội ngũ cán bộ lớp?",
+   "pa": [
+    "Để cán bộ lớp ý thức rõ vị trí, vai trò, nhiệm vụ, quyền hạn, tuân thủ hơn, tránh thi đua, cạnh tranh hoặc đùn đẩy trách nhiệm",
+    "Để giáo viên chủ nhiệm kiểm soát chặt chẽ cán bộ lớp, tránh ôm đồm, giẫm chân nhau hoặc vượt quyền",
+    "Để cán bộ lớp ý thức rõ trách nhiệm trước hiệu trưởng, chủ động hơn, tránh ôm đồm hoặc né tránh công việc",
+    "Để cán bộ lớp ý thức rõ vị trí, vai trò, nhiệm vụ, quyền hạn, chủ động hơn, tránh ôm đồm, giẫm chân nhau hoặc né tránh công việc"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhằm đảm bảo cán bộ lớp ý thức rõ ràng về vị trí, vai trò, nhiệm vụ và quyền hạn, từ đó chủ động hơn trong công việc, tránh tình trạng ôm đồm, giẫm chân nhau hoặc né tránh công việc."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Lớp trưởng có nhiệm vụ gì?",
+   "pa": [
+    "Theo dõi tình hình học tập của lớp, đề xuất và tổ chức các hoạt động nâng cao chất lượng học tập",
+    "Phụ trách chung các mặt, điều hành bộ máy cán bộ lớp, chịu trách nhiệm trước giáo viên chủ nhiệm và tập thể lớp về mọi mặt phát triển của lớp",
+    "Quản lí việc thực hiện nội quy, xây dựng ý thức kỉ luật, đề xuất biện pháp củng cố kỉ luật tập thể",
+    "Theo dõi, đề xuất và tổ chức các hoạt động phong trào như văn nghệ, thể thao, báo chí, tham quan"
+   ],
+   "dung": 1,
+   "giaiThich": "Lớp trưởng phụ trách chung các mặt và điều hành bộ máy cán bộ lớp, chịu trách nhiệm trước giáo viên chủ nhiệm và tập thể lớp về mọi mặt phát triển của lớp. Các phương án còn lại lần lượt là lớp phó học tập, lớp phó kỉ luật, lớp phó phong trào."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Lớp phó học tập có nhiệm vụ gì?",
+   "pa": [
+    "Theo dõi tình hình học tập của lớp, đề xuất và tổ chức các hoạt động xây dựng thái độ học tập tích cực và nâng cao chất lượng học tập",
+    "Hỗ trợ lớp trưởng trong phạm vi môn học mình phụ trách, trau dồi kiến thức môn học và giúp bạn học tốt",
+    "Quản lí việc thực hiện nội quy, xây dựng ý thức kỉ luật, đề xuất biện pháp củng cố kỉ luật tập thể",
+    "Phụ trách chung các mặt, điều hành bộ máy cán bộ lớp, chịu trách nhiệm về mọi mặt phát triển của lớp"
+   ],
+   "dung": 0,
+   "giaiThich": "Lớp phó học tập theo dõi tình hình học tập của lớp, đề xuất và tổ chức các hoạt động xây dựng tinh thần, thái độ học tập tích cực và nâng cao chất lượng học tập của học sinh."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Lớp phó kỉ luật có nhiệm vụ gì?",
+   "pa": [
+    "Theo dõi tình hình học tập của lớp, đề xuất và tổ chức các hoạt động nâng cao chất lượng học tập",
+    "Theo dõi, đề xuất và tổ chức các hoạt động phong trào nhằm tăng cường tinh thần đoàn kết, gắn bó",
+    "Quản lí việc thực hiện nội quy, xây dựng ý thức kỉ luật của học sinh, đề xuất và tiến hành biện pháp xây dựng, củng cố kỉ luật tập thể",
+    "Quản lí các thành viên trong tổ, báo cáo việc thực hiện nội quy với lớp trưởng"
+   ],
+   "dung": 2,
+   "giaiThich": "Lớp phó kỉ luật chịu trách nhiệm quản lí việc thực hiện nội quy, xây dựng ý thức kỉ luật của học sinh trong lớp, đề xuất và tiến hành các biện pháp xây dựng và củng cố kỉ luật tập thể."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Lớp phó phong trào có nhiệm vụ gì?",
+   "pa": [
+    "Theo dõi tình hình học tập, đề xuất và tổ chức các hoạt động văn nghệ, thể thao, báo chí, tham quan",
+    "Theo dõi, đề xuất và tổ chức các hoạt động phong trào như văn nghệ, thể thao, báo chí, tham quan, cắm trại, giao lưu",
+    "Quản lí việc thực hiện nội quy, đề xuất và tổ chức các hoạt động văn nghệ, thể thao, cắm trại, giao lưu",
+    "Phụ trách chung các mặt, điều hành các hoạt động phong trào như văn nghệ, thể thao, tham quan, giao lưu"
+   ],
+   "dung": 1,
+   "giaiThich": "Lớp phó phong trào chịu trách nhiệm theo dõi, đề xuất và tổ chức các hoạt động phong trào như văn nghệ, thể thao, báo chí, tham quan, cắm trại, giao lưu... nhằm tăng cường tinh thần đoàn kết, gắn bó và định hướng rèn luyện, phát triển nhân cách cho học sinh."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Các cán sự bộ môn có nhiệm vụ gì?",
+   "pa": [
+    "Hỗ trợ lớp phó học tập trong phạm vi môn học mình phụ trách, trau dồi kiến thức môn học và giúp bạn học tốt bộ môn",
+    "Hỗ trợ lớp trưởng trong phạm vi môn học mình phụ trách, đề xuất và tổ chức các hoạt động học tập",
+    "Hỗ trợ giáo viên bộ môn trong phạm vi môn học mình phụ trách, trau dồi kiến thức và giúp bạn học tốt",
+    "Hỗ trợ lớp phó học tập trong toàn bộ các môn học, theo dõi tình hình học tập của cả lớp"
+   ],
+   "dung": 0,
+   "giaiThich": "Các cán sự bộ môn hỗ trợ lớp phó học tập trong phạm vi môn học mình phụ trách, nhất là trong các hoạt động trau dồi kiến thức môn học và giúp bạn học tốt bộ môn."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Các tổ trưởng có nhiệm vụ gì?",
+   "pa": [
+    "Chịu trách nhiệm quản lí các hoạt động phong trào của lớp",
+    "Chịu trách nhiệm quản lí việc thực hiện nội quy của cả lớp",
+    "Chịu trách nhiệm quản lí các thành viên trong tổ",
+    "Chịu trách nhiệm điều hành bộ máy cán bộ lớp"
+   ],
+   "dung": 2,
+   "giaiThich": "Các tổ trưởng chịu trách nhiệm quản lí các thành viên trong tổ."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm cần lưu ý hướng dẫn cán bộ lớp những kĩ năng cơ bản nào?",
+   "pa": [
+    "Ghi chép sổ công tác, lập kế hoạch hoạt động, điều hành giờ học, trình bày thuyết phục, vận động, tổ chức thi đua",
+    "Ghi chép sổ công tác, lập kế hoạch học tập, điều hành buổi sinh hoạt lớp, giải quyết xung đột, tổ chức hoạt động tập thể",
+    "Ghi chép sổ liên lạc, lập kế hoạch hoạt động, điều hành buổi sinh hoạt lớp, trình bày thuyết phục, kiểm tra học sinh",
+    "Ghi chép sổ công tác, lập kế hoạch hoạt động, điều hành buổi sinh hoạt lớp, trình bày thuyết phục, vận động, tổ chức hoạt động tập thể"
+   ],
+   "dung": 3,
+   "giaiThich": "Cần lưu ý hướng dẫn các kĩ năng cơ bản như cách ghi chép trong sổ công tác, kĩ năng lập kế hoạch hoạt động, kĩ năng điều hành một buổi sinh hoạt lớp, kĩ năng trình bày thuyết phục, vận động, kĩ năng tổ chức hoạt động tập thể."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi làm việc với đội ngũ cán bộ lớp, giáo viên chủ nhiệm cần thực hiện đúng vai trò nào?",
+   "pa": [
+    "Người điều hành; trực tiếp giao việc, giám sát, tạo điều kiện để cán bộ lớp thực hiện đúng kế hoạch",
+    "Cố vấn; chỉ giao việc khi cần thiết, kiểm soát chặt chẽ, tạo điều kiện để cán bộ lớp hoàn thành nhiệm vụ",
+    "Trọng tài; mạnh dạn giao việc, tin tưởng, tạo điều kiện để cán bộ lớp tự giải quyết mọi xung đột",
+    "Cố vấn; mạnh dạn giao việc, tin tưởng, tạo điều kiện để cán bộ lớp phát huy vai trò lãnh đạo, chủ động tổ chức, điều hành"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên chủ nhiệm thực hiện đúng vai trò cố vấn, mạnh dạn giao việc, tin tưởng và tạo mọi điều kiện để cán bộ lớp phát huy vai trò lãnh đạo, chủ động trong tổ chức, điều hành mọi hoạt động của lớp."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm cần làm gì với uy tín của cán bộ lớp?",
+   "pa": [
+    "Tạo áp lực để cán bộ lớp tự khẳng định uy tín trước tập thể",
+    "Để uy tín của cán bộ lớp hình thành tự nhiên qua hoạt động",
+    "Xây dựng, củng cố và bảo vệ uy tín của cán bộ lớp trước tập thể",
+    "Đánh giá uy tín của cán bộ lớp thông qua kết quả thi đua"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo viên chủ nhiệm xây dựng, củng cố và bảo vệ uy tín của cán bộ lớp trước tập thể; thường xuyên kiểm tra, đánh giá, giúp khắc phục khó khăn, động viên kịp thời; hướng dẫn cán bộ lớp tổng kết, khái quát kinh nghiệm."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hệ thống mục tiêu phát triển của tập thể học sinh gồm những loại nào?",
+   "pa": [
+    "Mục tiêu chung và mục tiêu riêng",
+    "Mục tiêu ngắn hạn và mục tiêu dài hạn",
+    "Mục tiêu học tập và mục tiêu rèn luyện",
+    "Mục tiêu năm học và mục tiêu học kì"
+   ],
+   "dung": 1,
+   "giaiThich": "Hệ thống mục tiêu phát triển của tập thể gồm mục tiêu ngắn hạn và mục tiêu dài hạn, có vai trò định hướng cho toàn bộ hoạt động giáo dục của tập thể học sinh."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục tiêu ngắn hạn của tập thể học sinh có đặc điểm nào?",
+   "pa": [
+    "Đơn giản, thời gian thực hiện ngắn như một tuần, một tháng; là viễn cảnh gần tạo trạng thái mong đợi đầy hứng thú",
+    "Khó khăn hơn, thời gian thực hiện tương đối dài; là viễn cảnh xa lôi cuốn sự quan tâm của học sinh",
+    "Đơn giản, thời gian thực hiện ngắn như một tuần, một tháng; xuất phát từ yêu cầu của nhà trường",
+    "Đơn giản, thời gian thực hiện một học kì; là viễn cảnh gần tạo trạng thái mong đợi đầy hứng thú"
+   ],
+   "dung": 0,
+   "giaiThich": "Mục tiêu ngắn hạn là các mục tiêu đơn giản, thời gian thực hiện ngắn như một tuần, một tháng; xuất phát từ yêu cầu của tập thể và nhu cầu cá nhân, hoạt động của nhóm, tập thể như những viễn cảnh gần tạo trạng thái mong đợi đầy hứng thú."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ví dụ nào được tài liệu nêu cho mục tiêu ngắn hạn?",
+   "pa": [
+    "Thông báo kế hoạch cắm trại toàn trường vào dịp cuối năm âm lịch",
+    "Chuẩn bị cho kì thi tốt nghiệp",
+    "Chuẩn bị cho kì thi đại học",
+    "Tập luyện để có buổi biểu diễn văn nghệ vào tuần sau"
+   ],
+   "dung": 3,
+   "giaiThich": "Ví dụ ngắn hạn: để có buổi biểu diễn văn nghệ trong tuần sau, học sinh phải tập luyện, qua đó có cảm giác thoả mãn khi tập luyện thành công. Cắm trại cuối năm âm lịch, thi tốt nghiệp, thi đại học là ví dụ mục tiêu dài hạn."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục tiêu dài hạn của tập thể học sinh có tác dụng gì?",
+   "pa": [
+    "Tạo trạng thái mong đợi đầy hứng thú, giúp học sinh có cảm giác thoả mãn ngay khi hoàn thành công việc",
+    "Lôi cuốn sự quan tâm chú ý của học sinh trong thời gian tương đối dài, buộc các em tập trung chuẩn bị trong sự hưng phấn chờ đợi",
+    "Tạo ra yêu cầu có độ khó tăng dần, giúp học sinh tự giác chấp nhận và thực hiện nội quy",
+    "Định hướng mục tiêu giáo dục chung của nhà trường, giúp học sinh xác định nghề nghiệp tương lai"
+   ],
+   "dung": 1,
+   "giaiThich": "Mục tiêu dài hạn khó khăn hơn, đòi hỏi tương đối nhiều thời gian, có tác dụng lôi cuốn sự quan tâm chú ý của học sinh trong một thời gian tương đối dài, buộc các em phải tập trung chuẩn bị trong sự hưng phấn chờ đợi."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Từ các mục tiêu phát triển của tập thể, giáo viên chủ nhiệm cụ thể hoá thành gì?",
+   "pa": [
+    "Các kế hoạch cho nhà trường thực hiện",
+    "Các tiêu chí thi đua cho tổ chuyên môn",
+    "Các yêu cầu cho học sinh thực hiện",
+    "Các nội quy cho cha mẹ học sinh thực hiện"
+   ],
+   "dung": 2,
+   "giaiThich": "Từ các mục tiêu phát triển của tập thể học sinh, giáo viên chủ nhiệm cụ thể hoá thành các yêu cầu cho học sinh thực hiện."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Yêu cầu giáo dục cần đảm bảo điều kiện nào?",
+   "pa": [
+    "Phù hợp mục tiêu chung của tập thể, đặc điểm, khả năng của cá nhân hoặc tập thể; thống nhất trong tập thể; độ khó tăng dần phù hợp",
+    "Phù hợp mục tiêu chung của nhà trường, đặc điểm của giáo viên; thống nhất trong tập thể; độ khó tăng dần phù hợp",
+    "Phù hợp mục tiêu chung của tập thể, khả năng của cá nhân; khác biệt giữa các nhóm; độ khó tăng dần phù hợp",
+    "Phù hợp mục tiêu chung của tập thể, đặc điểm của cá nhân; thống nhất trong tập thể; độ khó cao ngay từ đầu"
+   ],
+   "dung": 0,
+   "giaiThich": "Yêu cầu giáo dục đảm bảo phù hợp với mục tiêu giáo dục chung của tập thể, đặc điểm, điều kiện, khả năng thực hiện của cá nhân hoặc tập thể học sinh, đạt được sự thống nhất trong tập thể và có độ khó tăng dần một cách phù hợp."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi đưa ra yêu cầu, giáo viên chủ nhiệm cần có thái độ như thế nào?",
+   "pa": [
+    "Nhẹ nhàng, linh hoạt, để học sinh tự quyết định có thực hiện yêu cầu hay không",
+    "Kiên quyết, tự tin, làm cho học sinh thấy đó là yêu cầu thật sự cần thiết cho quá trình rèn luyện của mình",
+    "Nghiêm khắc, cứng rắn, làm cho học sinh thấy đó là yêu cầu bắt buộc của nhà trường",
+    "Kiên quyết, tự tin, làm cho học sinh thấy đó là yêu cầu thật sự cần thiết cho thành tích của lớp"
+   ],
+   "dung": 1,
+   "giaiThich": "Khi đưa ra yêu cầu, giáo viên chủ nhiệm cần có thái độ kiên quyết, tự tin, làm cho học sinh thấy được đó là yêu cầu thật sự cần thiết cho quá trình rèn luyện của mình."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi đưa ra yêu cầu, giáo viên chủ nhiệm cần tránh để học sinh nghĩ điều gì?",
+   "pa": [
+    "Giáo viên đặt ra yêu cầu quá cao so với khả năng của học sinh",
+    "Giáo viên đặt ra yêu cầu giống nhau cho mọi học sinh trong lớp",
+    "Giáo viên chỉ đặt ra yêu cầu theo kiểu \"chiếu lệ\", đứt đoạn giữa chừng",
+    "Giáo viên đặt ra yêu cầu để thi đua với các lớp khác trong trường"
+   ],
+   "dung": 2,
+   "giaiThich": "Cần thường xuyên theo dõi, hướng dẫn, kiểm tra, đánh giá, hỗ trợ khi cần thiết, không để học sinh nghĩ giáo viên chỉ đặt ra yêu cầu theo kiểu \"chiếu lệ\", đứt đoạn giữa chừng, làm giảm tác dụng của yêu cầu và việc thực hiện các yêu cầu khác sau đó."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Kỉ luật tập thể biểu hiện qua điều gì?",
+   "pa": [
+    "Việc xử phạt những hành vi vi phạm, là biện pháp răn đe của giáo viên đối với các thành viên",
+    "Việc hoàn thành nhiệm vụ cá nhân, là thói quen tự giác của các thành viên trong học tập",
+    "Việc tuân theo chỉ đạo của cán bộ lớp, là sự phục tùng của các thành viên đối với tập thể",
+    "Việc chấp hành những quy định chung, là thói quen quan tâm và tôn trọng của các thành viên đối với các vấn đề tập thể"
+   ],
+   "dung": 3,
+   "giaiThich": "Kỉ luật tập thể biểu hiện qua việc chấp hành những quy định chung, là thói quen quan tâm và tôn trọng của các thành viên đối với các vấn đề tập thể."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Kỉ luật tích cực là gì theo tài liệu?",
+   "pa": [
+    "Không phải sự cưỡng bức mà là kết quả của quá trình giáo dục ý thức ở học sinh, của những cố gắng tự giác, tích cực của tập thể",
+    "Sự cưỡng bức hợp lí, là kết quả của quá trình xử phạt nghiêm minh đối với học sinh vi phạm",
+    "Không phải sự cưỡng bức mà là kết quả của sự chỉ đạo chặt chẽ của giáo viên và cán bộ lớp",
+    "Sự tuân thủ nội quy nhà trường, là kết quả của những cố gắng tự giác của từng cá nhân học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Kỉ luật tích cực không phải là sự cưỡng bức mà chính là kết quả của quá trình giáo dục ý thức ở học sinh, là kết quả của những cố gắng tự giác, tích cực của tập thể."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điều gì sẽ vô hiệu nếu không có kỉ luật tập thể?",
+   "pa": [
+    "Các tác động xử lí học sinh vi phạm nội quy",
+    "Các tác động phối hợp với cha mẹ học sinh",
+    "Các tác động xây dựng tập thể học sinh vững mạnh",
+    "Các tác động đánh giá kết quả học tập"
+   ],
+   "dung": 2,
+   "giaiThich": "Các tác động xây dựng tập thể học sinh vững mạnh sẽ vô hiệu nếu không có kỉ luật tập thể."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, trong tập thể, kỉ luật tập thể được đặt như thế nào so với quyền lợi cá nhân?",
+   "pa": [
+    "Kỉ luật tập thể được đặt ngang bằng quyền lợi cá nhân; tuân theo kỉ luật là nghĩa vụ bắt buộc",
+    "Quyền lợi cá nhân được đặt trên kỉ luật tập thể; tuân theo kỉ luật là thái độ tự nguyện",
+    "Kỉ luật tập thể được đặt trên quyền lợi cá nhân; tuân theo kỉ luật là thái độ nghiêm túc",
+    "Kỉ luật tập thể được đặt trên quyền lợi cá nhân; tuân theo kỉ luật là thái độ văn minh"
+   ],
+   "dung": 3,
+   "giaiThich": "Trong tập thể, kỉ luật tập thể phải được đặt trên quyền lợi cá nhân, tuân theo kỉ luật chính là thái độ văn minh. Tập thể có kỉ luật tích cực là môi trường rèn luyện, phát triển tốt cho các cá nhân."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm cần làm cho học sinh hiểu kỉ luật có ý nghĩa gì?",
+   "pa": [
+    "Cần thiết cho giáo viên, giúp giáo viên quản lí lớp một cách chặt chẽ và hiệu quả hơn",
+    "Cần thiết cho tập thể, giúp tập thể đạt đến mục đích một cách tốt hơn và nhanh hơn",
+    "Cần thiết cho nhà trường, giúp nhà trường đạt thành tích thi đua một cách tốt hơn",
+    "Cần thiết cho cá nhân, giúp cá nhân đạt kết quả học tập một cách tốt hơn và nhanh hơn"
+   ],
+   "dung": 1,
+   "giaiThich": "Cần làm cho học sinh hiểu kỉ luật là cần thiết cho tập thể, giúp cho tập thể đạt đến mục đích một cách tốt hơn và nhanh hơn."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo dục truyền thống tốt là gì?",
+   "pa": [
+    "Hình thành cho học sinh ý thức giữ gìn, phát huy, phát triển những mặt mạnh của lớp",
+    "Hình thành cho học sinh ý thức tuân thủ, chấp hành những quy định chung của nhà trường",
+    "Hình thành cho học sinh ý thức khắc phục, loại bỏ những mặt yếu của lớp",
+    "Hình thành cho học sinh ý thức tự hào, kế thừa truyền thống của dân tộc"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo dục truyền thống tốt là hình thành cho học sinh ý thức giữ gìn, phát huy, phát triển những mặt mạnh của lớp."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Dư luận tập thể lành mạnh phản ánh điều gì?",
+   "pa": [
+    "Những quan niệm, nhận định, đánh giá đúng đắn của tập thể về các vấn đề liên quan đến sự phát triển của tập thể và cá nhân học sinh",
+    "Những quan niệm, nhận định, đánh giá của giáo viên chủ nhiệm về các vấn đề liên quan đến sự phát triển của lớp",
+    "Những quan niệm, nhận định, đánh giá của đa số học sinh về các vấn đề liên quan đến thành tích học tập",
+    "Những quy định, chuẩn mực, yêu cầu của nhà trường về các vấn đề liên quan đến sự phát triển của cá nhân"
+   ],
+   "dung": 0,
+   "giaiThich": "Dư luận tập thể lành mạnh phản ánh những quan niệm, nhận định, đánh giá đúng đắn của tập thể về các vấn đề có liên quan đến sự phát triển của tập thể và cá nhân học sinh."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Thái độ đánh giá của tập thể (ủng hộ hay phản đối, tôn vinh hay lên án...) có vai trò gì?",
+   "pa": [
+    "Công cụ quan trọng để giáo viên xếp loại hành vi của cá nhân",
+    "Công cụ quan trọng để xử lí các hành vi vi phạm kỉ luật của cá nhân",
+    "Công cụ quan trọng định hướng và đánh giá hành vi của cá nhân",
+    "Công cụ quan trọng để đo lường mức độ phát triển của tập thể"
+   ],
+   "dung": 2,
+   "giaiThich": "Thái độ đánh giá của tập thể, các ý kiến ủng hộ hay phản đối, chấp nhận hay phủ nhận, tôn vinh hay lên án của đa số thành viên là công cụ quan trọng định hướng và đánh giá hành vi của cá nhân."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao việc hình thành dư luận tập thể lành mạnh, tiến bộ là điều kiện quan trọng?",
+   "pa": [
+    "Để củng cố kỉ luật tập thể, làm cho học sinh tuân thủ nội quy của nhà trường",
+    "Để phát triển phong trào thi đua, làm cho tập thể đạt thành tích cao trong năm học",
+    "Để giảm bớt công việc quản lí của giáo viên, làm cho tập thể tự vận hành hiệu quả",
+    "Để củng cố và phát triển tập thể, làm cho tập thể thật sự trở thành phương tiện giáo dục có hiệu quả"
+   ],
+   "dung": 3,
+   "giaiThich": "Việc hình thành dư luận tập thể lành mạnh, tiến bộ là điều kiện quan trọng để củng cố và phát triển tập thể, làm cho tập thể thật sự trở thành phương tiện giáo dục có hiệu quả."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Diễn đàn tập thể nào được tài liệu nêu để học sinh thể hiện quan điểm, bàn bạc, tranh luận?",
+   "pa": [
+    "Sổ liên lạc, học bạ, sổ đầu bài",
+    "Báo tường, tập san, bảng thông tin",
+    "Sổ công tác, nhật kí lớp, sổ theo dõi",
+    "Phiếu hỏi, phiếu khảo sát, phiếu đánh giá"
+   ],
+   "dung": 1,
+   "giaiThich": "Các hoạt động hội nghị, hội thảo, họp lớp, các diễn đàn tập thể (báo tường, tập san, bảng thông tin...) tạo cơ hội cho học sinh thể hiện quan điểm, bàn bạc, tranh luận, hình thành luồng tư tưởng tích cực, lành mạnh và thống nhất."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Qua phong trào thi đua, giáo viên chủ nhiệm có thể làm gì để hình thành dư luận lành mạnh?",
+   "pa": [
+    "Định hướng suy nghĩ, cách đánh giá cho học sinh bằng các tiêu chí thi đua, khen thưởng, trách phạt; thường xuyên phát hiện, nhắc nhở, khắc phục thói quen xấu",
+    "Tạo áp lực cạnh tranh giữa các học sinh bằng các tiêu chí xếp loại; thường xuyên xử lí kỉ luật học sinh vi phạm",
+    "Định hướng suy nghĩ cho học sinh bằng các bài giảng đạo đức; thường xuyên tổ chức các cuộc thi giữa các nhóm",
+    "Định hướng cách đánh giá cho cán bộ lớp bằng các tiêu chí thi đua; thường xuyên báo cáo vi phạm với nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Qua phong trào thi đua: định hướng suy nghĩ, cách đánh giá cho học sinh bằng các tiêu chí thi đua, khen thưởng, trách phạt...; thường xuyên phát hiện, nhắc nhở, hạn chế, khắc phục thói quen xấu."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao cán bộ lớp và các phần tử tích cực là nguồn tạo ra, định hướng dư luận?",
+   "pa": [
+    "Vì họ là người đại diện giáo viên chủ nhiệm, có quyền xử lí các thành viên vi phạm kỉ luật trong lớp",
+    "Vì họ có kết quả học tập tốt nhất, được các thành viên khác noi theo và thực hiện yêu cầu",
+    "Vì thái độ, cách đánh giá của họ, dựa vào vị trí, mức độ ảnh hưởng, khả năng vận động, có thể ảnh hưởng đến các thành viên khác",
+    "Vì họ do tập thể bầu chọn, có chức năng tổ chức và lãnh đạo mọi hoạt động của tập thể"
+   ],
+   "dung": 2,
+   "giaiThich": "Qua vai trò của cán bộ lớp và các phần tử tích cực: dựa vào vị trí trong tập thể, mức độ ảnh hưởng, khả năng vận động mà thái độ, cách đánh giá của họ có thể ảnh hưởng đến các thành viên khác; vì vậy đây là nguồn tạo ra, định hướng dư luận."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nhà trường định hướng dư luận tập thể bằng cách nào?",
+   "pa": [
+    "Chủ trương, kế hoạch giáo dục, nội quy, quyết định xử phạt, khen thưởng, cách thức tổ chức thi đua giữa các lớp",
+    "Chủ trương, phương hướng công tác, quyết định xử phạt, khen thưởng, cách xử lí, cách thức phối hợp với gia đình",
+    "Phương hướng công tác, quy chế chuyên môn, quyết định xử phạt, khen thưởng, cách thức tổ chức hoạt động dạy học",
+    "Chủ trương, phương hướng công tác, quyết định xử phạt, khen thưởng, cách xử lí, cách thức tổ chức hoạt động dạy học và giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhà trường định hướng dư luận tập thể bằng các chủ trương, phương hướng công tác, các quyết định xử phạt, khen thưởng, cách xử lí, cách thức tổ chức hoạt động dạy học và giáo dục trong nhà trường."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Tình huống",
+   "hoi": "Lớp 10A có ba nhóm: nhóm nòng cốt hưởng ứng yêu cầu của giáo viên, nhóm thụ động và nhóm chậm tiến; tổ chức, kỉ luật chung còn yếu. Tập thể đang ở giai đoạn nào?",
+   "pa": [
+    "Giai đoạn tập thể hình thành",
+    "Giai đoạn tập thể phát triển",
+    "Giai đoạn tập thể phát triển vững mạnh",
+    "Giai đoạn tập thể ổn định"
+   ],
+   "dung": 1,
+   "giaiThich": "Phân hoá thành ba nhóm, đã có hoạt động chung nhưng tổ chức, kỉ luật còn yếu là đặc trưng của giai đoạn tập thể phát triển."
+  }
+ ]
+}

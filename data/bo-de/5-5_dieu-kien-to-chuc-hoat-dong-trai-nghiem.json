@@ -1,0 +1,176 @@
+{
+ "id": "5-5_dieu-kien-to-chuc-hoat-dong-trai-nghiem",
+ "ten": "Điều kiện tổ chức hoạt động trải nghiệm ở trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Điều kiện tổ chức hoạt động trải nghiệm ở trường phổ thông gồm mấy điều kiện?",
+   "pa": [
+    "Bốn điều kiện",
+    "Hai điều kiện",
+    "Ba điều kiện",
+    "Năm điều kiện"
+   ],
+   "dung": 2,
+   "giaiThich": "Ba điều kiện: 5.5.1 năng lực của đội ngũ cán bộ quản lí và giáo viên; 5.5.2 cơ sở vật chất, thiết bị, phương tiện giáo dục; 5.5.3 sự đồng thuận từ các lực lượng xã hội."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điều kiện hàng đầu để tổ chức hoạt động trải nghiệm hiệu quả là gì?",
+   "pa": [
+    "Cơ sở vật chất, thiết bị, phương tiện giáo dục của nhà trường",
+    "Nguồn lực tài chính của nhà trường và địa phương",
+    "Sự đồng thuận của các lực lượng xã hội",
+    "Năng lực quản lí và tổ chức hoạt động trải nghiệm của cán bộ quản lí và giáo viên"
+   ],
+   "dung": 3,
+   "giaiThich": "Năng lực quản lí và tổ chức hoạt động trải nghiệm ở trường phổ thông của cán bộ quản lí và giáo viên là điều kiện hàng đầu để tổ chức hoạt động trải nghiệm hiệu quả."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động bồi dưỡng, tập huấn cán bộ quản lí, giáo viên về tổ chức hoạt động trải nghiệm cần được tiến hành như thế nào?",
+   "pa": [
+    "Định kì mỗi năm một lần trước khi bắt đầu năm học mới",
+    "Một lần duy nhất trước khi triển khai chương trình mới",
+    "Khi nhà trường có kinh phí và có yêu cầu của cơ quan quản lí",
+    "Thường xuyên trong tiến trình thực hiện chương trình Hoạt động trải nghiệm"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động bồi dưỡng, tập huấn cán bộ quản lí, giáo viên về tổ chức hoạt động trải nghiệm cần được tiến hành thường xuyên trong tiến trình thực hiện chương trình Hoạt động trải nghiệm."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Với vai trò lãnh đạo, quản lí hoạt động trải nghiệm, hiệu trưởng thực hiện điều gì?",
+   "pa": [
+    "Trực tiếp thiết kế và tổ chức các chủ đề hoạt động trải nghiệm cho từng lớp học",
+    "Trực tiếp đánh giá kết quả hoạt động trải nghiệm của từng học sinh trong trường",
+    "Xây dựng kế hoạch hoạt động trải nghiệm cấp trường, kế hoạch phát triển năng lực của giáo viên một cách hợp lí",
+    "Xây dựng chương trình Hoạt động trải nghiệm riêng cho nhà trường theo điều kiện địa phương"
+   ],
+   "dung": 2,
+   "giaiThich": "Hiệu trưởng không chỉ đáp ứng yêu cầu về phẩm chất, năng lực của người cán bộ quản lí giáo dục mà còn thực hiện xây dựng kế hoạch hoạt động trải nghiệm cấp trường, kế hoạch phát triển năng lực của giáo viên một cách hợp lí, bảo đảm thực hiện thành công chương trình Hoạt động trải nghiệm."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Yếu tố nào quyết định sự thành bại của kết quả thực hiện kế hoạch giáo dục hoạt động trải nghiệm?",
+   "pa": [
+    "Số lượng và chất lượng thiết bị của nhà trường",
+    "Năng lực và cả tâm lí sẵn sàng của giáo viên",
+    "Năng lực quản lí và tâm lí sẵn sàng của hiệu trưởng",
+    "Sự hỗ trợ và đồng thuận của cha mẹ học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Năng lực và cả tâm lí sẵn sàng của giáo viên quyết định sự thành bại của kết quả thực hiện kế hoạch giáo dục hoạt động trải nghiệm."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đội ngũ giáo viên là lực lượng tham gia những hoạt động nào đối với kế hoạch giáo dục hoạt động trải nghiệm?",
+   "pa": [
+    "Xây dựng kế hoạch, trực tiếp tổ chức thực hiện kế hoạch, và làm công tác truyền thông cho việc thực hiện kế hoạch",
+    "Xây dựng chương trình, trực tiếp đánh giá kết quả, và làm công tác bồi dưỡng cho cán bộ quản lí",
+    "Xây dựng kế hoạch, giám sát việc thực hiện, và làm công tác huy động kinh phí cho nhà trường",
+    "Xây dựng kế hoạch, trực tiếp tổ chức thực hiện, và làm công tác quản lí hành chính của lớp"
+   ],
+   "dung": 0,
+   "giaiThich": "Đội ngũ giáo viên là lực lượng tham gia xây dựng kế hoạch, trực tiếp tổ chức thực hiện kế hoạch giáo dục hoạt động trải nghiệm của nhà trường và tổ chuyên môn; đồng thời là lực lượng quan trọng làm công tác truyền thông cho việc thực hiện kế hoạch."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Để tạo động lực cho đội ngũ giáo viên, hiệu trưởng cần làm gì?",
+   "pa": [
+    "Tăng cường kiểm tra, giám sát hoạt động của giáo viên và tăng trách nhiệm cá nhân",
+    "Tổ chức thi đua, khen thưởng giữa các giáo viên và tăng quyền lợi vật chất",
+    "Chuẩn hoá quy trình tổ chức hoạt động và hạn chế sự chủ động của giáo viên",
+    "Tổ chức bộ máy nhà trường phù hợp với yêu cầu đổi mới, tăng cường tự chủ nhà trường và tăng trách nhiệm giải trình"
+   ],
+   "dung": 3,
+   "giaiThich": "Để tạo động lực cho đội ngũ giáo viên, hiệu trưởng cần tổ chức bộ máy nhà trường phổ thông phù hợp với yêu cầu đổi mới chương trình Hoạt động trải nghiệm, tăng cường tự chủ nhà trường và tăng trách nhiệm giải trình; giáo viên cần được phát huy tối đa vai trò chủ động, sáng tạo."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Về cơ sở vật chất, các trường phổ thông cần đảm bảo tỉ lệ phòng học như thế nào?",
+   "pa": [
+    "2 lớp/phòng học, có đủ phòng chức năng, thư viện, sân bãi tập và thiết bị tối thiểu",
+    "1 phòng học/lớp, có đủ phòng chức năng, thư viện, sân bãi tập, thiết bị, phương tiện giáo dục tối thiểu cho lớp học",
+    "1 phòng học/lớp, có phòng chức năng và thư viện theo nhu cầu của từng khối lớp",
+    "1 phòng học/khối, có đủ phòng chức năng, thư viện, sân bãi tập, thiết bị tối thiểu cho từng khối"
+   ],
+   "dung": 1,
+   "giaiThich": "Các trường phổ thông phải có đủ phòng học để bảo đảm sĩ số lớp học theo quy định của Bộ Giáo dục và Đào tạo; cần đảm bảo tỉ lệ 1 phòng học/lớp, có đủ phòng chức năng, thư viện, sân bãi tập, thiết bị, phương tiện giáo dục tối thiểu cho lớp học."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Các trường phổ thông cần được trang bị phương tiện hiện đại nào để đổi mới tổ chức hoạt động trải nghiệm?",
+   "pa": [
+    "Máy chiếu, bảng thông minh",
+    "Máy ảnh, thiết bị âm thanh",
+    "Máy tính, Internet",
+    "Phòng thí nghiệm, thiết bị thực hành"
+   ],
+   "dung": 2,
+   "giaiThich": "Các trường phổ thông cần được trang bị các phương tiện hiện đại như máy tính, Internet để giáo viên và học sinh đổi mới tổ chức hoạt động trải nghiệm."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi thiết kế hoạt động trải nghiệm, cần phân tích điều gì để phù hợp thực tế và có tính khả thi?",
+   "pa": [
+    "Tình hình nguồn lực của nhà trường và địa phương",
+    "Năng lực và kinh nghiệm của đội ngũ giáo viên",
+    "Nhu cầu và nguyện vọng của học sinh và cha mẹ học sinh",
+    "Mục tiêu và yêu cầu cần đạt của chương trình các môn học"
+   ],
+   "dung": 0,
+   "giaiThich": "Nguồn lực tài chính và cơ sở vật chất là điều kiện quan trọng cơ bản để triển khai kế hoạch giáo dục hoạt động trải nghiệm; cần phân tích tình hình nguồn lực của nhà trường, địa phương để thiết kế hoạt động trải nghiệm phù hợp thực tế và có tính khả thi."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nhà trường tham mưu với đối tượng nào để tìm kiếm sự đầu tư, hỗ trợ thực hiện kế hoạch giáo dục hoạt động trải nghiệm?",
+   "pa": [
+    "Cơ quan quản lí giáo dục cấp trên, đồng thời phối hợp với các doanh nghiệp tại địa phương",
+    "Lãnh đạo nhà trường, chính quyền địa phương, đồng thời phối hợp các lực lượng giáo dục",
+    "Ban đại diện cha mẹ học sinh, đồng thời phối hợp với các tổ chức xã hội",
+    "Bộ Giáo dục và Đào tạo, đồng thời phối hợp với các nhà tài trợ trong và ngoài nước"
+   ],
+   "dung": 1,
+   "giaiThich": "Cần phối hợp các lực lượng giáo dục và tham mưu đối với lãnh đạo nhà trường, chính quyền địa phương để tìm kiếm sự đầu tư, hỗ trợ thực hiện các loại kế hoạch giáo dục hoạt động trải nghiệm của nhà trường."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Để thực hiện thành công chương trình Hoạt động trải nghiệm, nhà trường cần phối hợp tốt với những lực lượng nào?",
+   "pa": [
+    "Gia đình và nhà quản lí giáo dục các cấp",
+    "Giáo viên bộ môn và tổ chức Đoàn, Đội",
+    "Gia đình và xã hội",
+    "Chính quyền địa phương và doanh nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Để thực hiện thành công chương trình Hoạt động trải nghiệm, nhà trường cần phối hợp tốt với gia đình và xã hội; cha mẹ học sinh được hướng dẫn phối hợp và tham gia, hỗ trợ thực hiện hoạt động trải nghiệm theo yêu cầu của lớp học, cấp học."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong phối hợp giáo dục nhà trường và giáo dục xã hội, nhà trường chủ động làm gì?",
+   "pa": [
+    "Tổ chức, hướng dẫn cha mẹ học sinh tham gia các hoạt động của nhà trường và giám sát việc học tập của học sinh",
+    "Tổ chức, hướng dẫn học sinh tham gia các hoạt động thi đua, khen thưởng của địa phương",
+    "Tổ chức các hoạt động Đoàn, Đội, Hội cho cán bộ lớp và giáo viên chủ nhiệm trong nhà trường",
+    "Tổ chức, hướng dẫn học sinh tham gia các hoạt động Đoàn, Đội, Hội, hoạt động xã hội, góp phần thực hiện các nhiệm vụ phát triển kinh tế – xã hội của địa phương"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhà trường chủ động tổ chức, hướng dẫn học sinh tham gia các hoạt động Đoàn, Đội, Hội, hoạt động xã hội, tích cực góp phần thực hiện các nhiệm vụ phát triển kinh tế – xã hội của địa phương, qua đó thực hiện giáo dục học sinh trong thực tiễn đời sống."
+  }
+ ]
+}

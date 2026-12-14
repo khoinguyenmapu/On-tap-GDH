@@ -1,0 +1,33 @@
+{
+ "id": "5-6-5_thiet-ke-tien-trinh-to-chuc",
+ "ten": "Thiết kế tiến trình tổ chức chủ đề hoạt động trải nghiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.6.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động đầu tiên trong tiến trình tổ chức chủ đề hoạt động trải nghiệm là hoạt động nào?",
+   "pa": [
+    "Hoạt động luyện tập",
+    "Hoạt động vận dụng",
+    "Hoạt động khởi động",
+    "Hoạt động khám phá"
+   ],
+   "dung": 2,
+   "giaiThich": "Tiến trình tổ chức chủ đề bắt đầu bằng hoạt động khởi động, nhằm xác định mức độ kinh nghiệm hiện có của học sinh liên quan đến vấn đề và tạo bầu không khí vui vẻ, thoải mái, gần gũi."
+  },
+  {
+   "muc": "5.6.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động khởi động nhằm mục đích nào sau đây?",
+   "pa": [
+    "Xác định mức độ kinh nghiệm hiện có của học sinh liên quan đến vấn đề và tạo bầu không khí vui vẻ, thoải mái, gần gũi",
+    "Xác định mức độ đạt được yêu cầu cần đạt của học sinh sau chủ đề và tạo bầu không khí nghiêm túc, trang trọng",
+    "Giúp học sinh vận dụng kiến thức, kĩ năng mới vào tình huống thực tiễn và tạo bầu không khí sôi nổi, cạnh tranh",
+    "Hình thành kiến thức, kĩ năng mới cho học sinh về vấn đề của chủ đề và tạo bầu không khí học tập tích cực"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động khởi động xác định mức độ kinh nghiệm hiện có của học sinh liên quan đến vấn đề, đồng thời tạo bầu không khí vui vẻ, thoải mái, gần gũi để học sinh sẵn sàng tham gia chủ đề."
+  }
+ ]
+}

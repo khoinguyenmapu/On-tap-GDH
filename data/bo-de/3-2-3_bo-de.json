@@ -1,0 +1,826 @@
+{
+ "id": "3-2-3_bo-de",
+ "ten": "Hình thức, phương pháp giáo dục trong nhà trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Cách thức hoạt động phối hợp thống nhất giữa nhà giáo dục và người được giáo dục nhằm thực hiện tốt nhiệm vụ giáo dục là gì?",
+   "pa": [
+    "Mục đích giáo dục",
+    "Nội dung giáo dục",
+    "Phương pháp giáo dục",
+    "Kết quả giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Theo tài liệu, phương pháp giáo dục là cách thức hoạt động phối hợp thống nhất của nhà giáo dục và người được giáo dục."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức, phương pháp giáo dục học sinh hiểu theo nghĩa chung nhất là gì?",
+   "pa": [
+    "Con đường, cách thức, phương tiện truyền thụ tri thức nhằm thực hiện nhiệm vụ, mục tiêu dạy học",
+    "Con đường, cách thức, phương tiện tổ chức hoạt động dạy học và giáo dục nhằm thực hiện nhiệm vụ, mục tiêu giáo dục",
+    "Con đường, nội dung, phương tiện tổ chức hoạt động giáo dục nhằm thực hiện nhiệm vụ, mục tiêu xã hội",
+    "Cách thức, quy trình, phương tiện tổ chức hoạt động đánh giá nhằm thực hiện nhiệm vụ, mục tiêu giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Hiểu theo nghĩa chung nhất, hình thức, phương pháp giáo dục học sinh là con đường, cách thức, phương tiện tổ chức hoạt động dạy học và giáo dục cho học sinh nhằm thực hiện nhiệm vụ và mục tiêu giáo dục đã xác định."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức tổ chức giáo dục được hiểu là gì?",
+   "pa": [
+    "Cách tổ chức, sắp xếp hoạt động giáo dục theo một trật tự và chế độ nhất định",
+    "Cách thức hoạt động phối hợp thống nhất của nhà giáo dục và người được giáo dục",
+    "Cách chọn lọc, gia công nội dung giáo dục theo một mục tiêu và chương trình nhất định",
+    "Cách thiết kế, sắp xếp mục tiêu giáo dục theo một trật tự và kế hoạch nhất định"
+   ],
+   "dung": 0,
+   "giaiThich": "Hình thức tổ chức giáo dục là cách tổ chức, sắp xếp hoạt động giáo dục theo một trật tự và chế độ nhất định nhằm thực hiện tốt các nhiệm vụ giáo dục. Phương án thứ nhất là định nghĩa phương pháp giáo dục."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hình thức tổ chức giáo dục ở trường phổ thông tuỳ thuộc vào những yếu tố nào?",
+   "pa": [
+    "Quan hệ, nội dung, phương pháp, địa điểm, thời gian, không gian, quy mô tổ chức, vị trí địa lí",
+    "Quan hệ, phương thức tổ chức, điều khiển, mục tiêu, thời gian, không gian, quy mô tổ chức",
+    "Quan hệ, phương thức tổ chức, điều khiển, địa điểm, thời gian, không gian, quy mô tổ chức, vị trí địa lí",
+    "Quan hệ, phương thức tổ chức, điều khiển, địa điểm, thời gian, kinh phí, quy mô tổ chức, chương trình"
+   ],
+   "dung": 2,
+   "giaiThich": "Hình thức giáo dục tuỳ thuộc vào những mối quan hệ, phương thức tổ chức, điều khiển của nhà giáo dục và người được giáo dục, địa điểm, thời gian, không gian, quy mô tổ chức, vị trí địa lí..."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức tổ chức giáo dục nào KHÔNG được nêu là phổ biến ở trường phổ thông?",
+   "pa": [
+    "Tổ chức bài học, chủ đề giáo dục trên lớp",
+    "Tổ chức hướng dẫn học sinh tự học, tự rèn luyện, nghiên cứu khoa học",
+    "Giáo dục trực tuyến hoặc kết hợp trực tiếp và trực tuyến",
+    "Tổ chức thi đua, khen thưởng"
+   ],
+   "dung": 3,
+   "giaiThich": "Các hình thức phổ biến: tổ chức bài học, chủ đề trên lớp; hoạt động thực hành, thực tế, trải nghiệm; hướng dẫn học sinh tự học, tự rèn luyện, nghiên cứu khoa học, tìm tòi, khám phá; giáo dục trực tuyến hoặc kết hợp. Thi đua, khen thưởng là phương pháp, không phải hình thức."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Yêu cầu chung khi học sinh làm việc độc lập, theo nhóm hay theo lớp, khối lớp là gì?",
+   "pa": [
+    "Ưu tiên hình thức làm việc theo nhóm để tạo điều kiện, cơ hội tối đa cho học sinh hợp tác với nhau",
+    "Kết hợp đa dạng các hình thức tổ chức để tạo điều kiện, cơ hội tối đa cho học sinh thực hiện nhiệm vụ học tập và trải nghiệm thực tế",
+    "Lựa chọn một hình thức phù hợp nhất để tạo điều kiện, cơ hội tối đa cho học sinh thực hiện nhiệm vụ",
+    "Kết hợp đa dạng các hình thức để tạo điều kiện, cơ hội tối đa cho giáo viên kiểm tra, đánh giá học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Yêu cầu chung là kết hợp đa dạng các hình thức tổ chức giáo dục nhằm tạo điều kiện và cơ hội tối đa cho học sinh thực hiện nhiệm vụ học tập và trải nghiệm thực tế."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp giáo dục được tài liệu hiểu là gì?",
+   "pa": [
+    "Cách thức hoạt động độc lập của người được giáo dục dưới sự hướng dẫn của nhà giáo dục",
+    "Cách tổ chức, sắp xếp hoạt động giáo dục theo một trật tự và chế độ nhất định",
+    "Cách thức hoạt động phối hợp thống nhất của nhà giáo dục và người được giáo dục dưới vai trò chủ đạo của nhà giáo dục",
+    "Cách thức truyền đạt tri thức của nhà giáo dục dưới vai trò chủ đạo của chương trình"
+   ],
+   "dung": 2,
+   "giaiThich": "Phương pháp giáo dục là cách thức hoạt động phối hợp thống nhất của nhà giáo dục và người được giáo dục, tiến hành dưới vai trò chủ đạo của nhà giáo dục nhằm thực hiện tốt nhiệm vụ giáo dục, phù hợp với mục tiêu giáo dục."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Chương trình giáo dục phổ thông 2018 định hướng phương pháp giáo dục như thế nào?",
+   "pa": [
+    "Áp dụng các phương pháp truyền thụ kiến thức hệ thống, giáo viên giữ vai trò truyền đạt, tạo môi trường kỉ luật",
+    "Áp dụng các phương pháp tích cực hoá hoạt động của giáo viên, học sinh tiếp nhận và thực hiện yêu cầu",
+    "Áp dụng các phương pháp đánh giá thường xuyên, giáo viên kiểm tra, hướng dẫn học sinh hoàn thành nhiệm vụ",
+    "Áp dụng các phương pháp tích cực hoá hoạt động của học sinh, giáo viên tổ chức, hướng dẫn hoạt động, tạo môi trường thân thiện và tình huống có vấn đề"
+   ],
+   "dung": 3,
+   "giaiThich": "Chương trình 2018 định hướng áp dụng các phương pháp tích cực hoá hoạt động của học sinh, giáo viên đóng vai trò tổ chức, hướng dẫn hoạt động, tạo môi trường học tập thân thiện và những tình huống có vấn đề."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Các hoạt động học tập của học sinh theo Chương trình 2018 bao gồm những hoạt động nào?",
+   "pa": [
+    "Hoạt động khám phá vấn đề, hoạt động luyện tập và hoạt động thực hành",
+    "Hoạt động khám phá vấn đề, hoạt động hợp tác và hoạt động thực hành",
+    "Hoạt động tìm hiểu vấn đề, hoạt động luyện tập và hoạt động trải nghiệm",
+    "Hoạt động khám phá vấn đề, hoạt động luyện tập và hoạt động đánh giá"
+   ],
+   "dung": 0,
+   "giaiThich": "Các hoạt động học tập gồm hoạt động khám phá vấn đề, hoạt động luyện tập và hoạt động thực hành (ứng dụng những điều đã học để phát hiện và giải quyết vấn đề có thực trong đời sống)."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp giáo dục thường sử dụng trong giáo dục học sinh phổ thông được phân thành mấy nhóm?",
+   "pa": [
+    "Hai nhóm",
+    "Bốn nhóm",
+    "Ba nhóm",
+    "Năm nhóm"
+   ],
+   "dung": 2,
+   "giaiThich": "Ba nhóm: sử dụng ngôn ngữ; khám phá, thực hành, trải nghiệm; kích thích và điều chỉnh hoạt động của học sinh."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhóm phương pháp sử dụng ngôn ngữ là gì?",
+   "pa": [
+    "Cách thức tổ chức cho học sinh tham gia hoạt động đa dạng để vận dụng tri thức vào thực tiễn",
+    "Cách thức chuyển giao và tiếp nhận thông tin, kiến thức có hệ thống bằng ngôn ngữ trong những khoảng thời gian nhất định",
+    "Cách thức kích thích, khích lệ hoạt động phù hợp và điều chỉnh hành vi sai lệch của học sinh",
+    "Cách thức tổ chức cho học sinh hợp tác trong nhóm để cùng trao đổi và giải quyết vấn đề"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhóm phương pháp sử dụng ngôn ngữ là cách thức chuyển giao và tiếp nhận thông tin, kiến thức có hệ thống bằng ngôn ngữ trong những khoảng thời gian nhất định."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục đích cơ bản của nhóm phương pháp sử dụng ngôn ngữ là gì?",
+   "pa": [
+    "Tác động trực tiếp đến nhận thức và tình cảm học sinh qua phân tích, so sánh, dẫn chứng, kết luận",
+    "Tác động trực tiếp đến hành vi và thói quen học sinh qua luyện tập, thực hành, trải nghiệm",
+    "Tác động gián tiếp đến nhận thức và tình cảm học sinh qua thi đua, khen thưởng, trách phạt",
+    "Tác động trực tiếp đến nhận thức và hành vi học sinh qua hợp tác nhóm, tổ chức dự án"
+   ],
+   "dung": 0,
+   "giaiThich": "Mục đích cơ bản là tác động trực tiếp đến nhận thức và tình cảm học sinh thông qua việc phân tích, so sánh, dẫn chứng, kết luận một vấn đề khoa học hay chuẩn mực giáo dục."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vấn đề cơ bản của nhóm phương pháp sử dụng ngôn ngữ là làm cho học sinh chuyển biến theo trình tự nào?",
+   "pa": [
+    "Từ chưa biết đến biết, từ biết đến vận dụng, từ vận dụng đến tin và có tình cảm, thái độ tích cực",
+    "Từ biết đến hiểu, từ hiểu đến tin, từ tin đến hành động mà chưa cần tình cảm, thái độ tích cực",
+    "Từ chưa biết đến hiểu, từ hiểu đến biết, từ biết đến tin và có tình cảm, thái độ tích cực",
+    "Từ chưa biết đến biết, từ biết đến hiểu, từ hiểu đến tin và có tình cảm, thái độ tích cực để vận dụng, hành động đúng"
+   ],
+   "dung": 3,
+   "giaiThich": "Làm cho học sinh chuyển biến về nhận thức, tình cảm từ chưa biết đến biết, từ biết đến hiểu, từ hiểu đến tin và có tình cảm, thái độ tích cực để vận dụng và hành động đúng."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhóm phương pháp sử dụng ngôn ngữ gồm những phương pháp cụ thể nào?",
+   "pa": [
+    "Thuyết trình – giảng giải; đàm thoại",
+    "Thuyết trình – giảng giải; giải quyết vấn đề",
+    "Đàm thoại; hợp tác trong nhóm",
+    "Thuyết trình – giảng giải; thực hành"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhóm sử dụng ngôn ngữ gồm hai phương pháp cụ thể: thuyết trình – giảng giải và đàm thoại."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi sử dụng nhóm phương pháp sử dụng ngôn ngữ, nhà giáo dục cần kết hợp ngôn ngữ với điều gì?",
+   "pa": [
+    "Các hoạt động thực hành, trải nghiệm trong tiến trình sử dụng phương pháp giáo dục",
+    "Các hình thức khen thưởng, trách phạt trong tiến trình sử dụng phương pháp giáo dục",
+    "Các thiết bị công nghệ thông tin trong tiến trình đánh giá kết quả giáo dục",
+    "Các phương tiện phi ngôn ngữ trong tiến trình sử dụng phương pháp giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Một lưu ý là kết hợp ngôn ngữ và các phương tiện phi ngôn ngữ trong tiến trình sử dụng phương pháp giáo dục."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Thuyết trình – giảng giải là cách thức nhà giáo dục làm gì?",
+   "pa": [
+    "Dùng câu hỏi để gợi mở, dẫn dắt học sinh tự tìm ra nội dung tri thức khoa học, giá trị, chuẩn mực xã hội",
+    "Dùng lời nói để trình bày, giải thích, chứng minh nội dung tri thức khoa học, giá trị, chuẩn mực xã hội",
+    "Dùng tình huống để đặt vấn đề, tổ chức học sinh tự tìm tòi nội dung tri thức khoa học, giá trị, chuẩn mực",
+    "Dùng nhiệm vụ để tổ chức học sinh thực hành, vận dụng nội dung tri thức khoa học, giá trị, chuẩn mực xã hội"
+   ],
+   "dung": 1,
+   "giaiThich": "Thuyết trình – giảng giải là cách thức nhà giáo dục dùng lời nói để trình bày, giải thích, chứng minh nội dung tri thức khoa học, giá trị, chuẩn mực xã hội, giúp học sinh nhận thức đúng về nội dung, ý nghĩa, cách thức vận dụng."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Yêu cầu cơ bản của phương pháp thuyết trình – giảng giải KHÔNG bao gồm điều nào?",
+   "pa": [
+    "Chuẩn bị nội dung khoa học, chính xác, cơ bản, thiết thực",
+    "Sử dụng ngôn ngữ nói rõ ràng, khúc chiết, sinh động",
+    "Để học sinh tự lực tìm tòi, khám phá cách giải quyết vấn đề",
+    "Minh hoạ bằng tranh ảnh, ví dụ thực tế, gương điển hình gần gũi"
+   ],
+   "dung": 2,
+   "giaiThich": "Thuyết trình – giảng giải yêu cầu nội dung khoa học, chính xác, cơ bản, thiết thực; ngôn ngữ rõ ràng, khúc chiết, sinh động; trình bày theo logic khoa học; minh hoạ bằng tranh ảnh, ví dụ, gương điển hình; thu hút học sinh tham gia. \"Tự lực tìm tòi, khám phá\" là đặc điểm phương pháp giải quyết vấn đề."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Đàm thoại là phương pháp như thế nào?",
+   "pa": [
+    "Trao đổi giữa giáo viên – nhà giáo dục và cha mẹ học sinh về các vấn đề học tập, giáo dục của học sinh",
+    "Trao đổi giữa giáo viên – nhà giáo dục và học sinh, hoặc giữa học sinh với nhau về các vấn đề, chủ đề học tập, giáo dục",
+    "Trình bày của giáo viên – nhà giáo dục để học sinh nghe, ghi nhớ các vấn đề, chủ đề học tập, giáo dục",
+    "Thảo luận giữa các nhóm học sinh để giải quyết nhiệm vụ do giáo viên – nhà giáo dục giao"
+   ],
+   "dung": 1,
+   "giaiThich": "Đàm thoại là phương pháp trao đổi giữa giáo viên – nhà giáo dục và học sinh, hoặc giữa học sinh với nhau về các vấn đề, chủ đề học tập, giáo dục, có tác dụng hình thành, củng cố nhận thức, tình cảm và niềm tin."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nội dung của đàm thoại như thế nào thì càng có hiệu quả?",
+   "pa": [
+    "Càng gần với chương trình môn học của học sinh",
+    "Càng phù hợp với kế hoạch của nhà giáo dục",
+    "Càng gần với kinh nghiệm sống của học sinh",
+    "Càng liên quan đến thời sự xã hội của học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Nội dung của đàm thoại càng gần với kinh nghiệm sống của học sinh thì càng có hiệu quả."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vấn đề cơ bản trong đàm thoại là tạo không khí như thế nào giữa nhà giáo dục và người được giáo dục?",
+   "pa": [
+    "Thân mật, gần gũi, tự nhiên để người được giáo dục chủ động, mạnh dạn bày tỏ quan điểm",
+    "Nghiêm túc, chuẩn mực, trang trọng để người được giáo dục tập trung, trả lời đúng yêu cầu",
+    "Thân mật, gần gũi, tự nhiên để nhà giáo dục chủ động dẫn dắt, trình bày quan điểm",
+    "Sôi nổi, thi đua, cạnh tranh để người được giáo dục hào hứng, mạnh dạn phát biểu"
+   ],
+   "dung": 0,
+   "giaiThich": "Dù đàm thoại ở hình thức nào thì vấn đề cơ bản là tạo không khí thân mật, gần gũi, tự nhiên để người được giáo dục chủ động, mạnh dạn bày tỏ quan điểm; từ đó nhà giáo dục nắm được nhận thức, tư duy, tình cảm, thái độ mà uốn nắn, điều chỉnh kịp thời."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đối với đàm thoại có chuẩn bị trước, nhà giáo dục cần làm gì?",
+   "pa": [
+    "Xây dựng hệ thống bài tập đúng hướng, có ý nghĩa; chuẩn bị kế hoạch, cách thức, kinh phí; tổ chức và tổng kết",
+    "Xây dựng hệ thống câu hỏi đúng hướng, có ý nghĩa, cùng mức độ nhận thức; chuẩn bị kế hoạch; tổ chức và tổng kết",
+    "Xây dựng hệ thống câu hỏi mở, tự nhiên, linh hoạt; chuẩn bị tâm thế, phân công cụ thể; tổ chức và đánh giá",
+    "Xây dựng hệ thống câu hỏi đúng hướng, có ý nghĩa, phù hợp các mức độ nhận thức; chuẩn bị kế hoạch, cách thức, phân công; tổ chức và tổng kết"
+   ],
+   "dung": 3,
+   "giaiThich": "Với đàm thoại có chuẩn bị trước cần xây dựng hệ thống câu hỏi đúng hướng, có ý nghĩa, phù hợp với các mức độ nhận thức khác nhau của đối tượng; chuẩn bị chu đáo kế hoạch, nội dung, cách thức tiến hành, phân công cụ thể; tổ chức đàm thoại và tổng kết, đánh giá."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đối với đàm thoại riêng với học sinh đặc biệt, học sinh có vấn đề, nhà giáo dục cần tuyệt đối tránh điều gì?",
+   "pa": [
+    "Sự xúc phạm, thô bạo, cứng nhắc",
+    "Sự thân mật, tế nhị, thận trọng",
+    "Sự thương yêu, tin tưởng, tôn trọng",
+    "Sự đánh giá có lí, có tình"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhà giáo dục phải giao tiếp khéo léo, tế nhị, thận trọng, thương yêu, tin tưởng, tôn trọng nhân cách học sinh, tuyệt đối tránh sự xúc phạm, thô bạo, cứng nhắc."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong quá trình đàm thoại, nhà giáo dục đóng vai trò gì?",
+   "pa": [
+    "Người điều hành, đứng ngoài cuộc, để học sinh tự đánh giá, tự rút ra kết luận",
+    "Người trực tiếp trình bày, phân tích tình huống, rồi để học sinh ghi nhớ kết luận",
+    "Cố vấn, trọng tài khoa học định hướng cho học sinh, có đánh giá, tổng kết, kết luận cuối cùng",
+    "Người quan sát, ghi nhận ý kiến học sinh, rồi chuyển cho gia đình xử lí tiếp"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhà giáo dục là cố vấn, trọng tài khoa học định hướng cho học sinh suy nghĩ, phân tích, đánh giá tình huống; phải đánh giá, tổng kết, rút ra kết luận cuối cùng, khắc sâu vấn đề để học sinh hiểu và tin hơn."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhóm phương pháp khám phá, thực hành, trải nghiệm gồm những phương pháp cụ thể nào?",
+   "pa": [
+    "Giải quyết vấn đề; thực hành; thi đua; tổ chức dự án",
+    "Giải quyết vấn đề; đàm thoại; hợp tác trong nhóm; tổ chức dự án",
+    "Thuyết trình; thực hành; hợp tác trong nhóm; tổ chức dự án",
+    "Giải quyết vấn đề; thực hành; hợp tác trong nhóm; tổ chức dự án"
+   ],
+   "dung": 3,
+   "giaiThich": "Gồm bốn phương pháp: giải quyết vấn đề; thực hành; hợp tác trong nhóm; tổ chức dự án. Thi đua thuộc nhóm kích thích, điều chỉnh; đàm thoại, thuyết trình thuộc nhóm sử dụng ngôn ngữ."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nhóm phương pháp khám phá, thực hành, trải nghiệm giúp học sinh làm gì?",
+   "pa": [
+    "Tiếp nhận hệ thống tri thức, giá trị, chuẩn mực có hệ thống; chuyển biến nhận thức, tình cảm",
+    "Vận dụng tri thức, giá trị, chuẩn mực đã lĩnh hội vào thực hành, hoạt động thực tiễn; rèn luyện kĩ năng, phát triển năng lực giải quyết vấn đề",
+    "Được kích thích, khích lệ hoạt động phù hợp; điều chỉnh nhận thức, hành vi sai lệch",
+    "Tự đánh giá tri thức, giá trị, chuẩn mực đã lĩnh hội; điều chỉnh kĩ năng, hành vi của bản thân"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhóm này tổ chức cho học sinh tham gia các loại hình hoạt động đa dạng nhằm vận dụng tri thức, giá trị, chuẩn mực đã lĩnh hội vào thực hành, hoạt động thực tiễn, rèn luyện kĩ năng, phát triển năng lực giải quyết vấn đề, tình huống trong thực tiễn cuộc sống."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp giải quyết vấn đề gồm mấy bước và bước đầu tiên là gì?",
+   "pa": [
+    "Bốn bước; bước đầu tiên là lập kế hoạch giải quyết vấn đề",
+    "Ba bước; bước đầu tiên là nhận biết vấn đề",
+    "Năm bước; bước đầu tiên là nhận biết vấn đề",
+    "Bốn bước; bước đầu tiên là nhận biết vấn đề"
+   ],
+   "dung": 3,
+   "giaiThich": "Bốn bước: nhận biết vấn đề; lập kế hoạch giải quyết vấn đề; tổ chức giải quyết vấn đề; kiểm tra, đánh giá và kết luận."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong bước \"nhận biết vấn đề\", vấn đề được phát biểu dưới dạng nào?",
+   "pa": [
+    "\"Mâu thuẫn xã hội\" giữa những \"cái cũ\" với những \"cái mới\"",
+    "\"Mâu thuẫn nhận thức\" giữa những \"cái đã biết\" với những \"cái chưa biết\"",
+    "\"Câu hỏi nhận thức\" về những \"cái đã biết\" và những \"cái cần nhớ\"",
+    "\"Giả thuyết nhận thức\" giữa những \"cái đã biết\" với những \"cái chưa chứng minh\""
+   ],
+   "dung": 1,
+   "giaiThich": "Nhà giáo dục hướng dẫn phân tích vấn đề, phát biểu dưới dạng \"mâu thuẫn nhận thức\", đó là mâu thuẫn giữa những \"cái đã biết\" với những \"cái chưa biết\" mà học sinh muốn tìm tòi để giải quyết."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Bước \"lập kế hoạch giải quyết vấn đề\" gồm hoạt động nào?",
+   "pa": [
+    "Đề xuất giả thuyết, đưa ra các phương án và lập kế hoạch giải quyết vấn đề theo giả thuyết",
+    "Chọn phương án tối ưu, phân tích, giải thích cơ sở khoa học của phương án",
+    "Đưa học sinh vào tình huống có vấn đề, hướng dẫn phát biểu vấn đề",
+    "Tổ chức học sinh rút ra kết luận về cách giải quyết vấn đề trong tình huống"
+   ],
+   "dung": 0,
+   "giaiThich": "Bước lập kế hoạch: hướng dẫn học sinh đề xuất giả thuyết, đưa ra các phương án và lập kế hoạch giải quyết theo giả thuyết. Chọn phương án tối ưu thuộc bước tổ chức giải quyết; rút ra kết luận thuộc bước kiểm tra, đánh giá, kết luận."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Bước \"tổ chức giải quyết vấn đề\" gồm hoạt động nào?",
+   "pa": [
+    "Hướng dẫn học sinh đề xuất giả thuyết, đưa ra phương án, lập kế hoạch giải quyết",
+    "Hướng dẫn học sinh phát biểu \"mâu thuẫn nhận thức\" và phân tích tình huống",
+    "Hướng dẫn học sinh giải quyết ở các mức độ khác nhau, chọn phương án tối ưu, giải thích cơ sở khoa học",
+    "Hướng dẫn học sinh kiểm tra kết quả, rút ra kết luận và vận dụng vào thực tiễn"
+   ],
+   "dung": 2,
+   "giaiThich": "Bước tổ chức giải quyết vấn đề: hướng dẫn học sinh giải quyết ở các mức độ khác nhau; chọn phương án tối ưu, phân tích, giải thích cơ sở khoa học của phương án."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phương pháp thực hành là cách thức tổ chức cho học sinh làm gì?",
+   "pa": [
+    "Thảo luận nhóm nhỏ để nghiên cứu, trao đổi ý tưởng và giải quyết vấn đề do nhà giáo dục đặt ra",
+    "Thực hiện các hành động, hoạt động thực hành, thực tiễn nhằm hình thành, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực vận dụng",
+    "Thực hiện nhiệm vụ học tập phức hợp có kết hợp lí thuyết và thực hành, tạo sản phẩm áp dụng thực tiễn",
+    "Tìm tòi, khám phá cách giải quyết tình huống có vấn đề để tự lĩnh hội tri thức, giá trị mới"
+   ],
+   "dung": 1,
+   "giaiThich": "Phương pháp thực hành là cách thức tổ chức cho học sinh thực hiện các hành động, hoạt động thực hành, thực tiễn nhất định nhằm hình thành, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực vận dụng phù hợp."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Một lưu ý khi thực hiện phương pháp thực hành là gì?",
+   "pa": [
+    "Tổ chức cho học sinh nắm vững lí thuyết, cách thức, quy tắc hành vi cần thực hiện trước khi thực hành",
+    "Tổ chức cho học sinh thực hành ngay, tự rút ra cách thức, quy tắc hành vi qua quá trình làm",
+    "Tổ chức cho học sinh thực hành một tình huống nhất định, tránh đưa vào nhiều tình huống",
+    "Tổ chức cho học sinh tự kiểm tra, đánh giá, tránh sự theo dõi, uốn nắn của nhà giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Cần tổ chức cho học sinh nắm vững lí thuyết, cách thức, quy tắc hành vi; thực hành theo mẫu đã giới thiệu; theo dõi, giám sát, uốn nắn, kiểm tra, đánh giá thường xuyên và khuyến khích tự kiểm tra; khuyến khích luyện tập thường xuyên; luyện tập trong nhiều tình huống khác nhau."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp hợp tác trong nhóm là cách thức nhà giáo dục làm gì?",
+   "pa": [
+    "Tổ chức học sinh thực hiện nhiệm vụ học tập phức hợp để tạo ra sản phẩm có thể giới thiệu, áp dụng",
+    "Tổ chức học sinh cạnh tranh giữa các nhóm để giành thành tích xuất sắc cho cá nhân và tập thể",
+    "Tổ chức học sinh thành các nhóm nhỏ cùng hợp tác nghiên cứu, trao đổi ý tưởng, giải quyết vấn đề do nhà giáo dục đặt ra",
+    "Tổ chức học sinh đặt trong tình huống có vấn đề để tự lực tìm tòi cách giải quyết riêng"
+   ],
+   "dung": 2,
+   "giaiThich": "Phương pháp hợp tác trong nhóm là cách thức nhà giáo dục tổ chức cho học sinh thành các nhóm nhỏ, cùng nhau hợp tác nghiên cứu, trao đổi ý tưởng và giải quyết vấn đề do nhà giáo dục đặt ra."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong nhóm hợp tác, thành công của cá nhân có ý nghĩa gì?",
+   "pa": [
+    "Là cơ sở đánh giá riêng từng thành viên của nhóm",
+    "Là mục tiêu chính của hoạt động hợp tác trong nhóm",
+    "Là điều kiện để nhóm được thành lập và duy trì",
+    "Chỉ góp phần tạo nên sự thành công của nhóm"
+   ],
+   "dung": 3,
+   "giaiThich": "Học sinh trong nhóm có trách nhiệm cá nhân và sự phụ thuộc, tương tác, hợp tác tích cực để giải quyết nhiệm vụ chung – thành công của cá nhân chỉ mang ý nghĩa góp phần tạo nên sự thành công của nhóm."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiến trình phương pháp hợp tác trong nhóm gồm các bước nào?",
+   "pa": [
+    "Tổ chức nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; tổ chức tổng kết và rút kinh nghiệm",
+    "Nhận biết vấn đề; tổ chức hoạt động hợp tác trong nhóm; tổ chức trình bày và đánh giá kết quả",
+    "Chuẩn bị nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; báo cáo và đánh giá nhóm",
+    "Tổ chức nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; tổ chức trình bày và đánh giá kết quả"
+   ],
+   "dung": 3,
+   "giaiThich": "Tiến trình gồm ba bước: tổ chức nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; tổ chức trình bày và đánh giá kết quả của hoạt động hợp tác nhóm."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi thành lập nhóm học tập, giáo viên có thể thành lập nhóm theo các tiêu chí nào?",
+   "pa": [
+    "Nhiệm vụ, trình độ học sinh, vị trí chỗ ngồi hay theo xếp loại học lực",
+    "Nhiệm vụ, giới tính học sinh, ngẫu nhiên hay theo chỉ định của giáo viên",
+    "Nhiệm vụ, trình độ học sinh, ngẫu nhiên hay theo sở thích của học sinh",
+    "Nội dung, trình độ học sinh, ngẫu nhiên hay theo điều kiện nhà trường"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo viên thành lập nhóm theo các tiêu chí: nhiệm vụ, trình độ của học sinh, theo ngẫu nhiên hay nhóm theo sở thích của học sinh..."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Dự án trong phương pháp tổ chức dự án được hiểu là gì?",
+   "pa": [
+    "Một nhiệm vụ học tập được thực hiện độc lập theo thời gian, nội dung xác định nhằm đạt mục tiêu bài học",
+    "Một kế hoạch được thực hiện trong điều kiện về thời gian, phương tiện tài chính, nhân lực, vật lực xác định nhằm đạt mục đích đề ra",
+    "Một kế hoạch được thực hiện không bị giới hạn bởi thời gian, tài chính nhằm đạt mục đích đề ra",
+    "Một chương trình được thực hiện trong điều kiện thời gian, địa điểm xác định nhằm đạt mục tiêu giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Dự án là một kế hoạch được thực hiện trong điều kiện về thời gian, phương tiện tài chính, nhân lực, vật lực xác định nhằm đạt được mục đích đã đề ra."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp tổ chức dự án có những đặc điểm nào?",
+   "pa": [
+    "Định hướng thực tiễn; định hướng học sinh; định hướng sản phẩm",
+    "Định hướng thực tiễn; định hướng học sinh; định hướng mục tiêu",
+    "Định hướng nội dung; định hướng học sinh; định hướng sản phẩm",
+    "Định hướng thực tiễn; định hướng giáo viên; định hướng sản phẩm"
+   ],
+   "dung": 0,
+   "giaiThich": "Ba đặc điểm: định hướng thực tiễn, định hướng học sinh, định hướng sản phẩm."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đặc điểm \"định hướng thực tiễn\" của phương pháp tổ chức dự án thể hiện ở điều nào?",
+   "pa": [
+    "Chủ đề dự án do học sinh lựa chọn, phù hợp với khả năng và hứng thú cá nhân",
+    "Chủ đề dự án tạo ra những sản phẩm vật chất của hoạt động thực tiễn, thực hành",
+    "Chủ đề dự án do nhà giáo dục đề xuất, gắn với nội dung chương trình môn học",
+    "Chủ đề dự án xuất phát từ các tình huống của thực tiễn đời sống, xã hội, nghề nghiệp"
+   ],
+   "dung": 3,
+   "giaiThich": "Định hướng thực tiễn: chủ đề dự án xuất phát từ tình huống của thực tiễn đời sống, xã hội, nghề nghiệp; nhiệm vụ phù hợp trình độ học sinh; góp phần gắn lí thuyết với thực hành. Phương án thứ hai là định hướng học sinh và thứ ba là định hướng sản phẩm."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong dự án, nhà giáo dục chủ yếu đóng vai trò gì?",
+   "pa": [
+    "Chỉ đạo, kiểm soát, đánh giá",
+    "Tư vấn, hướng dẫn, giúp đỡ",
+    "Thuyết trình, giảng giải, minh hoạ",
+    "Quyết định, phân công, giám sát"
+   ],
+   "dung": 1,
+   "giaiThich": "Trong định hướng học sinh, học sinh tham gia tích cực, tự lực; nhà giáo dục chủ yếu đóng vai trò tư vấn, hướng dẫn, giúp đỡ, mức độ tự lực phù hợp với kinh nghiệm, khả năng của học sinh và độ khó nhiệm vụ."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đặc điểm \"định hướng sản phẩm\" của dự án học tập thể hiện ở điều nào?",
+   "pa": [
+    "Chỉ tạo ra các thu hoạch lí thuyết, được dùng để kiểm tra, đánh giá học sinh",
+    "Tạo ra sản phẩm do nhà giáo dục thiết kế, được học sinh thực hiện theo mẫu",
+    "Trong đa số trường hợp tạo ra sản phẩm vật chất của hoạt động thực tiễn, thực hành, có thể sử dụng, công bố, giới thiệu",
+    "Tạo ra sản phẩm riêng của từng học sinh, không có sự hợp tác giữa các thành viên"
+   ],
+   "dung": 2,
+   "giaiThich": "Sản phẩm không chỉ giới hạn trong những thu hoạch lí thuyết mà trong đa số trường hợp là những sản phẩm vật chất của hoạt động thực tiễn, thực hành; có thể sử dụng, công bố, giới thiệu bằng nhiều hình thức, quy mô khác nhau."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống: \"Phương pháp tổ chức dự án tiến hành theo (1)…… giai đoạn, gồm: (2)……\"",
+   "pa": [
+    "Ba giai đoạn: chuẩn bị dự án; thực hiện dự án; báo cáo và đánh giá dự án",
+    "Ba giai đoạn: lập kế hoạch dự án; thực hiện dự án; báo cáo và đánh giá dự án",
+    "Bốn giai đoạn: chuẩn bị, thực hiện, báo cáo, đánh giá dự án",
+    "Ba giai đoạn: chuẩn bị dự án; thực hiện dự án; tổng kết và rút kinh nghiệm"
+   ],
+   "dung": 0,
+   "giaiThich": "Ba giai đoạn: 1) chuẩn bị dự án; 2) thực hiện dự án; 3) báo cáo và đánh giá dự án."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Giai đoạn chuẩn bị dự án gồm những công việc nào?",
+   "pa": [
+    "Đề xuất ý tưởng và chọn chủ đề; chia nhóm và nhận nhiệm vụ; thu thập tài liệu",
+    "Đề xuất ý tưởng và chọn chủ đề; chia nhóm và nhận nhiệm vụ; lập kế hoạch",
+    "Đề xuất ý tưởng và chọn chủ đề; lập kế hoạch; tiến hành các thí nghiệm",
+    "Chia nhóm và nhận nhiệm vụ; lập kế hoạch; báo cáo sản phẩm"
+   ],
+   "dung": 1,
+   "giaiThich": "Chuẩn bị dự án gồm đề xuất ý tưởng, chọn chủ đề; chia nhóm và nhận nhiệm vụ; lập kế hoạch. Sản phẩm của giai đoạn này là bản kế hoạch dự án."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong chuẩn bị dự án, ai là người quyết định lựa chọn đề tài?",
+   "pa": [
+    "Nhà giáo dục, sau khi tham khảo ý kiến của học sinh và nhóm học sinh",
+    "Nhóm học sinh, không cần phù hợp với mục đích học tập và điều kiện thực tế",
+    "Học sinh, nhưng phải đảm bảo nội dung phù hợp mục đích học tập và điều kiện thực tế",
+    "Nhà trường, căn cứ vào kế hoạch giáo dục và điều kiện thực tế của địa phương"
+   ],
+   "dung": 2,
+   "giaiThich": "Đề tài có thể nảy sinh từ sáng kiến của nhà giáo dục, học sinh hoặc nhóm học sinh; học sinh là người quyết định lựa chọn đề tài, nhưng phải phù hợp mục đích học tập và điều kiện thực tế."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Sản phẩm tạo ra ở bước lập kế hoạch trong giai đoạn chuẩn bị dự án là gì?",
+   "pa": [
+    "Bản báo cáo dự án",
+    "Sản phẩm cụ thể của dự án",
+    "Bản đánh giá dự án",
+    "Bản kế hoạch dự án"
+   ],
+   "dung": 3,
+   "giaiThich": "Học sinh xác định chính xác chủ đề, mục tiêu, công việc cần làm, kinh phí, thời gian, phương pháp thực hiện; sản phẩm tạo ra ở giai đoạn này là bản kế hoạch dự án."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong giai đoạn thực hiện dự án, nhà giáo dục cần làm gì?",
+   "pa": [
+    "Tôn trọng kế hoạch của các nhóm, tạo điều kiện cho học sinh trao đổi, thu thập tài liệu, làm chủ hoạt động học tập",
+    "Điều chỉnh kế hoạch của các nhóm, chỉ đạo học sinh thu thập tài liệu, theo dõi hoạt động học tập",
+    "Tôn trọng kế hoạch của các nhóm, không can thiệp vào việc trao đổi và thu thập tài liệu của học sinh",
+    "Đánh giá sản phẩm của các nhóm, tạo điều kiện cho học sinh công bố sản phẩm trước lớp"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhà giáo dục cần tôn trọng kế hoạch của các nhóm, tạo điều kiện trao đổi, thu thập tài liệu, tìm kiếm thông tin; tạo điều kiện để học sinh làm chủ hoạt động học tập, quan tâm phương pháp học; khuyến khích tạo ra sản phẩm cụ thể, có chất lượng."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong giai đoạn báo cáo và đánh giá dự án, ai thực hiện đánh giá?",
+   "pa": [
+    "Chỉ nhà giáo dục; học sinh trình bày sản phẩm và lắng nghe nhận xét của nhà giáo dục",
+    "Chỉ học sinh; nhà giáo dục không tham gia đánh giá để đảm bảo tính tự lực của học sinh",
+    "Nhà giáo dục và học sinh; học sinh tự nhận xét, tự đánh giá nhóm mình và đánh giá nhóm khác",
+    "Nhà giáo dục và nhà trường; học sinh chỉ tự nhận xét quá trình thực hiện của nhóm mình"
+   ],
+   "dung": 2,
+   "giaiThich": "Học sinh thu thập kết quả, công bố sản phẩm trước lớp; nhà giáo dục và học sinh cùng đánh giá: học sinh tự nhận xét quá trình, tự đánh giá sản phẩm nhóm mình và đánh giá nhóm khác; nhà giáo dục đánh giá toàn bộ quá trình, sản phẩm và rút kinh nghiệm cho dự án tiếp theo."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhóm phương pháp kích thích và điều chỉnh hoạt động của học sinh gồm những phương pháp cụ thể nào?",
+   "pa": [
+    "Thi đua; khen thưởng; đàm thoại",
+    "Thi đua; trách phạt; hợp tác trong nhóm",
+    "Khen thưởng; trách phạt; thuyết trình",
+    "Thi đua; khen thưởng; trách phạt"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhóm kích thích và điều chỉnh hoạt động của học sinh gồm thi đua, khen thưởng, trách phạt."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Thi đua là phương pháp giáo dục nhằm kích thích điều gì ở học sinh?",
+   "pa": [
+    "Niềm tin vào năng lực, cảm giác vui sướng, phấn khởi",
+    "Khuynh hướng tự khẳng định mình, thúc đẩy cố gắng, hăng hái vươn lên",
+    "Cảm giác hối hận, từ bỏ hành vi không phù hợp yêu cầu",
+    "Tính trách nhiệm cá nhân, tinh thần hợp tác trong nhóm"
+   ],
+   "dung": 1,
+   "giaiThich": "Thi đua kích thích khuynh hướng tự khẳng định mình của học sinh, thúc đẩy họ cố gắng, hăng hái vươn lên và lôi cuốn cả những học sinh khác. Niềm tin vào năng lực là tác dụng của khen thưởng; cảm giác hối hận là của trách phạt."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhà giáo dục cần quan tâm đúng mức ba giai đoạn nào của thi đua?",
+   "pa": [
+    "Phát động thi đua, tiến hành thi đua, tổng kết đánh giá thi đua",
+    "Chuẩn bị thi đua, tiến hành thi đua, khen thưởng thi đua",
+    "Phát động thi đua, tiến hành thi đua, rút kinh nghiệm thi đua",
+    "Phát động thi đua, theo dõi thi đua, khen thưởng thi đua"
+   ],
+   "dung": 0,
+   "giaiThich": "Ba giai đoạn: phát động thi đua; tiến hành thi đua; tổng kết, đánh giá thi đua."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi sử dụng phương pháp thi đua, nhà giáo dục cần đảm bảo yêu cầu nào?",
+   "pa": [
+    "Mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức sinh động, hấp dẫn; khách quan, trung thực, có ý nghĩa giáo dục",
+    "Mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức trang trọng, nghiêm túc; khách quan, công bằng, có tính cạnh tranh",
+    "Mục đích khái quát, định hướng chung; hình thức sinh động, hấp dẫn; khách quan, trung thực, có ý nghĩa giáo dục",
+    "Mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức sinh động, hấp dẫn; công bằng, kịp thời, có tính khen thưởng"
+   ],
+   "dung": 0,
+   "giaiThich": "Thi đua cần: tổ chức, động viên học sinh tích cực, tự giác; mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức sinh động, hấp dẫn; khách quan, trung thực, có ý nghĩa giáo dục; uốn nắn, theo dõi, sơ kết, tổng kết, đánh giá kịp thời, công bằng, đúng mực."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Khen thưởng là phương pháp giáo dục nhằm kích thích hoạt động của học sinh bằng cách nào?",
+   "pa": [
+    "Biểu thị sự không đồng tình, phê phán hành động, hành vi sai trái của học sinh",
+    "Kích thích khuynh hướng tự khẳng định mình qua cuộc thi giữa các cá nhân và tập thể",
+    "Khẳng định và biểu dương thành tích, ưu điểm của học sinh trong học tập, rèn luyện",
+    "Tổ chức cho học sinh tham gia hoạt động đa dạng để vận dụng tri thức vào thực tiễn"
+   ],
+   "dung": 2,
+   "giaiThich": "Khen thưởng kích thích hoạt động của học sinh bằng cách khẳng định và biểu dương thành tích, ưu điểm của học sinh trong quá trình học tập, rèn luyện."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phương pháp khen thưởng có tác dụng gì đối với tâm lí học sinh?",
+   "pa": [
+    "Kích thích cảm giác hối hận, lo lắng, tâm lí thận trọng, niềm tin vào sự công bằng",
+    "Kích thích cảm giác vui sướng, phấn khởi, tâm lí cạnh tranh, niềm tin vào tập thể",
+    "Kích thích cảm giác tự hào, hưởng ứng, tâm lí tích cực, niềm tin vào nhà giáo dục",
+    "Kích thích cảm giác vui sướng, phấn khởi, tâm lí tích cực, niềm tin vào năng lực của mình"
+   ],
+   "dung": 3,
+   "giaiThich": "Khen thưởng có tác dụng kích thích cảm giác vui sướng, phấn khởi, tâm lí tích cực, niềm tin vào năng lực của mình để nỗ lực hoạt động, củng cố và phát huy thành tích đã đạt được."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Các hình thức khen thưởng gồm những gì?",
+   "pa": [
+    "Tỏ thái độ đồng tình, ủng hộ hoặc lời khen; biểu dương, tuyên dương; nhắc nhở, phê bình, khiển trách",
+    "Tỏ thái độ đồng tình, ủng hộ hoặc lời khen; biểu dương, tuyên dương; cấp giấy khen, bằng khen, thưởng tiền hay hiện vật",
+    "Biểu dương, tuyên dương; cấp giấy khen, bằng khen; nhận xét, cảnh cáo, đuổi học",
+    "Tỏ thái độ đồng tình, ủng hộ; cấp giấy khen; trách phạt bằng việc làm và thưởng hiện vật"
+   ],
+   "dung": 1,
+   "giaiThich": "Các hình thức khen thưởng: tỏ thái độ đồng tình, ủng hộ hoặc có lời khen trực tiếp hay gián tiếp; biểu dương, tuyên dương; cấp giấy khen, bằng khen, thưởng tiền hay hiện vật... tuỳ sự tiến bộ, thành tích của học sinh."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khen thưởng phải dựa trên cơ sở nào?",
+   "pa": [
+    "Quá trình tiến bộ, hành động, hành vi thực tế của học sinh, chú ý cả động cơ và phương thức đạt kết quả",
+    "Kết quả cuối cùng của hành động, hành vi của học sinh, chỉ chú ý đến thành tích đạt được",
+    "Quá trình tiến bộ của học sinh, chú ý cả đặc điểm tính cách và nhu cầu khen thưởng của học sinh",
+    "Hành động, hành vi thực tế của học sinh, chú ý cả ý kiến của tập thể và gia đình học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Khen thưởng phải dựa trên cơ sở quá trình tiến bộ, hành động, hành vi thực tế của học sinh; không chỉ đánh giá kết quả hành động mà còn chú ý đến cả động cơ và phương thức để đạt được kết quả đó."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khen thưởng phải đảm bảo yêu cầu nào về cách thực hiện?",
+   "pa": [
+    "Công khai, khách quan, thường xuyên, đúng lúc, đúng chỗ",
+    "Công bằng, khách quan, kịp thời, đúng mức, đúng người",
+    "Công bằng, khách quan, kịp thời, đúng lúc, đúng chỗ",
+    "Công bằng, nghiêm túc, kịp thời, đúng lúc, đúng quy định"
+   ],
+   "dung": 2,
+   "giaiThich": "Khen thưởng phải công bằng, khách quan, kịp thời, đúng lúc, đúng chỗ; chú ý đặc điểm lứa tuổi, tính cách học sinh và tạo tâm thế đúng đắn khi được khen."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Trách phạt là phương pháp giáo dục như thế nào?",
+   "pa": [
+    "Khẳng định và biểu dương hành động, hành vi đúng đắn của học sinh so với yêu cầu, mục tiêu đề ra",
+    "Kích thích khuynh hướng tự khẳng định mình để học sinh khắc phục hành vi sai lệch so với yêu cầu",
+    "Tổ chức cho học sinh trải nghiệm hậu quả của hành vi sai trái trong các tình huống thực tiễn",
+    "Biểu thị sự không đồng tình, phản đối, phê phán hành động, hành vi sai trái của học sinh so với yêu cầu, mục tiêu đề ra"
+   ],
+   "dung": 3,
+   "giaiThich": "Trách phạt là phương pháp biểu thị sự không đồng tình, sự phản đối, sự phê phán những hành động, hành vi sai trái của học sinh so với các yêu cầu, mục tiêu đề ra; gây cho người có lỗi cảm giác hối hận, từ bỏ suy nghĩ, hành vi không phù hợp."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Các hình thức trách phạt được tài liệu nêu gồm những gì?",
+   "pa": [
+    "Nhắc nhở; phê bình; hạ hạnh kiểm; đuổi học hay trách phạt bằng việc làm",
+    "Nhắc nhở; phê bình; khiển trách, cảnh cáo; đuổi học hay trách phạt bằng việc làm",
+    "Tỏ thái độ không đồng tình; phê bình; khiển trách; cảnh cáo hay phạt tiền",
+    "Nhắc nhở; phê bình; khiển trách, cảnh cáo; đình chỉ học hay phạt bằng thể chất"
+   ],
+   "dung": 1,
+   "giaiThich": "Hình thức trách phạt tuỳ loại hành vi sai lệch, tính chất, phạm vi và mức độ tác hại: nhắc nhở; phê bình; khiển trách, cảnh cáo; đuổi học hay trách phạt bằng việc làm..."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi sử dụng phương pháp trách phạt, điều nào sau đây là ĐÚNG?",
+   "pa": [
+    "Không nên trách phạt cả tập thể; cần tranh thủ sự đồng tình của tập thể",
+    "Nên trách phạt thường xuyên để học sinh nhớ và không tái phạm sai lầm",
+    "Nên trách phạt cả tập thể để mọi thành viên cùng có trách nhiệm",
+    "Nên nhắc lại lỗi lầm trước đây để học sinh nhận thức rõ mức độ sai lầm"
+   ],
+   "dung": 0,
+   "giaiThich": "Phải tranh thủ sự đồng tình của tập thể và không nên trách phạt cả tập thể; không nên trách phạt thường xuyên vì gây sức ì tâm lí; sau trách phạt cần theo dõi chuyển biến, tạo điều kiện sửa chữa và không nhắc lại lỗi lầm trước đây."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trách phạt đạt hiệu quả khi người bị trách phạt ở trạng thái nào?",
+   "pa": [
+    "Hiểu rõ quy định của nhà trường và chấp nhận hình thức, mức độ trách phạt theo quy định",
+    "Thấy rõ sai lầm của mình và hứa không tái phạm trước tập thể lớp",
+    "Nhận được sự đồng tình của tập thể và chấp nhận hình thức, mức độ trách phạt",
+    "Thấy rõ sai lầm của mình và tự nguyện chấp nhận hình thức, mức độ trách phạt"
+   ],
+   "dung": 3,
+   "giaiThich": "Trách phạt phải khách quan, công bằng, đúng mức, khi người bị trách phạt thấy rõ sai lầm của mình và tự nguyện chấp nhận hình thức và mức độ trách phạt."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao không nên trách phạt thường xuyên?",
+   "pa": [
+    "Vì sẽ gây nên tâm lí hối hận và do đó học sinh mất niềm tin vào bản thân",
+    "Vì sẽ làm giảm uy tín của nhà giáo dục và do đó không đạt mục tiêu giáo dục",
+    "Vì sẽ gây nên sức ì tâm lí và do đó không có hiệu quả",
+    "Vì sẽ làm tập thể lớp phản đối và do đó không tạo được đồng thuận"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu không nên trách phạt thường xuyên vì sẽ gây nên sức ì tâm lí và do đó sẽ không có hiệu quả."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, trách phạt phải tuân thủ nguyên tắc nào?",
+   "pa": [
+    "Mang tính răn đe, đảm bảo nguyên tắc công bằng giữa các học sinh",
+    "Mang tính giáo dục, đảm bảo nguyên tắc tôn trọng nhân cách học sinh",
+    "Mang tính kỉ luật, đảm bảo nguyên tắc nghiêm khắc với mọi học sinh",
+    "Mang tính giáo dục, đảm bảo nguyên tắc nhất quán với quy định nhà trường"
+   ],
+   "dung": 1,
+   "giaiThich": "Trách phạt phải mang tính giáo dục, đảm bảo nguyên tắc tôn trọng nhân cách học sinh."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, nhận định nào đúng về các phương pháp giáo dục?",
+   "pa": [
+    "Nhóm phương pháp sử dụng ngôn ngữ là phương pháp vạn năng, dùng cho mọi tình huống",
+    "Phương pháp tích cực không có nhược điểm, nên được ưu tiên trong mọi hoạt động",
+    "Mỗi phương pháp đều có ưu điểm, nhược điểm; không có phương pháp nào là vạn năng",
+    "Chỉ cần nắm vững một phương pháp là có thể giáo dục mọi đối tượng học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Phương pháp giáo dục rất đa dạng; mỗi phương pháp đều có ưu điểm và nhược điểm; không có nhóm phương pháp hay phương pháp nào là vạn năng; cần tuỳ tình huống, môi trường, điều kiện mà lựa chọn, vận dụng."
+  },
+  {
+   "muc": "3.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Cơ sở khoa học nào KHÔNG được nêu để lựa chọn, vận dụng các phương pháp giáo dục?",
+   "pa": [
+    "Chương trình đào tạo giáo viên",
+    "Mục tiêu giáo dục",
+    "Đặc điểm lứa tuổi và đặc điểm cá nhân của người được giáo dục",
+    "Trình độ, năng lực sử dụng phương pháp, kinh nghiệm của nhà giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Các cơ sở: mục tiêu giáo dục; nội dung giáo dục; đặc điểm của phương pháp giáo dục; đặc điểm lứa tuổi và cá nhân của người được giáo dục; trình độ, năng lực sử dụng phương pháp, kinh nghiệm của nhà giáo dục; môi trường, tình huống và điều kiện thực tế cụ thể."
+  }
+ ]
+}

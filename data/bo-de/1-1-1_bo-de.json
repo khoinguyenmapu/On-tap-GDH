@@ -1,0 +1,98 @@
+{
+ "id": "1-1-1_bo-de",
+ "ten": "Sự ra đời và phát triển của nghề giáo",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, nghề giáo thuộc ngành nào?",
+   "pa": [
+    "Ngành giáo dục học",
+    "Ngành sư phạm",
+    "Ngành văn hóa, nghệ thuật",
+    "Ngành khoa học xã hội"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu ghi nghề giáo thuộc ngành sư phạm. Giáo dục học là tên môn khoa học; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo nghĩa Hán Việt, hai chữ trong \"sư phạm\" có nghĩa là gì?",
+   "pa": [
+    "\"Sư\" là thầy, \"phạm\" là phương pháp, cách thức",
+    "\"Sư\" là học, \"phạm\" là khuôn thước, mẫu mực",
+    "\"Sư\" là thầy, \"phạm\" là phạm vi, giới hạn",
+    "\"Sư\" là thầy, \"phạm\" là khuôn thước, mẫu mực"
+   ],
+   "dung": 3,
+   "giaiThich": "Theo nghĩa Hán Việt, \"sư\" là thầy, \"phạm\" là khuôn thước, mẫu mực. Các phương án còn lại đổi nghĩa của một trong hai chữ."
+  },
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Tài liệu giới thiệu nghề giáo trong xã hội như thế nào?",
+   "pa": [
+    "Nghề phổ biến được xã hội cần đến",
+    "Nghề đặc thù được xã hội ưu đãi",
+    "Nghề cao quý được xã hội coi trọng",
+    "Nghề cao quý được nhà nước bảo trợ"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu mô tả nghề giáo là nghề cao quý được xã hội coi trọng. Các phương án còn lại đổi một vế thành \"nhà nước bảo trợ\", \"phổ biến\", \"ưu đãi\", không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "“Sư phạm” được hiểu theo nghĩa thông thường là gì?",
+   "pa": [
+    "Người định hướng chiến lược phát triển nhân cách của học sinh",
+    "Người chuyển giao của thế hệ",
+    "Người thầy khuôn phép, mẫu mực, tấm gương sáng",
+    "Người soi đường cho con đường học tập của học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Theo nghĩa thông thường, sư phạm chỉ người thầy mẫu mực, khuôn phép, tấm gương sáng; theo nghĩa khoa học, sư phạm là khoa học giáo dục con người."
+  },
+  {
+   "muc": "1.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo nghĩa khoa học, \"sư phạm\" được hiểu là gì?",
+   "pa": [
+    "Người thầy mẫu mực, khuôn phép",
+    "Khoa học giáo dục con người",
+    "Nghề cao quý được xã hội coi trọng",
+    "Hoạt động đào tạo nguồn nhân lực"
+   ],
+   "dung": 1,
+   "giaiThich": "Theo nghĩa khoa học, \"sư phạm\" là khoa học giáo dục con người. \"Người thầy mẫu mực, khuôn phép\" là nghĩa thông thường; \"nghề cao quý được xã hội coi trọng\" là đánh giá về nghề giáo; \"đào tạo nguồn nhân lực\" là mục đích công việc của giáo viên, không phải định nghĩa \"sư phạm\"."
+  },
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động sư phạm được tổ chức như thế nào để hình thành và phát triển toàn diện nhân cách con người?",
+   "pa": [
+    "Có mục đích, có kế hoạch khoa học",
+    "Có mục đích, có tính tự phát linh hoạt",
+    "Có kế hoạch, không cần mục đích cố định",
+    "Có mục đích, theo kinh nghiệm cá nhân"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động sư phạm là hoạt động được tổ chức có mục đích, có kế hoạch khoa học hướng vào việc hình thành và phát triển toàn diện nhân cách. Các phương án còn lại bỏ mất một vế hoặc thay \"khoa học\" bằng \"tự phát\", \"kinh nghiệm cá nhân\"."
+  },
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Người giáo viên làm việc trong nghề giáo là thực hiện hoạt động sư phạm nhằm mục đích gì?",
+   "pa": [
+    "Truyền đạt tri thức khoa học cho thế hệ trẻ",
+    "Bảo tồn và phát triển nền văn hoá dân tộc",
+    "Giáo dục – đào tạo nguồn nhân lực cho xã hội",
+    "Chuẩn bị cho người học tiếp tục học lên"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu người giáo viên thực hiện hoạt động sư phạm nhằm giáo dục – đào tạo nguồn nhân lực cho xã hội. Các phương án còn lại là những nội dung có thật ở chỗ khác (vai trò, văn hoá, sản phẩm) nhưng không phải mục đích được nêu ở đây."
+  }
+ ]
+}

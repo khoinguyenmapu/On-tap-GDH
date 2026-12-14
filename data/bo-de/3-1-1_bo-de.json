@@ -1,0 +1,410 @@
+{
+ "id": "3-1-1_bo-de",
+ "ten": "Khái niệm, bản chất của hoạt động giáo dục",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Bản chất chung của giáo dục là gì?",
+   "pa": [
+    "Quá trình xã hội hóa nội dung giảng dạy",
+    "Quá trình xã hội hóa thói quen đời sống",
+    "Quá trình xã hội hóa giáo dục",
+    "Quá trình xã hội hóa con người"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: bản chất chung của giáo dục là quá trình hình thành bản chất người, xã hội hóa con người; đối tượng được xã hội hóa là con người."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Mối quan hệ giữa nhà giáo dục và người học trong hoạt động giáo dục mang tính chất nào?",
+   "pa": [
+    "Hoàn toàn độc lập",
+    "Tương tác biện chứng",
+    "Liên kết đa lĩnh vực",
+    "Tương đối ổn định"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động giáo dục là hoạt động tương tác, biện chứng, thống nhất giữa chỉ đạo của nhà giáo dục và hoạt động tự giác, tích cực của học sinh."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động của học sinh có tính chất nào trong việc thực hiện hoạt động giáo dục?",
+   "pa": [
+    "Chăm chỉ, kiên trì",
+    "Chủ động, an toàn",
+    "Thụ động, tự vấn",
+    "Chủ động, tự giác"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động giáo dục có hoạt động tự giác, tích cực, chủ động của học sinh; học sinh vừa là đối tượng, vừa là chủ thể."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Vai trò của nhà giáo dục trong hoạt động giáo dục là gì?",
+   "pa": [
+    "Chủ đạo",
+    "Quyết định",
+    "Độc quyền",
+    "Tích cực"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhà giáo dục là chủ thể đóng vai trò chủ đạo; học sinh vừa là đối tượng vừa là chủ thể tích cực, chủ động."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường tiểu học và Điều lệ trường trung học (2020), hoạt động giáo dục trong nhà trường thực hiện theo kế hoạch nào?",
+   "pa": [
+    "Kế hoạch giáo dục của tổ chuyên môn",
+    "Kế hoạch giáo dục của nhà trường",
+    "Kế hoạch giáo dục của lớp chủ nhiệm",
+    "Kế hoạch giáo dục của Bộ Giáo dục và Đào tạo"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động giáo dục trong nhà trường thực hiện theo kế hoạch giáo dục của nhà trường; chương trình do Bộ Giáo dục và Đào tạo ban hành chỉ là căn cứ nội dung."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo các điều lệ trường (2020), hoạt động giáo dục được tổ chức ở đâu?",
+   "pa": [
+    "Trong và ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường",
+    "Trong giờ lên lớp, trong và ngoài khuôn viên nhà trường",
+    "Trong và ngoài giờ lên lớp, chỉ trong khuôn viên nhà trường",
+    "Ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Các điều lệ trường (2020) quy định hoạt động giáo dục được tổ chức trong và ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Các hoạt động giáo dục trong nhà trường nhằm thực hiện chương trình nào do Bộ Giáo dục và Đào tạo ban hành?",
+   "pa": [
+    "Chương trình các môn học bắt buộc và tự chọn trong chương trình giáo dục phổ thông",
+    "Chương trình hoạt động giáo dục và hoạt động trải nghiệm của từng cấp học",
+    "Chương trình các môn học, hoạt động giáo dục trong chương trình giáo dục phổ thông",
+    "Chương trình các môn học và chương trình giáo dục địa phương"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều lệ trường quy định hoạt động giáo dục nhằm thực hiện chương trình các môn học, hoạt động giáo dục trong chương trình giáo dục phổ thông do Bộ Giáo dục và Đào tạo ban hành."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức nào KHÔNG nằm trong các hình thức chủ yếu của hoạt động giáo dục tổ chức trong và ngoài lớp học theo tài liệu?",
+   "pa": [
+    "Đóng vai",
+    "Dự án học tập",
+    "Hoạt động phục vụ cộng đồng",
+    "Thi đua khen thưởng"
+   ],
+   "dung": 3,
+   "giaiThich": "Các hình thức chủ yếu: học lí thuyết, thực hiện bài tập, thực hành, thí nghiệm, trò chơi, đóng vai, dự án học tập, câu lạc bộ, tham quan, cắm trại, đọc sách, sinh hoạt tập thể, hoạt động phục vụ cộng đồng. Thi đua khen thưởng không được nêu."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong hoạt động giáo dục, học sinh được tổ chức làm việc theo những cách nào?",
+   "pa": [
+    "Làm việc độc lập hoặc theo nhóm, chỉ khi có sự hướng dẫn, hỗ trợ của giáo viên",
+    "Làm việc độc lập, theo nhóm hoặc chung cả lớp với sự hướng dẫn, hỗ trợ của giáo viên",
+    "Làm việc độc lập, theo nhóm hoặc chung cả lớp dưới sự kiểm soát của giáo viên",
+    "Làm việc theo nhóm hoặc chung cả lớp, không làm việc độc lập, có giáo viên hỗ trợ"
+   ],
+   "dung": 1,
+   "giaiThich": "Hình thức được tổ chức linh hoạt theo mục tiêu, tính chất hoạt động: học sinh làm việc độc lập, theo nhóm hoặc chung cả lớp với sự hướng dẫn, hỗ trợ của giáo viên."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc tổ chức học sinh làm việc độc lập, theo nhóm hoặc chung cả lớp trong hoạt động giáo dục nhằm bảo đảm điều gì?",
+   "pa": [
+    "Mỗi học sinh được giáo viên đánh giá riêng kết quả học tập và rèn luyện",
+    "Mỗi học sinh được làm việc nhóm để thực hiện các nhiệm vụ học tập của lớp",
+    "Mỗi học sinh được tạo điều kiện để tự mình thực hiện nhiệm vụ học tập và trải nghiệm thực tế",
+    "Mỗi học sinh được tạo điều kiện để chủ động lựa chọn nội dung và hình thức học"
+   ],
+   "dung": 2,
+   "giaiThich": "Mục tiêu: đảm bảo mỗi học sinh được tạo điều kiện để tự mình thực hiện nhiệm vụ học tập và trải nghiệm thực tế."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động giáo dục được tài liệu hiểu là hoạt động giáo dục nào?",
+   "pa": [
+    "Hoạt động giáo dục bộ phận",
+    "Hoạt động giáo dục ngoài giờ lên lớp",
+    "Hoạt động giáo dục chuyên biệt",
+    "Hoạt động giáo dục tổng thể"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động giáo dục ở đây được hiểu là hoạt động giáo dục tổng thể, thống nhất biện chứng giữa hoạt động chủ đạo của nhà giáo dục và hoạt động tự giác, tích cực tự giáo dục của học sinh."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động giáo dục tổng thể là sự thống nhất biện chứng giữa những hoạt động nào?",
+   "pa": [
+    "Hoạt động chủ đạo của nhà giáo dục và hoạt động tự giác, tích cực tự giáo dục của học sinh",
+    "Hoạt động dạy học của giáo viên và hoạt động học tập của học sinh",
+    "Hoạt động của nhà giáo dục trong nhà trường và hoạt động của gia đình",
+    "Hoạt động giáo dục trong giờ lên lớp và hoạt động ngoài giờ lên lớp"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động giáo dục là thống nhất biện chứng giữa hoạt động chủ đạo của nhà giáo dục (giáo viên) và hoạt động tự giác, tích cực tự giáo dục của học sinh."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động chủ đạo của nhà giáo dục thể hiện ở những hoạt động nào?",
+   "pa": [
+    "Định hướng, tổ chức, hướng dẫn, kích thích và tham vấn quá trình học tập, rèn luyện của học sinh",
+    "Định hướng, truyền đạt, hướng dẫn, đánh giá và điều chỉnh quá trình học tập, rèn luyện của học sinh",
+    "Định hướng, tổ chức, hướng dẫn, đánh giá và điều chỉnh quá trình học tập, rèn luyện nhân cách của học sinh",
+    "Định hướng, tổ chức, kiểm soát, đánh giá và điều chỉnh quá trình học tập, rèn luyện của học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu hoạt động chủ đạo của nhà giáo dục thể hiện ở hoạt động định hướng, tổ chức, hướng dẫn, đánh giá và điều chỉnh quá trình học tập, rèn luyện nhân cách của học sinh. \"Kích thích, tham vấn\" thuộc mô tả vai trò giáo viên ở Phần 1."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong hoạt động giáo dục, học sinh có vị trí như thế nào?",
+   "pa": [
+    "Là đối tượng tác động sư phạm, chủ thể học tập của giáo viên",
+    "Vừa là đối tượng tác động sư phạm vừa là chủ thể học tập, tự giáo dục",
+    "Là chủ thể tác động sư phạm và là đối tượng tự giáo dục",
+    "Vừa là đối tượng tác động sư phạm vừa là chủ thể quản lí lớp học"
+   ],
+   "dung": 1,
+   "giaiThich": "Học sinh vừa là đối tượng tác động sư phạm của nhà giáo dục vừa là chủ thể học tập, tự giáo dục."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Thông qua các hoạt động học tập, tự giáo dục, trải nghiệm và rèn luyện tích cực dưới vai trò chủ đạo của giáo viên, mỗi học sinh sẽ làm gì?",
+   "pa": [
+    "Tiếp thu hệ thống kinh nghiệm xã hội, hình thành và phát triển phẩm chất, năng lực của nhân cách",
+    "Tiếp thu hệ thống tri thức khoa học, hình thành và phát triển kĩ năng sống và năng lực chuyên môn",
+    "Tích luỹ hệ thống kinh nghiệm cá nhân, hình thành và phát triển phẩm chất, năng lực của nhân cách",
+    "Tiếp thu hệ thống kinh nghiệm xã hội, hình thành và phát triển nhu cầu, động cơ của nhân cách"
+   ],
+   "dung": 0,
+   "giaiThich": "Mỗi học sinh sẽ tiếp thu hệ thống kinh nghiệm xã hội, hình thành và phát triển phẩm chất, năng lực của nhân cách, đáp ứng các yêu cầu giáo dục của nhà trường và xã hội."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Bản chất chung của giáo dục là quá trình nào?",
+   "pa": [
+    "Quá trình hình thành bản chất người, quá trình hoàn thiện nhân cách cá nhân",
+    "Quá trình truyền thụ kinh nghiệm xã hội, quá trình xã hội hoá con người",
+    "Quá trình chuyển hoá nhu cầu chủ quan thành yêu cầu khách quan của xã hội",
+    "Quá trình hình thành bản chất người, quá trình xã hội hoá con người"
+   ],
+   "dung": 3,
+   "giaiThich": "Bản chất chung của giáo dục là quá trình hình thành bản chất người, quá trình xã hội hoá con người – tổ chức để mỗi cá nhân chiếm lĩnh kinh nghiệm xã hội, chuyển hoá yêu cầu khách quan của xã hội thành yêu cầu chủ quan của cá nhân."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Quá trình xã hội hoá con người chuyển hoá điều gì thành điều gì?",
+   "pa": [
+    "Những yêu cầu khách quan của xã hội thành yêu cầu chủ quan của cá nhân",
+    "Những yêu cầu chủ quan của cá nhân thành yêu cầu khách quan của xã hội",
+    "Những kinh nghiệm xã hội thành kinh nghiệm cá nhân của giáo viên",
+    "Những chuẩn mực xã hội thành quy định bắt buộc trong nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Đó là chuyển hoá những yêu cầu khách quan của xã hội thành yêu cầu chủ quan của cá nhân; đảo vế là sai."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động giáo dục là hoạt động có mục đích như thế nào, do ai tổ chức?",
+   "pa": [
+    "Hình thành và phát triển nhân cách con người, do học sinh tự tổ chức",
+    "Truyền thụ tri thức khoa học cho học sinh, do nhà giáo dục tổ chức",
+    "Hình thành và phát triển nhân cách con người, do gia đình và xã hội tổ chức",
+    "Hình thành và phát triển nhân cách con người, do nhà giáo dục tổ chức"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động giáo dục là hoạt động có mục đích hình thành và phát triển nhân cách con người do nhà giáo dục tổ chức."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Bản chất của hoạt động giáo dục là nhà giáo dục tổ chức khoa học các hoạt động để định hướng, thúc đẩy học sinh chuyển hoá điều gì?",
+   "pa": [
+    "Kinh nghiệm, giá trị, chuẩn mực xã hội thành tri thức, kĩ năng, kĩ xảo, thái độ học tập",
+    "Kinh nghiệm, giá trị, chuẩn mực xã hội thành ý thức, thái độ, phẩm chất, năng lực thực tiễn",
+    "Nhu cầu, động cơ, tình cảm của học sinh thành ý thức, thái độ, phẩm chất, năng lực",
+    "Kinh nghiệm, giá trị, chuẩn mực xã hội thành quy tắc hành vi trong nhà trường"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhà giáo dục tổ chức khoa học các hoạt động học tập, rèn luyện, giao tiếp, hoạt động xã hội – thực tiễn nhằm định hướng, thúc đẩy học sinh chuyển hoá kinh nghiệm, giá trị, chuẩn mực xã hội thành ý thức, thái độ, phẩm chất, năng lực thực tiễn."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Kết quả của hoạt động giáo dục là gì?",
+   "pa": [
+    "Sự hình thành và phát triển tri thức khoa học của học sinh",
+    "Sự hình thành và phát triển năng lực chuyên môn của học sinh",
+    "Sự hình thành và phát triển toàn diện nhân cách của học sinh",
+    "Sự hình thành và phát triển các chuẩn mực hành vi của học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Kết quả là sự hình thành và phát triển toàn diện nhân cách của học sinh."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi tham gia các hoạt động, học sinh trải qua những bước nào để nhân cách được hình thành?",
+   "pa": [
+    "Tiếp thu thông tin, hình thành hiểu biết, rèn luyện kĩ năng, hình thành niềm tin, điều chỉnh động cơ, tự đánh giá",
+    "Tiếp thu thông tin, tìm hiểu yêu cầu chuẩn mực, hình thành hiểu biết, tình cảm, niềm tin, điều chỉnh động cơ, rèn luyện hành vi, thói quen",
+    "Tìm hiểu yêu cầu chuẩn mực, hình thành tình cảm, rèn luyện hành vi, thói quen, tự điều chỉnh hành vi",
+    "Tiếp thu thông tin, tìm hiểu yêu cầu chuẩn mực, hình thành niềm tin, rèn luyện kĩ năng, tự đánh giá"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu: học sinh tiếp thu thông tin, tìm hiểu yêu cầu của chuẩn mực, hình thành hiểu biết, tình cảm, niềm tin tích cực, xây dựng hoặc điều chỉnh động cơ thực hiện chuẩn mực, rèn luyện hành vi và thói quen hành vi phù hợp."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, đâu là thước đo giá trị đích thực của một người?",
+   "pa": [
+    "Mức độ nhận thức, hiểu biết về chuẩn mực",
+    "Mức độ tình cảm, niềm tin đối với chuẩn mực",
+    "Mức độ đúng đắn của hành vi, năng lực",
+    "Mức độ tham gia các hoạt động xã hội"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhân cách không thể và không chỉ đánh giá bởi nhận thức, hiểu biết về chuẩn mực; mức độ đúng đắn của hành vi, năng lực là thước đo giá trị đích thực."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động giáo dục phải chuyển hoá yêu cầu khách quan của xã hội thành điều gì ở học sinh?",
+   "pa": [
+    "Nhu cầu chủ quan, từ đó có mong muốn, nguyện vọng và khả năng thể hiện bằng kĩ năng, hành vi",
+    "Nhận thức đúng đắn, từ đó có hiểu biết và khả năng trình bày về chuẩn mực",
+    "Động cơ học tập, từ đó có thái độ tích cực đối với các hoạt động giáo dục",
+    "Tình cảm, niềm tin, từ đó có thói quen thực hiện chuẩn mực trong nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động giáo dục phải chuyển hoá yêu cầu khách quan thành nhu cầu chủ quan của học sinh, để họ có mong muốn, nguyện vọng và có khả năng thể hiện bằng kĩ năng, hành vi những chuẩn mực văn hoá, đạo đức, thẩm mĩ, thể chất và lao động."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Chuẩn mực mà hoạt động giáo dục hướng học sinh thể hiện bằng kĩ năng, hành vi gồm những lĩnh vực nào?",
+   "pa": [
+    "Văn hoá, đạo đức, thẩm mĩ, thể chất và chính trị",
+    "Văn hoá, đạo đức, trí tuệ, thể chất và lao động",
+    "Đạo đức, thẩm mĩ, thể chất, lao động và nghề nghiệp",
+    "Văn hoá, đạo đức, thẩm mĩ, thể chất và lao động"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu chuẩn mực văn hoá, đạo đức, thẩm mĩ, thể chất và lao động."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động giáo dục về bản chất là quá trình tác động như thế nào?",
+   "pa": [
+    "Liên tục, có mục đích, có tổ chức, có chọn lựa nội dung, phương pháp giáo dục và phương pháp đánh giá",
+    "Liên tục, có mục đích, có tổ chức, theo kế hoạch cố định về nội dung và phương pháp",
+    "Thường xuyên, có mục đích, có tổ chức, có chọn lựa nội dung giáo dục và hình thức đánh giá",
+    "Liên tục, có mục đích, tự phát, có chọn lựa nội dung và phương pháp giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động giáo dục là quá trình tác động liên tục, có mục đích, có tổ chức, có sự chọn lựa về nội dung và phương pháp giáo dục, phương pháp đánh giá."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động giáo dục là quá trình tổ chức những gì cho học sinh với vai trò chủ đạo của giáo viên?",
+   "pa": [
+    "Cuộc sống, hoạt động học tập, rèn luyện và các mối quan hệ gia đình, xã hội phong phú",
+    "Hoạt động học tập, rèn luyện, vui chơi và các mối quan hệ giao lưu đa dạng, phong phú",
+    "Cuộc sống, hoạt động học tập, rèn luyện và các mối quan hệ giao lưu đa dạng, phong phú",
+    "Cuộc sống, hoạt động dạy học, rèn luyện và các mối quan hệ giao lưu đa dạng, phong phú"
+   ],
+   "dung": 2,
+   "giaiThich": "Hoạt động giáo dục là quá trình tổ chức cuộc sống, tổ chức hoạt động học tập, rèn luyện và các mối quan hệ giao lưu đa dạng, phong phú cho học sinh với vai trò chủ đạo của giáo viên – nhà giáo dục."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong hoạt động giáo dục, tác động sư phạm của nhà giáo dục diễn ra ở những môi trường nào?",
+   "pa": [
+    "Nhà trường, gia đình, cộng đồng",
+    "Nhà trường, tổ chức Đoàn – Đội, xã hội",
+    "Nhà trường, lớp học, gia đình",
+    "Nhà trường, gia đình, xã hội"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động giáo dục là sự thống nhất biện chứng giữa tác động sư phạm của nhà giáo dục (trong nhà trường – gia đình – xã hội) và hoạt động tự giác, tích cực, chủ động của học sinh."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tính hai mặt của hoạt động giáo dục là gì?",
+   "pa": [
+    "Giáo viên là chủ thể đóng vai trò quyết định; học sinh vừa là đối tượng vừa là sản phẩm của hoạt động giáo dục",
+    "Giáo viên là chủ thể đóng vai trò chủ đạo; học sinh vừa là đối tượng vừa là chủ thể của hoạt động giáo dục",
+    "Giáo viên là chủ thể tác động; học sinh là đối tượng thụ động chịu tác động của giáo dục",
+    "Giáo viên là đối tượng điều khiển; học sinh vừa là đối tượng vừa là chủ thể của hoạt động giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động giáo dục có tính hai mặt: giáo viên – nhà giáo dục là chủ thể đóng vai trò chủ đạo; học sinh vừa là đối tượng vừa là chủ thể của hoạt động giáo dục."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Học sinh – chủ thể của hoạt động giáo dục – \"tự cải biên, tự điều chỉnh\" điều gì?",
+   "pa": [
+    "Tự đánh giá những năng lực, phẩm chất của bạn bè trong lớp",
+    "Tự lựa chọn nội dung, hình thức hoạt động giáo dục",
+    "Tự xây dựng kế hoạch học tập và rèn luyện theo mục tiêu",
+    "Tự hoàn thiện những năng lực, phẩm chất nhân cách cá nhân"
+   ],
+   "dung": 3,
+   "giaiThich": "Học sinh tiếp nhận, hưởng ứng tích cực tác động của nhà giáo dục đồng thời tự cải biên, tự điều chỉnh, tự hoàn thiện những năng lực, phẩm chất nhân cách cá nhân."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điều nào phản ánh bản chất của hoạt động giáo dục theo tài liệu?",
+   "pa": [
+    "Sự thống nhất giữa mục tiêu giáo dục của nhà trường và nhu cầu phát triển của xã hội",
+    "Sự thống nhất biện chứng giữa tác động sư phạm của nhà giáo dục và hoạt động tích cực, chủ động của học sinh",
+    "Sự thống nhất biện chứng giữa hoạt động dạy học và hoạt động trải nghiệm của học sinh",
+    "Sự thống nhất giữa nội dung giáo dục và phương pháp tổ chức hoạt động giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Sự thống nhất biện chứng giữa tác động sư phạm của nhà giáo dục và hoạt động tích cực, chủ động của học sinh, nhằm biến yêu cầu khách quan của xã hội thành nhu cầu chủ quan của đối tượng giáo dục, phản ánh bản chất của hoạt động giáo dục."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Giáo viên chỉ giảng giải đạo lí cho học sinh về lòng biết ơn nhưng không tổ chức hoạt động nào để các em trải nghiệm, thể hiện bằng hành vi. Cách làm này thiếu điều gì theo bản chất hoạt động giáo dục?",
+   "pa": [
+    "Tổ chức hoạt động để học sinh chuyển hoá chuẩn mực thành thái độ, hành vi thực tiễn",
+    "Tổ chức hoạt động để học sinh tiếp thu đầy đủ hệ thống tri thức về chuẩn mực",
+    "Tổ chức môi trường để các tác động giáo dục của gia đình được thống nhất",
+    "Tổ chức kiểm tra, đánh giá để điều chỉnh nhận thức của học sinh về chuẩn mực"
+   ],
+   "dung": 0,
+   "giaiThich": "Theo bản chất, hiểu biết phải được chuyển hoá thành tình cảm, niềm tin, năng lực vận dụng thực tiễn; nhà giáo dục phải tổ chức hoạt động và giao tiếp để học sinh chuyển hoá chuẩn mực thành ý thức, thái độ, hành vi."
+  }
+ ]
+}

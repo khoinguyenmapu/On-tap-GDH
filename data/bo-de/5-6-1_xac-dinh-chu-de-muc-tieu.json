@@ -1,0 +1,111 @@
+{
+ "id": "5-6-1_xac-dinh-chu-de-muc-tieu",
+ "ten": "Xác định chủ đề, mục tiêu, yêu cầu cần đạt của chủ đề",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.6.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Khi thiết kế kế hoạch chủ đề hoạt động trải nghiệm, giáo viên xác định chủ đề dựa trên cơ sở nào?",
+   "pa": [
+    "Mục tiêu, mạch nội dung, nội dung hoạt động và yêu cầu cần đạt của từng môn trong chương trình giáo dục phổ thông",
+    "Mục tiêu, mạch nội dung, nội dung hoạt động và yêu cầu cần đạt của từng lớp trong chương trình Hoạt động trải nghiệm",
+    "Mục tiêu, kế hoạch năm học, điều kiện cơ sở vật chất và nguyện vọng của học sinh trong từng lớp",
+    "Mục tiêu, nội dung sách giáo khoa, kế hoạch của nhà trường và yêu cầu của cha mẹ học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Trên cơ sở mục tiêu, mạch nội dung, nội dung hoạt động và yêu cầu cần đạt của hoạt động trải nghiệm ở từng lớp quy định trong chương trình Hoạt động trải nghiệm, nhà giáo dục lựa chọn và xác định chủ đề."
+  },
+  {
+   "muc": "5.6.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao đặt tên chủ đề hoạt động trải nghiệm là một yêu cầu cần thiết?",
+   "pa": [
+    "Vì tên chủ đề tự nó đã phản ánh sự phù hợp với mục tiêu, mạch nội dung hoạt động trải nghiệm",
+    "Vì tên chủ đề quyết định cách thức đánh giá kết quả tham gia của học sinh",
+    "Vì tên chủ đề giúp giáo viên xác định hình thức và phương pháp tổ chức hoạt động",
+    "Vì tên chủ đề là căn cứ để nhà trường phê duyệt kế hoạch giáo dục của lớp"
+   ],
+   "dung": 0,
+   "giaiThich": "Đặt tên chủ đề là một yêu cầu cần thiết vì tên của chủ đề tự nó đã phản ánh sự phù hợp với mục tiêu, mạch nội dung hoạt động trải nghiệm."
+  },
+  {
+   "muc": "5.6.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tên chủ đề hoạt động trải nghiệm phải đáp ứng yêu cầu nào?",
+   "pa": [
+    "Thực sự ngắn gọn, chính xác, tạo ra trạng thái tâm lí nghiêm túc và có trách nhiệm trong học tập của học sinh",
+    "Thực sự mới lạ, độc đáo, tạo ra trạng thái tâm lí tò mò và chủ động khám phá của học sinh",
+    "Thực sự hấp dẫn, lôi cuốn, tạo ra trạng thái tâm lí đầy hứng khởi và tích cực tham gia học tập trải nghiệm của học sinh",
+    "Thực sự gần gũi, quen thuộc, tạo ra trạng thái tâm lí thoải mái và tự tin tham gia của học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Tên chủ đề phải thực sự hấp dẫn, lôi cuốn, tạo ra trạng thái tâm lí đầy hứng khởi và tích cực tham gia học tập trải nghiệm của học sinh."
+  },
+  {
+   "muc": "5.6.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điền vào chỗ trống: \"Giáo viên có thể lựa chọn tên chủ đề dựa vào (1)……; với điều kiện (2)……\"",
+   "pa": [
+    "Chỉ gợi ý nội dung trong chương trình; nhưng được phép điều chỉnh mục tiêu giáo dục cho phù hợp địa phương",
+    "Gợi ý nội dung trong chương trình và sách giáo khoa; nhưng không được thay đổi tên chủ đề đã có",
+    "Gợi ý nội dung trong chương trình và ý kiến của học sinh; nhưng phải bám sát kế hoạch của nhà trường",
+    "Gợi ý nội dung trong chương trình, sách giáo khoa và tài liệu hoạt động trải nghiệm; nhưng phải bám sát mục tiêu giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên có thể lựa chọn các chủ đề khác nhau từ gợi ý nội dung trong chương trình, tham khảo sách giáo khoa và tài liệu hoạt động trải nghiệm, nhưng phải bám sát mục tiêu giáo dục, tránh xa rời mục tiêu; tuỳ khả năng, điều kiện cụ thể của từng trường, địa phương."
+  },
+  {
+   "muc": "5.6.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi xác định yêu cầu cần đạt của chủ đề, cần trả lời câu hỏi nào?",
+   "pa": [
+    "Sau khi tham gia các hoạt động theo chủ đề, giáo viên cần thực hiện những nhiệm vụ gì để đảm bảo mục tiêu giáo dục của chương trình",
+    "Sau khi tham gia các hoạt động theo chủ đề, học sinh đạt được những yêu cầu cụ thể gì về năng lực đặc thù, góp phần hình thành phẩm chất và năng lực chung nào",
+    "Sau khi tham gia các hoạt động theo chủ đề, học sinh nắm được những kiến thức, kĩ năng cụ thể nào trong các môn học",
+    "Sau khi tham gia các hoạt động theo chủ đề, học sinh được đánh giá ở mức độ nào về phẩm chất và năng lực chung"
+   ],
+   "dung": 1,
+   "giaiThich": "Cần trả lời câu hỏi: sau khi tham gia các hoạt động theo chủ đề, học sinh đạt được những yêu cầu cụ thể gì về năng lực đặc thù, góp phần hình thành phẩm chất và năng lực chung nào."
+  },
+  {
+   "muc": "5.6.1",
+   "mucDo": "Phủ định",
+   "hoi": "Khi diễn đạt mục tiêu, yêu cầu cần đạt của chủ đề, yêu cầu nào sau đây KHÔNG được nêu?",
+   "pa": [
+    "Yêu cầu cần đạt là của học sinh",
+    "Yêu cầu cần đạt cụ thể về phẩm chất, năng lực học sinh được hình thành qua chủ đề",
+    "Yêu cầu cần đạt được xác định theo quy định chung của nhà trường cho mọi chủ đề",
+    "Yêu cầu cần đạt ngắn gọn, rõ ràng, khả thi, quan sát, đo lường, đánh giá được"
+   ],
+   "dung": 2,
+   "giaiThich": "Cần đảm bảo: yêu cầu cần đạt là của học sinh; cụ thể về phẩm chất, năng lực hình thành qua chủ đề; được xác định ngắn gọn, rõ ràng, khả thi, quan sát, đo lường, đánh giá được."
+  },
+  {
+   "muc": "5.6.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Động từ nào mô tả cấp độ nhận thức “vận dụng” trong thiết kế mục tiêu HĐTN, HN (chương trình 2018)?",
+   "pa": [
+    "đánh giá được",
+    "có ý thức",
+    "làm quen được",
+    "nhận diện được"
+   ],
+   "dung": 2,
+   "giaiThich": "Đề 1, câu 46, theo lời giải in trong tài liệu: “làm quen được” là động từ mức vận dụng. Tài liệu ôn không in bảng động từ của chương trình, nên chưa giải thích được vì sao các phương án còn lại thuộc mức khác. Nên đối chiếu thêm bảng động từ trong Chương trình HĐTN, HN 2018."
+  },
+  {
+   "muc": "5.6.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Động từ nào mô tả cấp độ nhận thức “hiểu” trong thiết kế mục tiêu HĐTN, HN (chương trình 2018)?",
+   "pa": [
+    "kể được",
+    "miêu tả được",
+    "khảo sát được",
+    "phân tích được"
+   ],
+   "dung": 1,
+   "giaiThich": "Đề 2, câu 5, theo lời giải in trong tài liệu: “miêu tả được” là động từ mức hiểu. Tài liệu ôn không in bảng động từ của chương trình, nên chưa giải thích được vì sao các phương án còn lại thuộc mức khác. Nên đối chiếu thêm bảng động từ trong Chương trình HĐTN, HN 2018."
+  }
+ ]
+}

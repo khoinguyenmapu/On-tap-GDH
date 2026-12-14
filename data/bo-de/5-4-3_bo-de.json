@@ -1,0 +1,332 @@
+{
+ "id": "5-4-3_bo-de",
+ "ten": "Hình thức và phương pháp đánh giá kết quả hoạt động trải nghiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.4.3",
+   "mucDo": "Phủ định",
+   "hoi": "Công cụ đánh giá hoạt động trải nghiệm, hướng nghiệp nào KHÔNG thuộc phương pháp đánh giá sản phẩm của học sinh?",
+   "pa": [
+    "Bảng kiểm",
+    "Thang đánh giá",
+    "Bảng khảo sát",
+    "Phiếu đánh giá"
+   ],
+   "dung": 2,
+   "giaiThich": "Bảng khảo sát thuộc phương pháp khảo sát phản hồi của học sinh. Thang đánh giá, bảng kiểm, phiếu đánh giá là công cụ đánh giá sản phẩm."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức đánh giá kết quả hoạt động trải nghiệm gồm mấy hình thức?",
+   "pa": [
+    "Ba hình thức",
+    "Bốn hình thức",
+    "Một hình thức",
+    "Hai hình thức"
+   ],
+   "dung": 3,
+   "giaiThich": "Hình thức đánh giá kết quả hoạt động trải nghiệm gồm hai hình thức: đánh giá thường xuyên (đánh giá quá trình) và đánh giá định kì."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đánh giá thường xuyên (đánh giá quá trình) hoạt động trải nghiệm là gì?",
+   "pa": [
+    "Hoạt động đánh giá diễn ra trong tiến trình thực hiện các chủ đề hoạt động trải nghiệm theo yêu cầu cần đạt và biểu hiện cụ thể về phẩm chất, năng lực",
+    "Hoạt động đánh giá diễn ra sau khi kết thúc từng học kì để xếp loại kết quả hoạt động của học sinh",
+    "Hoạt động đánh giá diễn ra trước khi thực hiện chủ đề nhằm xác định nhận thức và kinh nghiệm của học sinh",
+    "Hoạt động đánh giá do cơ sở giáo dục tổ chức để phục vụ quản lí và phát triển chương trình"
+   ],
+   "dung": 0,
+   "giaiThich": "Đánh giá thường xuyên hay còn gọi là đánh giá quá trình là hoạt động đánh giá diễn ra trong tiến trình thực hiện các chủ đề hoạt động trải nghiệm theo yêu cầu cần đạt và biểu hiện cụ thể về phẩm chất, năng lực chung, năng lực đặc thù."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đánh giá thường xuyên nhằm cung cấp thông tin phản hồi cho ai và để làm gì?",
+   "pa": [
+    "Cho nhà quản lí, cha mẹ học sinh để kịp thời xếp loại, khen thưởng, thúc đẩy phong trào thi đua",
+    "Cho giáo viên, nhà quản lí để điều chỉnh chương trình giáo dục và kế hoạch năm học của nhà trường",
+    "Cho giáo viên, học sinh để kịp thời điều chỉnh quá trình giáo dục, hỗ trợ, thúc đẩy sự tiến bộ của học sinh",
+    "Cho học sinh, cha mẹ học sinh để hoàn thiện hồ sơ học tập và kết quả rèn luyện cuối năm"
+   ],
+   "dung": 2,
+   "giaiThich": "Đánh giá thường xuyên nhằm cung cấp thông tin phản hồi cho giáo viên, học sinh để kịp thời điều chỉnh quá trình giáo dục, hỗ trợ, thúc đẩy sự tiến bộ của học sinh."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp đánh giá kết quả hoạt động trải nghiệm gồm những phương pháp nào?",
+   "pa": [
+    "Trắc nghiệm; quan sát; thực nghiệm; đánh giá sản phẩm; đánh giá hồ sơ; trao đổi ý kiến của các bên liên quan",
+    "Trắc nghiệm; quan sát; khảo sát phản hồi của học sinh; đánh giá sản phẩm; đánh giá hồ sơ; trao đổi ý kiến của các bên liên quan",
+    "Trắc nghiệm; vấn đáp; khảo sát phản hồi của học sinh; đánh giá sản phẩm; đánh giá hồ sơ; kiểm tra viết",
+    "Quan sát; khảo sát phản hồi của học sinh; đánh giá sản phẩm; đánh giá hồ sơ; thi đua; trao đổi ý kiến"
+   ],
+   "dung": 1,
+   "giaiThich": "Các phương pháp cơ bản: trắc nghiệm; quan sát; khảo sát phản hồi của học sinh; đánh giá sản phẩm của học sinh; đánh giá hồ sơ hoạt động trải nghiệm của học sinh; trao đổi ý kiến của các bên liên quan."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phương pháp trắc nghiệm trong đánh giá hoạt động trải nghiệm dùng để đánh giá điều gì?",
+   "pa": [
+    "Nhận thức của học sinh về nội dung chủ đề, về cách thức và con đường thực hiện các chủ đề hoạt động trải nghiệm",
+    "Hành vi, thái độ của học sinh trong quá trình tham gia hoạt động trải nghiệm",
+    "Mức độ hài lòng của học sinh khi tham gia hoạt động trải nghiệm",
+    "Sự tiến bộ của học sinh thông qua tài liệu minh chứng của bản thân"
+   ],
+   "dung": 0,
+   "giaiThich": "Phương pháp trắc nghiệm dùng để đánh giá nhận thức của học sinh về nội dung chủ đề, về cách thức và con đường thực hiện các chủ đề (hiểu biết về bản thân, người khác, sự thay đổi môi trường, nghề nghiệp trong xã hội...)."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Các công cụ thường dùng trong phương pháp trắc nghiệm là gì?",
+   "pa": [
+    "Phiếu ghi chép sự kiện thường nhật, thang đo, bảng kiểm tra",
+    "Bảng kiểm, thang đánh giá, phiếu đánh giá theo tiêu chí",
+    "Phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát",
+    "Bảng hỏi tự luận ngắn, bảng hỏi đúng – sai, bảng câu hỏi trắc nghiệm khách quan"
+   ],
+   "dung": 3,
+   "giaiThich": "Các công cụ thường sử dụng trong phương pháp trắc nghiệm là bảng hỏi tự luận ngắn, bảng hỏi đúng – sai, bảng câu hỏi trắc nghiệm khách quan..."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp quan sát trong đánh giá hoạt động trải nghiệm là gì?",
+   "pa": [
+    "Cách thức giáo viên thu thập thông tin qua quan sát hành vi, thái độ của học sinh (quan sát quá trình) hoặc sản phẩm do học sinh làm ra (quan sát sản phẩm)",
+    "Cách thức giáo viên thu thập thông tin qua việc đo mức độ nhận thức của học sinh về chủ đề bằng bảng hỏi",
+    "Cách thức giáo viên thu thập thông tin qua tài liệu minh chứng cho sự tiến bộ của học sinh",
+    "Cách thức giáo viên thu thập thông tin qua việc trao đổi, thảo luận với các lực lượng giáo dục khác"
+   ],
+   "dung": 0,
+   "giaiThich": "Phương pháp quan sát là cách thức giáo viên thu thập thông tin thông qua quan sát hành vi, thái độ của học sinh (quan sát quá trình) hoặc sản phẩm do học sinh làm ra (quan sát sản phẩm)."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong hoạt động trải nghiệm, chủ thể của hoạt động quan sát có thể là những ai?",
+   "pa": [
+    "Chỉ giáo viên chủ nhiệm và giáo viên bộ môn",
+    "Giáo viên và nhà quản lí giáo dục các cấp",
+    "Học sinh và cha mẹ học sinh, không có giáo viên",
+    "Giáo viên, học sinh, cha mẹ học sinh và các lực lượng giáo dục khác"
+   ],
+   "dung": 3,
+   "giaiThich": "Trong hoạt động trải nghiệm, chủ thể của hoạt động quan sát có thể là giáo viên, học sinh, cha mẹ học sinh và các lực lượng giáo dục khác."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điền vào chỗ trống: \"Ưu điểm của phương pháp quan sát là (1)……; hạn chế là (2)……\"",
+   "pa": [
+    "Thu thập thông tin khách quan, toàn diện; nhưng mất nhiều thời gian xây dựng tiêu chí và phản hồi kết quả đến từng học sinh",
+    "Thu thập thông tin kịp thời, nhanh chóng; nhưng kết quả phụ thuộc nhiều vào yếu tố chủ quan của người quan sát, khối lượng không lớn, không toàn diện",
+    "Thu thập thông tin kịp thời, nhanh chóng; nhưng chịu tác động chủ quan từ phía học sinh và khó xác định mức độ nhận thức",
+    "Thu thập thông tin có hệ thống, chính xác; nhưng đòi hỏi nhiều công cụ và nhiều lực lượng tham gia đánh giá"
+   ],
+   "dung": 1,
+   "giaiThich": "Phương pháp quan sát giúp giáo viên thu thập thông tin kịp thời, nhanh chóng nhưng kết quả quan sát phụ thuộc nhiều vào yếu tố chủ quan của người quan sát; khối lượng quan sát không lớn, không toàn diện hoặc chỉ thu được những thông tin về biểu hiện trực tiếp, bề ngoài của đối tượng."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo viên có thể sử dụng mấy loại công cụ để thu thập thông tin khi quan sát và là những loại nào?",
+   "pa": [
+    "Ba loại: phiếu ghi chép các sự kiện thường nhật, bảng hỏi trắc nghiệm và bảng kiểm tra (bảng kiểm)",
+    "Hai loại: thang đo và bảng kiểm tra (bảng kiểm)",
+    "Ba loại: phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm tra (bảng kiểm)",
+    "Ba loại: phiếu phỏng vấn, thang đo và bảng kiểm tra (bảng kiểm)"
+   ],
+   "dung": 2,
+   "giaiThich": "Trong quan sát, giáo viên có thể sử dụng 3 loại công cụ: phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm tra (bảng kiểm)."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi sử dụng phương pháp quan sát, cần làm gì để đảm bảo tính chính xác cao?",
+   "pa": [
+    "Chỉ sử dụng một loại công cụ quan sát duy nhất để đảm bảo tính thống nhất",
+    "Xác định rõ mục đích, nội dung, trình tự, phương tiện quan sát và phối hợp với các phương pháp khác",
+    "Giao cho học sinh tự quan sát và ghi chép để đảm bảo tính khách quan",
+    "Quan sát với khối lượng lớn, toàn diện để đảm bảo thông tin đầy đủ"
+   ],
+   "dung": 1,
+   "giaiThich": "Khi sử dụng cần xác định rõ mục đích, nội dung, trình tự quan sát, phương tiện quan sát và sử dụng phối hợp với các phương pháp khác để đảm bảo tính chính xác cao."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phương pháp khảo sát phản hồi của học sinh được dùng với mục đích gì?",
+   "pa": [
+    "Đánh giá kết quả tham gia các hoạt động trải nghiệm của học sinh được thể hiện qua các sản phẩm",
+    "Đánh giá sự tiến bộ của học sinh thông qua tài liệu minh chứng do học sinh tự lưu giữ",
+    "Lấy thông tin phản hồi từ đối tượng khảo sát với mục đích nhất định, đo mức độ nhận thức, thái độ tham gia, mức độ quan tâm của học sinh",
+    "Đánh giá nhận thức của học sinh về nội dung chủ đề bằng các câu hỏi trắc nghiệm khách quan"
+   ],
+   "dung": 2,
+   "giaiThich": "Đây là phương pháp được sử dụng phổ biến khi cần lấy thông tin phản hồi từ đối tượng khảo sát với mục đích nhất định, đo mức độ nhận thức, thái độ tham gia, mức độ quan tâm của học sinh khi tham gia hoạt động trải nghiệm."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Công cụ thường dùng trong phương pháp khảo sát phản hồi của học sinh là gì?",
+   "pa": [
+    "Bảng hỏi, bảng khảo sát, phiếu khảo sát",
+    "Bảng kiểm, thang đo, phiếu ghi chép",
+    "Bảng kiểm, thang đánh giá, phiếu đánh giá theo tiêu chí",
+    "Phiếu phỏng vấn, thang đo, bảng khảo sát"
+   ],
+   "dung": 0,
+   "giaiThich": "Công cụ thường sử dụng là các bảng hỏi, bảng khảo sát, phiếu khảo sát...; các câu hỏi trong bảng hỏi được thiết kế theo kĩ thuật thiết kế câu hỏi trắc nghiệm khách quan."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp đánh giá sản phẩm của học sinh dùng để đánh giá điều gì?",
+   "pa": [
+    "Nhận thức của học sinh về nội dung chủ đề thông qua các bảng hỏi tự luận ngắn và trắc nghiệm",
+    "Mức độ tiến bộ của học sinh thông qua hồ sơ do học sinh tự ghi lại và lưu giữ",
+    "Thái độ, hành vi của học sinh trong quá trình tham gia hoạt động nhóm hoặc tập thể",
+    "Kết quả tham gia các hoạt động trải nghiệm của học sinh được thể hiện bằng các sản phẩm như bài viết, tranh vẽ, áp phích, album ảnh, đồ vật, sáng tác, mô hình, dự án nhỏ"
+   ],
+   "dung": 3,
+   "giaiThich": "Phương pháp đánh giá sản phẩm của học sinh đánh giá kết quả tham gia các hoạt động trải nghiệm được thể hiện bằng các sản phẩm như bài viết, tranh vẽ, poster, album ảnh, đồ vật, sáng tác, chế tạo, mô hình, trình bày, dự án nhỏ..."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi đánh giá sản phẩm học tập, cần đánh giá những gì?",
+   "pa": [
+    "Cả quá trình xây dựng và tạo sản phẩm, dựa trên ngữ cảnh cụ thể của hiện thực",
+    "Chỉ kết quả cuối cùng của sản phẩm, dựa trên tiêu chuẩn thống nhất cho mọi học sinh",
+    "Chỉ quá trình tham gia của học sinh, không cần xét đến chất lượng của sản phẩm",
+    "Cả sản phẩm và điểm số bài kiểm tra, dựa trên kết quả học tập các môn học"
+   ],
+   "dung": 0,
+   "giaiThich": "Các tiêu chí và tiêu chuẩn để đánh giá sản phẩm rất đa dạng; đánh giá sản phẩm được dựa trên ngữ cảnh cụ thể của hiện thực, cần đánh giá cả quá trình xây dựng và tạo sản phẩm học tập."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hạn chế của phương pháp đánh giá sản phẩm học tập là gì?",
+   "pa": [
+    "Thông tin thu được kịp thời nhưng không toàn diện, chỉ thu được những biểu hiện trực tiếp, bề ngoài",
+    "Không giúp học sinh tự đánh giá khả năng thực hiện và không gắn liền với thực tiễn",
+    "Còn chịu tác động chủ quan từ phía người đánh giá, đôi khi mất nhiều thời gian xây dựng tiêu chí, quan sát, phân tích, phản hồi kết quả đến từng học sinh",
+    "Khối lượng đánh giá lớn, đòi hỏi nhiều lực lượng tham gia và nhiều công cụ phức tạp"
+   ],
+   "dung": 2,
+   "giaiThich": "Phương pháp này còn chịu tác động chủ quan từ phía người đánh giá, đôi khi mất nhiều thời gian để xây dựng tiêu chí đánh giá, quan sát, phân tích, phản hồi kết quả đến từng học sinh."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Công cụ thường dùng trong phương pháp đánh giá sản phẩm học tập là gì?",
+   "pa": [
+    "Bảng hỏi, bảng khảo sát, phiếu khảo sát",
+    "Phiếu ghi chép sự kiện thường nhật, thang đo, bảng kiểm tra",
+    "Bảng hỏi tự luận ngắn, bảng hỏi đúng – sai, bảng trắc nghiệm",
+    "Bảng kiểm, thang đánh giá, phiếu đánh giá theo tiêu chí"
+   ],
+   "dung": 3,
+   "giaiThich": "Công cụ thường sử dụng trong đánh giá sản phẩm học tập là bảng kiểm, thang đánh giá, phiếu đánh giá theo tiêu chí..."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Một sản phẩm học tập thường được đánh giá dựa trên các tiêu chuẩn, tiêu chí nào?",
+   "pa": [
+    "Nội dung, hình thức, thời gian hoàn thành, kinh phí thực hiện; mỗi tiêu chí chia thành các mức độ đạt, không đạt",
+    "Nội dung, hình thức, bài thuyết trình hoặc mô tả về sản phẩm, hiệu quả của sản phẩm; mỗi tiêu chí chia thành các mức độ với chỉ báo cụ thể",
+    "Nội dung, hình thức, thái độ tham gia của học sinh, hiệu quả của sản phẩm; mỗi tiêu chí chấm điểm theo thang 10",
+    "Nội dung, tính sáng tạo, bài thuyết trình hoặc mô tả sản phẩm, kết quả học tập; mỗi tiêu chí chia thành ba mức độ"
+   ],
+   "dung": 1,
+   "giaiThich": "Thông thường một sản phẩm học tập được đánh giá dựa trên các tiêu chuẩn, tiêu chí về nội dung, hình thức sản phẩm, bài thuyết trình hoặc mô tả về sản phẩm và hiệu quả của sản phẩm; mỗi tiêu chí được chia thành các mức độ cụ thể từ cao đến thấp với những chỉ báo cụ thể."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp đánh giá hồ sơ hoạt động trải nghiệm của học sinh là phương pháp như thế nào?",
+   "pa": [
+    "Đánh giá thông qua quan sát hành vi, thái độ của học sinh trong quá trình tham gia hoạt động",
+    "Đánh giá thông qua bảng hỏi để đo mức độ nhận thức và thái độ tham gia của học sinh",
+    "Đánh giá thông qua việc các bên liên quan thảo luận và thống nhất đưa ra nhận định về học sinh",
+    "Đánh giá thông qua tài liệu minh chứng cho sự tiến bộ của học sinh, trong đó học sinh tự đánh giá bản thân, tự ghi lại kết quả, đối chiếu với mục tiêu đã đặt ra"
+   ],
+   "dung": 3,
+   "giaiThich": "Đây là phương pháp đánh giá thông qua tài liệu minh chứng (hồ sơ) cho sự tiến bộ của học sinh, trong đó học sinh tự đánh giá bản thân, tự ghi lại kết quả trong quá trình tham gia, tự đánh giá, đối chiếu với mục tiêu học tập đã đặt ra để nhận thấy sự tiến bộ hoặc chưa tiến bộ, tìm nguyên nhân và cách khắc phục."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hồ sơ tham gia hoạt động trải nghiệm có vai trò gì?",
+   "pa": [
+    "Như một căn cứ để xếp loại học lực của học sinh",
+    "Như một bằng chứng về quá trình học tập trải nghiệm của học sinh",
+    "Như một tài liệu để giáo viên đối chiếu với kế hoạch giáo dục",
+    "Như một sản phẩm cuối cùng của chủ đề hoạt động trải nghiệm"
+   ],
+   "dung": 1,
+   "giaiThich": "Hồ sơ tham gia hoạt động trải nghiệm như một bằng chứng về quá trình học tập trải nghiệm của học sinh; học sinh tự lưu giữ những sản phẩm minh chứng cùng với lời nhận xét của giáo viên và bạn học."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi đánh giá toàn bộ hồ sơ, giáo viên phải xây dựng loại tiêu chí nào?",
+   "pa": [
+    "Các tiêu chí tổng quát so sánh các bài làm trước và sau nó để đánh giá tổng thể các sản phẩm trong hồ sơ",
+    "Các tiêu chí riêng cho từng sản phẩm, tách biệt với nhau để đánh giá từng sản phẩm độc lập",
+    "Các tiêu chí về nội dung và hình thức của sản phẩm cuối cùng được đưa vào hồ sơ",
+    "Các tiêu chí do học sinh tự xây dựng, giáo viên chỉ tham khảo và không điều chỉnh"
+   ],
+   "dung": 0,
+   "giaiThich": "Các tiêu chí đánh giá từng sản phẩm trong hồ sơ cũng giống như tiêu chí trong bảng kiểm hay rubric; đối với đánh giá toàn bộ hồ sơ, giáo viên phải xây dựng các tiêu chí tổng quát so sánh các bài làm trước và sau nó để đánh giá tổng thể các sản phẩm."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Học sinh tham gia vào quá trình đánh giá bằng hồ sơ như thế nào?",
+   "pa": [
+    "Chỉ nộp hồ sơ cho giáo viên và chờ nhận xét, đánh giá của giáo viên về từng sản phẩm",
+    "Tham gia xây dựng tiêu chí đánh giá và chấm điểm sản phẩm của các bạn trong lớp",
+    "Tham gia lựa chọn một số sản phẩm đưa vào hồ sơ, suy ngẫm và viết cảm nghĩ ngắn về những thay đổi, tự đánh giá từng sản phẩm của mình",
+    "Lựa chọn toàn bộ sản phẩm đã thực hiện đưa vào hồ sơ và nhận xét của cha mẹ học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Học sinh phải được tham gia vào quá trình đánh giá bằng hồ sơ: tham gia lựa chọn một số sản phẩm, công việc đã tiến hành đưa vào hồ sơ; suy ngẫm và viết những cảm nghĩ ngắn về những thay đổi so với giai đoạn trước; tự đánh giá từng sản phẩm; trao đổi ý kiến với giáo viên."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp trao đổi ý kiến của các bên liên quan là phương pháp như thế nào?",
+   "pa": [
+    "Học sinh tự đánh giá bản thân qua hồ sơ, tự ghi lại kết quả và đối chiếu với mục tiêu học tập",
+    "Các bên liên quan đến chủ đề hoạt động trải nghiệm, trực tiếp là giáo viên và học sinh, cùng thảo luận và thống nhất đưa ra nhận định về học sinh",
+    "Giáo viên quan sát hành vi, thái độ của học sinh và ghi chép lại các sự kiện thường nhật",
+    "Giáo viên lấy thông tin phản hồi từ học sinh qua bảng hỏi, bảng khảo sát, phiếu khảo sát"
+   ],
+   "dung": 1,
+   "giaiThich": "Phương pháp trao đổi ý kiến của các bên đòi hỏi các bên có liên quan đến chủ đề hoạt động trải nghiệm, trực tiếp là giáo viên và học sinh, cùng thảo luận và thống nhất đưa ra nhận định về học sinh."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phương pháp trao đổi ý kiến của các bên sử dụng những công cụ nào?",
+   "pa": [
+    "Phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí",
+    "Phiếu ghi chép sự kiện thường nhật, thang đo, bảng kiểm tra, hồ sơ học tập",
+    "Bảng hỏi đúng – sai, bảng trắc nghiệm khách quan, bảng khảo sát, hồ sơ học tập",
+    "Phiếu phỏng vấn, nhật kí lớp, thang đo, bảng kiểm, sản phẩm học tập"
+   ],
+   "dung": 0,
+   "giaiThich": "Phương pháp này sử dụng các công cụ như phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí..."
+  }
+ ]
+}

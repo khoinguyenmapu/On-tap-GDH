@@ -1,0 +1,397 @@
+{
+ "id": "3-1-2_bo-de",
+ "ten": "Đặc điểm của hoạt động giáo dục",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "3.1.2",
+   "mucDo": "Tình huống",
+   "hoi": "Học sinh thời công nghệ 4.0 vừa nghe lời dạy của cha mẹ, thầy cô, vừa tiếp xúc tư tưởng tích cực lẫn sai trái trên mạng xã hội. Điều này phản ánh rõ nhất đặc điểm nào của hoạt động giáo dục?",
+   "pa": [
+    "Tính phức hợp",
+    "Tính lâu dài",
+    "Tính mục đích",
+    "Tính thống nhất biện chứng"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhiều nguồn tác động cùng lúc là biểu hiện tính phức hợp. Tính lâu dài nói về thời gian; tính mục đích là hướng tới mục tiêu xác định."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Tình huống",
+   "hoi": "Khi thiết kế bài dạy về “Bạo lực học đường”, cô A ghi rõ phẩm chất và năng lực học sinh cần đáp ứng. Điều này phản ánh rõ nhất đặc điểm nào của hoạt động giáo dục?",
+   "pa": [
+    "Tính cá biệt",
+    "Tính thống nhất biện chứng",
+    "Tính mục đích",
+    "Tính lâu dài"
+   ],
+   "dung": 2,
+   "giaiThich": "Xác định trước phẩm chất, năng lực cần đạt là thể hiện tính mục đích của hoạt động giáo dục."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đặc điểm \"tính mục đích\" của hoạt động giáo dục thể hiện ở chỗ nào?",
+   "pa": [
+    "Mỗi tác động của lực lượng giáo dục đến học sinh đều phải phù hợp với đặc điểm riêng của từng em",
+    "Mỗi tác động của lực lượng giáo dục đến học sinh đều phải được thống nhất giữa nhà trường, gia đình, xã hội",
+    "Mỗi tác động của lực lượng giáo dục đến học sinh đều hướng tới mục đích giáo dục",
+    "Mỗi tác động của lực lượng giáo dục đến học sinh đều phải được đánh giá và điều chỉnh liên tục"
+   ],
+   "dung": 2,
+   "giaiThich": "Khái niệm hoạt động giáo dục đã tự nói lên tính mục đích: mỗi tác động của giáo viên, cha mẹ... đến học sinh đều hướng tới mục đích giáo dục."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Mục đích giáo dục là gì theo tài liệu?",
+   "pa": [
+    "Hệ thống kinh nghiệm xã hội cần truyền thụ cho học sinh",
+    "Mô hình nhân cách cần hình thành cho học sinh",
+    "Kết quả cần đạt về tri thức, kĩ năng của học sinh",
+    "Kế hoạch hoạt động giáo dục của nhà trường"
+   ],
+   "dung": 1,
+   "giaiThich": "Mục đích giáo dục là mô hình nhân cách cần hình thành cho học sinh, thể hiện những yêu cầu cần đạt về phẩm chất, năng lực phù hợp mỗi giai đoạn phát triển nhân cách theo từng cấp học."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục đích giáo dục, mục tiêu giáo dục có thể khác nhau theo những yếu tố nào?",
+   "pa": [
+    "Mỗi quốc gia, mỗi thời kì, mỗi cấp học",
+    "Mỗi quốc gia, mỗi nhà trường, mỗi lớp học",
+    "Mỗi thời kì, mỗi cấp học, mỗi môn học",
+    "Mỗi quốc gia, mỗi dân tộc, mỗi cấp học"
+   ],
+   "dung": 0,
+   "giaiThich": "Ở mỗi quốc gia khác nhau, mỗi thời kì khác nhau, mỗi cấp học khác nhau có thể có mục đích giáo dục, mục tiêu giáo dục khác nhau."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nhà giáo dục quán triệt mục đích, mục tiêu giáo dục để làm gì?",
+   "pa": [
+    "Xác định cụ thể nội dung, phương pháp cần dùng để hình thành phẩm chất, năng lực của học sinh",
+    "Xác định cụ thể tiêu chí để đánh giá kết quả về phẩm chất, năng lực của học sinh",
+    "Xác định cụ thể mục tiêu, yêu cầu cần đạt về phẩm chất, năng lực của học sinh cho các hoạt động giáo dục cụ thể",
+    "Xác định cụ thể kế hoạch hoạt động cho từng học sinh theo đặc điểm phẩm chất, năng lực"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhà giáo dục quán triệt mục đích, mục tiêu giáo dục để xác định cụ thể mục tiêu, yêu cầu cần đạt về phẩm chất, năng lực của học sinh cho các hoạt động giáo dục cụ thể."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động giáo dục học sinh có những đặc điểm nào theo tài liệu?",
+   "pa": [
+    "Tính mục đích; tính phức hợp; tính lâu dài và liên tục; tính cá biệt",
+    "Tính mục đích; tính phổ biến; tính lâu dài và liên tục; tính tổng thể",
+    "Tính mục đích; tính phức hợp, lâu dài và liên tục; tính cá biệt; tính giai cấp",
+    "Tính mục đích; tính phức hợp, lâu dài và liên tục; tính cá biệt; tính tổng thể thống nhất"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu bốn đặc điểm: 1) tính mục đích; 2) tính phức hợp, lâu dài và liên tục; 3) tính cá biệt; 4) hoạt động giáo dục tổng thể là sự thống nhất của hoạt động dạy học, giáo dục, trải nghiệm và tự giáo dục. Tính phổ biến, tính giai cấp là tính chất của giáo dục ở Phần 2."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tính phức hợp của hoạt động giáo dục thể hiện ở việc học sinh chịu ảnh hưởng từ những nhân tố nào?",
+   "pa": [
+    "Nhiều nhân tố từ nhà trường, tập thể lớp và nhóm bạn",
+    "Nhiều nhân tố từ giáo viên, cha mẹ và phương tiện thông tin",
+    "Nhiều nhân tố từ nhà trường, gia đình và bản thân học sinh",
+    "Nhiều nhân tố từ nhà trường, gia đình và xã hội"
+   ],
+   "dung": 3,
+   "giaiThich": "Học sinh luôn chịu ảnh hưởng và tác động của nhiều nhân tố khác nhau từ nhà trường, gia đình và xã hội."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong xã hội, những nhân tố ảnh hưởng đến học sinh theo tài liệu gồm những gì?",
+   "pa": [
+    "Cộng đồng, tổ chức xã hội, ông bà, cha mẹ, phương tiện thông tin đại chúng",
+    "Cộng đồng, tổ chức xã hội, bạn bè trong lớp, nếp sống và điều kiện kinh tế",
+    "Cộng đồng, tổ chức xã hội, nhóm bạn, phương tiện thông tin đại chúng, phim ảnh, sách báo",
+    "Cộng đồng, tổ chức Đoàn – Đội, nhóm bạn, phương tiện thông tin đại chúng"
+   ],
+   "dung": 2,
+   "giaiThich": "Trong xã hội có ảnh hưởng của cộng đồng, các tổ chức xã hội, nhóm bạn, phương tiện thông tin đại chúng, phim ảnh, sách báo...; ông bà, cha mẹ, nếp sống, điều kiện kinh tế thuộc gia đình."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong gia đình, nhân tố nào ảnh hưởng đến học sinh theo tài liệu?",
+   "pa": [
+    "Ông bà, cha mẹ, anh em, nhóm bạn, điều kiện kinh tế của gia đình",
+    "Ông bà, cha mẹ, anh em, nếp sống, điều kiện kinh tế, chính trị của gia đình",
+    "Ông bà, cha mẹ, họ hàng, nếp sống, các tổ chức xã hội địa phương",
+    "Cha mẹ, anh em, nếp sống, phim ảnh, sách báo, điều kiện kinh tế"
+   ],
+   "dung": 1,
+   "giaiThich": "Trong gia đình có tác động của ông bà, cha, mẹ, anh em, của nếp sống, điều kiện kinh tế, chính trị của gia đình."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "\"Lực nhiễu\" trong hoạt động giáo dục là gì?",
+   "pa": [
+    "Những tác động tiêu cực, tự phát, mâu thuẫn gây khó khăn, thậm chí vô hiệu hoá tác động có mục đích của nhà giáo dục",
+    "Những tác động tiêu cực, có tổ chức của các lực lượng ngoài nhà trường nhằm đối lập với nhà giáo dục",
+    "Những tác động tự phát của gia đình làm giảm hiệu quả tác động có mục đích của nhà trường",
+    "Những khó khăn do đặc điểm riêng của học sinh làm giảm hiệu quả tác động của nhà giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Các tác động có thể tiêu cực, tự phát, mâu thuẫn, tạo ra những \"lực nhiễu\" gây khó khăn cho nhà giáo dục, thậm chí \"vô hiệu hoá\" các tác động có mục đích của nhà giáo dục."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì có \"lực nhiễu\", nhà giáo dục cần làm gì đối với các lực lượng giáo dục?",
+   "pa": [
+    "Hạn chế các tác động giáo dục của các lực lượng ngoài nhà trường đến học sinh",
+    "Tăng cường kiểm soát các mối quan hệ của học sinh với gia đình và xã hội",
+    "Thống nhất các yêu cầu giáo dục của nhà trường và loại bỏ các tác động tự phát",
+    "Thống nhất các yêu cầu và các tác động giáo dục của các lực lượng theo hướng tích cực"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu kết luận cần thống nhất các yêu cầu và các tác động giáo dục của các lực lượng giáo dục theo hướng tích cực."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Sự hình thành và phát triển nhân cách là một quá trình kéo dài trong khoảng thời gian nào?",
+   "pa": [
+    "Từ khi con người đến trường cho đến khi hoàn thành giáo dục phổ thông",
+    "Từ khi con người chào đời cho đến cuối cuộc đời",
+    "Từ khi con người chào đời cho đến khi trưởng thành về sinh học",
+    "Từ khi con người đến tuổi đi học cho đến cuối cuộc đời"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu đó là quá trình lâu dài, kể từ khi con người chào đời cho đến cuối cuộc đời."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, kết quả của giáo dục được đánh giá như thế nào?",
+   "pa": [
+    "Chủ yếu ở mức độ nhận thức chuẩn mực, còn tình cảm, niềm tin được đánh giá về sau",
+    "Không chỉ ở mức độ nhận thức chuẩn mực mà còn ở thành tích học tập và hành vi trong nhà trường",
+    "Không chỉ ở mức độ nhận thức chuẩn mực mà còn ở tình cảm, niềm tin, kĩ năng, hành vi, năng lực thực hiện tương ứng",
+    "Chủ yếu ở hành vi, năng lực thực hiện, còn nhận thức, tình cảm chỉ là điều kiện"
+   ],
+   "dung": 2,
+   "giaiThich": "Kết quả của giáo dục không chỉ được đánh giá ở việc học sinh nhận thức đến mức độ nào hệ thống các yêu cầu của chuẩn mực mà còn thể hiện ở tình cảm, niềm tin, kĩ năng, hành vi, năng lực thực hiện tương ứng."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong quá trình hình thành nhân cách, hoạt động giáo dục phải giải quyết những mâu thuẫn nào?",
+   "pa": [
+    "Giữa cái mới và cái cũ, cái tiến bộ và lạc hậu",
+    "Giữa yêu cầu khách quan và nhu cầu chủ quan, lí trí và tình cảm",
+    "Giữa tác động của giáo viên và tác động của gia đình, xã hội",
+    "Giữa mục tiêu giáo dục và điều kiện thực hiện của nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động giáo dục là quá trình hình thành và phát triển biện chứng nhân cách, trong đó phải giải quyết các mâu thuẫn giữa cái mới và cái cũ, cái tiến bộ và lạc hậu... Mâu thuẫn \"yêu cầu khách quan – phẩm chất, năng lực chủ quan; lí trí – tình cảm – hành vi\" thuộc tính cá biệt."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nếu trong một giai đoạn nào đó thiếu sự quan tâm chỉ bảo của nhà giáo dục và học sinh thiếu ý chí, nghị lực thì có thể xảy ra điều gì?",
+   "pa": [
+    "Kết quả giáo dục đã đạt vẫn giữ nguyên nhưng học sinh phát triển chậm lại",
+    "Kết quả giáo dục đã đạt có thể mất đi, thậm chí học sinh tiêm nhiễm thói hư, tật xấu",
+    "Kết quả giáo dục đã đạt có thể mất đi nhưng học sinh dễ dàng được giáo dục lại",
+    "Kết quả giáo dục đã đạt không đổi, học sinh tự điều chỉnh bằng tự giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu kết quả giáo dục có thể mất đi, thậm chí học sinh có thể tiêm nhiễm các thói hư, tật xấu, dẫn đến tình trạng \"khó giáo dục\"."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Quá trình giáo dục lại có đặc điểm gì?",
+   "pa": [
+    "Khó khăn, chỉ cần hình thành cái mới, phải chọn phương pháp thống nhất cho mọi học sinh",
+    "Ít khó khăn, vừa xoá bỏ cái cũ vừa hình thành cái mới, dùng phương pháp thông thường",
+    "Khó khăn, vừa xoá bỏ cái cũ vừa hình thành cái mới, phải chọn phương pháp đặc thù, thích hợp",
+    "Khó khăn, vừa xoá bỏ cái cũ vừa hình thành cái mới, giao cho gia đình thực hiện"
+   ],
+   "dung": 2,
+   "giaiThich": "Quá trình giáo dục lại là quá trình khó khăn, vừa xoá bỏ cái cũ, lại vừa hình thành cái mới phù hợp hơn, phải lựa chọn những phương pháp giáo dục đặc thù, thích hợp."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tính cá biệt của hoạt động giáo dục xuất phát từ điều gì?",
+   "pa": [
+    "Mỗi học sinh có năng lực, sở thích riêng nên không cần tuân theo các đặc điểm chung của lứa tuổi",
+    "Mỗi lớp học có mục tiêu, nội dung riêng nên hoạt động giáo dục phải khác nhau theo từng lớp",
+    "Mỗi học sinh có hoàn cảnh gia đình riêng nên nhà giáo dục chỉ cần quan tâm đến điều kiện gia đình",
+    "Ngoài đặc điểm chung của lứa tuổi, mỗi học sinh có đặc điểm tâm – sinh lí, hoàn cảnh, trình độ nhận thức, vốn sống, niềm tin, thói quen riêng"
+   ],
+   "dung": 3,
+   "giaiThich": "Tính cá biệt: ngoài đặc điểm chung của lứa tuổi, mỗi học sinh đều có đặc điểm tâm – sinh lí riêng, hoàn cảnh và điều kiện cụ thể, trình độ nhận thức, vốn sống, vốn kinh nghiệm, niềm tin và thói quen riêng."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tính cá biệt, nhà giáo dục cần tuyệt đối tránh điều gì?",
+   "pa": [
+    "Cách dạy học, giáo dục rập khuôn, máy móc, hình thức",
+    "Cách dạy học, giáo dục nghiêm khắc, kỉ luật, hình thức",
+    "Cách dạy học, giáo dục thiếu kế hoạch, tự phát, hình thức",
+    "Cách dạy học, giáo dục theo nhóm, tập thể, rập khuôn"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhà giáo dục cần có những tác động riêng phù hợp với từng đối tượng, từng tình huống, tuyệt đối tránh cách dạy học, giáo dục rập khuôn, máy móc, hình thức."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động giáo dục của giáo viên đạt hiệu quả cao khi nào?",
+   "pa": [
+    "Phù hợp với mục tiêu giáo dục và kế hoạch giáo dục của nhà trường",
+    "Được sự phối hợp, hỗ trợ của cha mẹ học sinh và các lực lượng xã hội",
+    "Kích thích và thống nhất với hoạt động tự giáo dục của học sinh",
+    "Được đánh giá, điều chỉnh liên tục theo kết quả rèn luyện của học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Hoạt động giáo dục của giáo viên chỉ đạt hiệu quả cao nếu kích thích và thống nhất với hoạt động tự giáo dục của học sinh; ngược lại vai trò chủ thể của học sinh đạt hiệu quả cao khi có sự định hướng của giáo viên."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vai trò chủ thể và hoạt động tự giáo dục của học sinh đạt hiệu quả cao khi nào?",
+   "pa": [
+    "Có sự thống nhất của các lực lượng giáo dục",
+    "Có sự điều chỉnh của nhà trường",
+    "Có sự tham gia của tập thể học sinh",
+    "Có sự định hướng của giáo viên"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu vai trò chủ thể và hoạt động tự giáo dục của học sinh đạt hiệu quả cao khi có sự định hướng của giáo viên."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điền vào chỗ trống: \"Hoạt động giáo dục bao giờ cũng diễn ra trong (1)……, nên ngoài từng cá nhân, giáo viên cần chú ý (2)……\"",
+   "pa": [
+    "Những kế hoạch nhất định, nhiệm vụ cụ thể; chú ý nội dung, chương trình, phương pháp cụ thể",
+    "Những tình huống nhất định, mâu thuẫn và xung đột cụ thể; chú ý tình huống, hoàn cảnh, môi trường cụ thể",
+    "Những tập thể nhất định, quan hệ cụ thể; chú ý nhóm bạn, gia đình, cộng đồng cụ thể",
+    "Những mục tiêu nhất định, yêu cầu cụ thể; chú ý chuẩn mực, quy định, kỉ luật cụ thể"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động giáo dục diễn ra trong những tình huống nhất định, những mâu thuẫn cụ thể và giải quyết những xung đột cụ thể giữa yêu cầu khách quan và phẩm chất, năng lực chủ quan, giữa lí trí, tình cảm và hành vi của học sinh; nên giáo viên chú ý tình huống, hoàn cảnh, môi trường dạy học, giáo dục cụ thể."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động giáo dục tổng thể là một hệ thống như thế nào so với các hoạt động giáo dục bộ phận?",
+   "pa": [
+    "Hệ thống lớn (vĩ mô) bao gồm những hệ thống nhỏ (vi mô)",
+    "Hệ thống nhỏ (vi mô) nằm trong những hệ thống lớn (vĩ mô)",
+    "Hệ thống lớn (vĩ mô) độc lập với những hệ thống nhỏ (vi mô)",
+    "Hệ thống tương đương (vĩ mô) với những hệ thống bộ phận (vĩ mô)"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động giáo dục tổng thể là một hệ thống lớn (vĩ mô) bao gồm những hệ thống nhỏ (vi mô) là các hoạt động giáo dục bộ phận."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Các hoạt động giáo dục bộ phận trong hoạt động giáo dục tổng thể gồm những hoạt động nào?",
+   "pa": [
+    "Hoạt động dạy học; hoạt động giáo dục, trải nghiệm trong nhà trường; hoạt động tự giáo dục của học sinh",
+    "Hoạt động dạy học; hoạt động giáo dục ngoài giờ; hoạt động của gia đình; hoạt động tự giáo dục",
+    "Hoạt động dạy học; hoạt động giáo dục, trải nghiệm; hoạt động quản lí của nhà trường",
+    "Hoạt động giảng dạy; hoạt động học tập; hoạt động tự giáo dục của học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Gồm hoạt động dạy học, hoạt động giáo dục, trải nghiệm trong nhà trường và hoạt động tự giáo dục của học sinh."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Các hoạt động giáo dục bộ phận có quan hệ với nhau như thế nào?",
+   "pa": [
+    "Thống nhất, hỗ trợ, đồng nhất với nhau nên không có tính độc lập",
+    "Độc lập hoàn toàn với nhau, mỗi hoạt động thực hiện chức năng riêng",
+    "Thống nhất, hỗ trợ, có thể thâm nhập vào nhau nhưng không đồng nhất mà có tính độc lập tương đối",
+    "Thống nhất, hỗ trợ, có thể thâm nhập vào nhau và đồng nhất về chức năng"
+   ],
+   "dung": 2,
+   "giaiThich": "Các hoạt động bộ phận thống nhất, có mối quan hệ mật thiết, hỗ trợ nhau, có thể thâm nhập vào nhau, nhưng không đồng nhất mà có tính độc lập tương đối."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Chức năng trội của hoạt động dạy học là gì?",
+   "pa": [
+    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng sống, phát triển năng lực tâm lí – xã hội",
+    "Tổ chức, hướng dẫn học sinh tự học, tự rèn luyện kĩ năng, kĩ xảo, phát triển năng lực chung của nhân cách",
+    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống tri thức khoa học, rèn luyện hành vi, phát triển phẩm chất của nhân cách",
+    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống tri thức khoa học, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực chuyên môn đặc thù trong các môn học"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động dạy học có chức năng trội là tổ chức, hướng dẫn học sinh lĩnh hội hệ thống tri thức khoa học, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực chuyên môn đặc thù trong các môn học, góp phần phát triển phẩm chất và năng lực chung. Phương án thứ nhất là chức năng trội của hoạt động trải nghiệm, hướng nghiệp và hoạt động giáo dục khác."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Chức năng trội của hoạt động trải nghiệm, hướng nghiệp cùng các hoạt động giáo dục khác là gì?",
+   "pa": [
+    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống tri thức khoa học, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực chuyên môn đặc thù",
+    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng sống, phát triển năng lực tâm lí – xã hội",
+    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực chuyên môn",
+    "Tổ chức, hướng dẫn học sinh hình thành hệ thống giá trị, rèn luyện kĩ năng sống, phát triển năng lực tự học, tự giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Chức năng trội của hoạt động trải nghiệm, hướng nghiệp cùng các hoạt động giáo dục khác là tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng sống, phát triển năng lực tâm lí – xã hội."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hai hoạt động dạy học và hoạt động trải nghiệm – giáo dục gắn bó chặt chẽ và tác động biện chứng với hoạt động nào nhằm phát triển toàn diện phẩm chất, năng lực học sinh?",
+   "pa": [
+    "Hoạt động tự giáo dục của học sinh",
+    "Hoạt động quản lí của nhà trường",
+    "Hoạt động phối hợp của gia đình",
+    "Hoạt động đánh giá của giáo viên"
+   ],
+   "dung": 0,
+   "giaiThich": "Hai hoạt động này gắn bó chặt chẽ và có tác động biện chứng với hoạt động tự giáo dục của học sinh nhằm thực hiện mục đích giáo dục phát triển toàn diện phẩm chất và năng lực học sinh."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động giáo dục tổng thể và các hoạt động bộ phận ở trường phổ thông là một hệ thống thống nhất của những thành tố nào?",
+   "pa": [
+    "Chủ thể và đối tượng, mục tiêu, nội dung, phương pháp, hình thức, kết quả, đánh giá giáo dục",
+    "Chủ thể, mục tiêu, nội dung, phương thức tổ chức, đánh giá, môi trường và điều kiện giáo dục",
+    "Chủ thể và đối tượng, mục tiêu, nội dung, phương thức tổ chức, kết quả, môi trường và điều kiện giáo dục",
+    "Chủ thể và đối tượng, mục đích, nội dung, phương thức tổ chức, kết quả, điều kiện giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Các thành tố gồm chủ thể và đối tượng giáo dục, mục tiêu, nội dung, phương thức tổ chức, kết quả, môi trường và điều kiện giáo dục."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Tình huống",
+   "hoi": "Trong giờ sinh hoạt lớp, cô giáo thấy một học sinh thờ ơ trước lời góp ý chung, nên đã trao đổi riêng, tìm hiểu hoàn cảnh và chọn cách tác động khác với cả lớp. Cô vận dụng đặc điểm nào?",
+   "pa": [
+    "Tính mục đích",
+    "Tính phức hợp, lâu dài và liên tục",
+    "Tính tổng thể, thống nhất",
+    "Tính cá biệt"
+   ],
+   "dung": 3,
+   "giaiThich": "Cô chọn tác động riêng phù hợp từng học sinh, từng tình huống, đúng yêu cầu của tính cá biệt."
+  }
+ ]
+}

@@ -1,0 +1,761 @@
+{
+ "id": "2-1-1_ban-chat-giao-duc",
+ "ten": "Giáo dục là hiện tượng xã hội đặc biệt – Bản chất của giáo dục",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, lúc ban đầu giáo dục xuất hiện dưới dạng nào?",
+   "pa": [
+    "Hiện tượng tự phát, qua quan sát, bắt chước ngay trong lao động",
+    "Hiện tượng tự phát, qua ca dao, tục ngữ, truyền thuyết, truyện kể",
+    "Hoạt động tổ chức chuyên biệt, có chương trình, kế hoạch khoa học",
+    "Hoạt động tự giác, có tổ chức, có mục đích, nội dung, phương pháp"
+   ],
+   "dung": 0,
+   "giaiThich": "Ban đầu giáo dục là hiện tượng tự phát, theo lối quan sát, bắt chước trong lao động. “Hoạt động tự giác, có tổ chức…” là giai đoạn về sau; “tổ chức chuyên biệt, có chương trình, kế hoạch” là khi xã hội ngày càng biến đổi; ca dao, tục ngữ là nơi ghi lại kinh nghiệm giáo dục (mục hình thành Giáo dục học), không phải dạng xuất hiện ban đầu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo dục tự phát ban đầu diễn ra ngay trong quá trình nào?",
+   "pa": [
+    "Lao động của con người: săn bắt, hái lượm, chăn nuôi, trồng trọt",
+    "Đấu tranh sinh tồn: chống thú dữ, thiên tai, chiến tranh",
+    "Đời sống gia đình: ca dao, tục ngữ, truyền thuyết, truyện kể",
+    "Sinh hoạt cộng đồng: lễ hội, tín ngưỡng, nghi lễ, phong tục"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu giáo dục tự phát diễn ra trong quá trình lao động (săn bắt, hái lượm, chăn nuôi, trồng trọt…). Ca dao, tục ngữ, truyền thuyết, truyện kể là kho tàng ghi lại kinh nghiệm giáo dục (mục hình thành Giáo dục học); lễ hội hay đấu tranh sinh tồn không được tài liệu nêu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, khi nào giáo dục trở thành hoạt động được tổ chức chuyên biệt?",
+   "pa": [
+    "Khi giai cấp thống trị giành độc quyền về giáo dục",
+    "Khi xã hội loài người ngày càng biến đổi, phát triển",
+    "Khi Giáo dục học tách khỏi Triết học thành khoa học",
+    "Khi xuất hiện cơ quan chuyên đưa trẻ vào cuộc sống"
+   ],
+   "dung": 1,
+   "giaiThich": "Xã hội loài người ngày càng biến đổi, phát triển thì giáo dục cũng phát triển và trở thành hoạt động được tổ chức chuyên biệt. Độc quyền giáo dục thuộc tính giai cấp; tách khỏi Triết học và nhu cầu xây dựng cơ quan chuyên đưa trẻ vào cuộc sống thuộc mục hình thành, phát triển của Giáo dục học."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động giáo dục được tổ chức chuyên biệt có những dấu hiệu nào?",
+   "pa": [
+    "Chương trình, kế hoạch, đội ngũ giáo viên, trường lớp",
+    "Mục đích, nội dung, phương pháp, kiểm tra đánh giá",
+    "Chương trình, kế hoạch, nội dung, phương pháp khoa học",
+    "Mục đích, chương trình, hình thức, phương tiện dạy học"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu ghi giáo dục chuyên biệt “có chương trình, kế hoạch, có nội dung, phương pháp khoa học”. Bộ “có tổ chức, có mục đích, nội dung và phương pháp” là dấu hiệu của giai đoạn hoạt động tự giác trước đó; các bộ còn lại thêm yếu tố không có trong tài liệu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo dục là hoạt động truyền thụ và lĩnh hội kinh nghiệm xã hội từ thế hệ trước cho thế hệ sau nhằm mục đích gì?",
+   "pa": [
+    "Chuẩn bị cho thế hệ sau tiếp tục học tập và tham gia lao động",
+    "Chuẩn bị cho thế hệ sau tham gia lao động sản xuất và đời sống xã hội",
+    "Giúp thế hệ sau bảo tồn, phát triển văn hoá dân tộc và nhân loại",
+    "Hình thành và phát triển toàn diện nhân cách cho thế hệ sau"
+   ],
+   "dung": 1,
+   "giaiThich": "Định nghĩa trong tài liệu: “nhằm chuẩn bị cho thế hệ sau tham gia lao động sản xuất và đời sống xã hội”. “Phát triển nhân cách” là chức năng trọng yếu; “bảo tồn văn hoá” thuộc chức năng văn hoá – xã hội; “tiếp tục học tập” đã thay mất vế “đời sống xã hội”."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, thế hệ sau phải làm gì đối với kinh nghiệm xã hội của thế hệ trước?",
+   "pa": [
+    "Không chỉ lĩnh hội, kế thừa mà còn tìm tòi, sáng tạo, làm phong phú hơn",
+    "Loại bỏ kinh nghiệm cũ để xây dựng hệ thống kinh nghiệm hoàn toàn mới",
+    "Lĩnh hội, kế thừa trọn vẹn và giữ nguyên các kinh nghiệm đã có",
+    "Lĩnh hội có chọn lọc rồi truyền lại nguyên vẹn cho thế hệ kế tiếp"
+   ],
+   "dung": 0,
+   "giaiThich": "Thế hệ sau “không chỉ lĩnh hội, kế thừa… mà còn phải tìm tòi, sáng tạo và làm phong phú hơn”. “Giữ nguyên”, “truyền lại nguyên vẹn” bỏ mất vế sáng tạo; “loại bỏ kinh nghiệm cũ” trái với vế kế thừa."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Kinh nghiệm xã hội mà thế hệ sau lĩnh hội, kế thừa được tài liệu liệt kê gồm những gì?",
+   "pa": [
+    "Hiểu biết, kĩ năng, thói quen, giá trị xã hội",
+    "Tri thức, kĩ năng, kĩ xảo, giá trị xã hội",
+    "Tri thức, kĩ năng, thái độ, chuẩn mực đạo đức",
+    "Tri thức, tình cảm, niềm tin, giá trị văn hoá"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu ghi kinh nghiệm xã hội gồm “tri thức, kĩ năng, kĩ xảo, giá trị xã hội…”. Các phương án còn lại thay “kĩ xảo” hoặc “giá trị xã hội” bằng thái độ, thói quen, niềm tin – không đúng danh sách."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo quy luật tiến bộ xã hội, những hiểu biết, năng lực, phẩm chất thế hệ trước truyền lại cần thiết cho cuộc sống của ai?",
+   "pa": [
+    "Mỗi gia đình, nhà trường và xã hội",
+    "Mỗi cá nhân, dân tộc và nhân loại",
+    "Mỗi cá nhân, tập thể và quốc gia",
+    "Mỗi cá nhân, gia đình và cộng đồng"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: “cần thiết cho cuộc sống của mỗi cá nhân, gia đình và cộng đồng”. “Gia đình, nhà trường, xã hội” là ba môi trường giáo dục (nguyên lí giáo dục); hai phương án còn lại thay từ khoá."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Sự truyền thụ và lĩnh hội những kinh nghiệm được tích luỹ trong quá trình phát triển xã hội được tài liệu gọi là gì của giáo dục?",
+   "pa": [
+    "Mục đích cuối cùng của mọi hoạt động giáo dục trong xã hội",
+    "Nét đặc trưng cơ bản của giáo dục với tư cách hiện tượng xã hội đặc biệt",
+    "Chức năng trọng yếu của giáo dục đối với sự phát triển của xã hội",
+    "Tính chất phổ biến và vĩnh hằng của giáo dục trong mọi chế độ"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu: sự truyền thụ và lĩnh hội đó “chính là nét đặc trưng cơ bản của giáo dục với tư cách là một hiện tượng xã hội đặc biệt”. Chức năng trọng yếu là hình thành, phát triển nhân cách; tính phổ biến và vĩnh hằng là một tính chất ở mục 2.1.2 của tài liệu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhờ lĩnh hội, tiếp thu, nâng cao kinh nghiệm xã hội, nhân cách mỗi người phát triển thế nào?",
+   "pa": [
+    "Ngày càng năng động, sáng tạo, tích cực",
+    "Ngày càng toàn diện, hài hoà, cân đối",
+    "Ngày càng đầy đủ, phong phú, đa dạng",
+    "Ngày càng vững chắc, ổn định, bền vững"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu: “nhân cách của mỗi người được phát triển ngày càng đầy đủ, phong phú, đa dạng”. “Toàn diện, hài hoà” là cách nói về nền giáo dục XHCN ở tính giai cấp; hai phương án còn lại thay từ khoá."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhờ lĩnh hội kinh nghiệm xã hội, sức mạnh nào của mỗi người được phát huy, tạo nên nguồn lực đáp ứng yêu cầu phát triển xã hội?",
+   "pa": [
+    "Sức mạnh về thể lực, trí lực, tâm lực",
+    "Sức mạnh về tri thức và kĩ năng",
+    "Sức mạnh về trí tuệ và đạo đức",
+    "Sức mạnh về tinh thần và thể chất"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: “sức mạnh về tinh thần và thể chất của mỗi người được phát huy tạo nên nguồn lực…”. “Thể lực, trí lực, tâm lực” là trình độ được giáo dục của nguồn nhân lực trong chức năng kinh tế – sản xuất."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo dục làm nhiệm vụ “chuyển giao” những gì cho thế hệ sau?",
+   "pa": [
+    "Bản sắc văn hoá truyền thống của từng dân tộc",
+    "Hệ tư tưởng chính trị, đường lối, chính sách",
+    "Tri thức khoa học, kĩ năng, kĩ xảo của nhân loại",
+    "Tinh hoa văn hoá, đạo đức, thẩm mĩ của nhân loại"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: giáo dục “làm nhiệm vụ chuyển giao những tinh hoa văn hoá, đạo đức, thẩm mĩ… của nhân loại cho thế hệ sau”. Hệ tư tưởng chính trị thuộc chức năng chính trị – tư tưởng; bản sắc văn hoá dân tộc được nhắc ở tính nhân văn."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao có thể coi giáo dục như một kiểu “di truyền xã hội”?",
+   "pa": [
+    "Vì giáo dục truyền lại nguyên vẹn các đặc điểm của thế hệ trước",
+    "Vì giáo dục tạo điều kiện để những mầm mống di truyền được phát triển",
+    "Vì giáo dục thực hiện cơ chế di sản xã hội: truyền đạt và lĩnh hội kinh nghiệm",
+    "Vì giáo dục quyết định sự phát triển cá nhân giống như yếu tố di truyền"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo dục là kiểu di truyền xã hội vì nó thực hiện cơ chế di sản xã hội – cơ chế truyền đạt và lĩnh hội kinh nghiệm đã tích luỹ. “Tạo điều kiện cho mầm mống di truyền” là vai trò của giáo dục đối với di truyền (vai trò với cá nhân); “quyết định như di truyền” giống thuyết tiền định; “truyền nguyên vẹn” sai vì thế hệ sau còn phải sáng tạo."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, nếu không có cơ chế di sản xã hội, không có giáo dục thì điều gì xảy ra?",
+   "pa": [
+    "Loài người không tồn tại như loài người; không có tiến bộ, văn hoá, văn minh",
+    "Loài người vẫn tồn tại như loài người nhưng không có văn hoá, văn minh",
+    "Cá nhân không hình thành được nhân cách; không có khả năng tự giáo dục",
+    "Xã hội không tái sản xuất được sức lao động; không có tăng trưởng kinh tế"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu: không có giáo dục thì “loài người không tồn tại với tư cách loài người, không có tiến bộ xã hội, không có văn hoá, văn minh”. Phương án “vẫn tồn tại như loài người” đảo một vế; tái sản xuất sức lao động thuộc chức năng kinh tế; tự giáo dục thuộc vai trò với cá nhân."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, sự xuất hiện hiện tượng giáo dục trong xã hội là gì?",
+   "pa": [
+    "Một tất yếu lịch sử",
+    "Một quy luật quan trọng",
+    "Một sản phẩm tự phát",
+    "Một nhu cầu cá nhân"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu: “giáo dục là nhu cầu tất yếu của xã hội loài người và sự xuất hiện hiện tượng giáo dục trong xã hội là một tất yếu lịch sử”. “Quy luật quan trọng” là cách tài liệu nói về tính giai cấp; giáo dục là nhu cầu của xã hội chứ không phải nhu cầu cá nhân."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, bất kì xã hội nào muốn tồn tại và phát triển đều phải làm gì?",
+   "pa": [
+    "Xây dựng hệ thống giáo dục quốc dân thống nhất, chính quy, hiện đại",
+    "Xây dựng nền giáo dục đi trước, đón đầu sự phát triển kinh tế – xã hội",
+    "Tổ chức, thực hiện hoạt động giáo dục liên tục đối với các thế hệ người",
+    "Truyền đạt kinh nghiệm cho thế hệ trẻ tại các trường học chính quy"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu: “bất kì xã hội nào muốn tồn tại và phát triển đều phải tổ chức và thực hiện hoạt động giáo dục liên tục đối với các thế hệ con người”. “Đi trước, đón đầu” thuộc chức năng kinh tế và vai trò định hướng; các phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, bản chất của hiện tượng giáo dục là gì?",
+   "pa": [
+    "Sự tác động có mục đích của thế hệ trước lên thế hệ sau trong lao động",
+    "Sự chuyển giao tinh hoa văn hoá, đạo đức, thẩm mĩ cho thế hệ sau",
+    "Sự truyền thụ và lĩnh hội kinh nghiệm lịch sử – xã hội của các thế hệ",
+    "Sự hình thành và phát triển nhân cách con người qua từng thế hệ"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu kết luận: “Bản chất của hiện tượng giáo dục là sự truyền thụ và lĩnh hội kinh nghiệm lịch sử – xã hội của các thế hệ loài người”. Hình thành nhân cách là chức năng trọng yếu; chuyển giao tinh hoa văn hoá là nhiệm vụ của giáo dục, không phải bản chất."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, chức năng trọng yếu của giáo dục đối với xã hội là gì?",
+   "pa": [
+    "Truyền thụ và lĩnh hội kinh nghiệm lịch sử – xã hội",
+    "Đào tạo nguồn nhân lực cho phát triển kinh tế",
+    "Nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài",
+    "Hình thành và phát triển nhân cách con người"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: “chức năng trọng yếu của giáo dục đối với xã hội là hình thành và phát triển nhân cách con người”. Truyền thụ, lĩnh hội kinh nghiệm là bản chất; đào tạo nhân lực thuộc chức năng kinh tế – sản xuất; “nâng cao dân trí…” là mục đích giáo dục trên bình diện xã hội."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Tóm lại, giáo dục là hiện tượng đặc trưng của xã hội, có quan hệ thế nào với xã hội loài người?",
+   "pa": [
+    "Nảy sinh, biến đổi, phát triển cùng với xã hội loài người",
+    "Nảy sinh cùng xã hội nhưng chỉ phát triển khi có trường học",
+    "Nảy sinh cùng xã hội nhưng tồn tại độc lập với xã hội",
+    "Nảy sinh sau xã hội nhưng luôn đi trước, đón đầu xã hội"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu: giáo dục “nảy sinh, biến đổi và phát triển cùng với sự nảy sinh, biến đổi và phát triển của xã hội loài người”. “Đi trước, đón đầu” là yêu cầu với giáo dục ở chức năng kinh tế; giáo dục có từ khi có xã hội, không đợi có trường học."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, giáo dục là hệ thống các tác động nhằm làm cho người học làm gì?",
+   "pa": [
+    "Lĩnh hội tri thức khoa học và vận dụng vào giải quyết vấn đề thực tiễn",
+    "Hình thành phẩm chất, năng lực đáp ứng yêu cầu của xã hội hiện tại",
+    "Lĩnh hội hệ thống giá trị văn hoá và bảo tồn nguyên vẹn các giá trị đó",
+    "Lĩnh hội hệ thống giá trị văn hoá và được tổ chức để sáng tạo thêm giá trị đó"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: giáo dục là hệ thống tác động “nhằm làm cho người học lĩnh hội hệ thống giá trị văn hoá… và tổ chức cho người học sáng tạo thêm những giá trị văn hoá đó”. “Bảo tồn nguyên vẹn” bỏ vế sáng tạo; “vận dụng giải quyết thực tiễn” gần với nguyên lí học đi đôi với hành."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Phủ định",
+   "hoi": "Theo tài liệu, nhận định nào sau đây KHÔNG đúng về giáo dục?",
+   "pa": [
+    "Giáo dục là hoạt động có ý thức, có mục đích của con người",
+    "Giáo dục có ở cả xã hội loài người và thế giới động vật",
+    "Giáo dục là cơ sở để các thế hệ nối tiếp nhau sáng tạo, nâng cao",
+    "Giáo dục là nhu cầu không thể thiếu cho sự tồn tại của xã hội"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu khẳng định giáo dục “chỉ có trong xã hội loài người”, nên nhận định “có ở cả thế giới động vật” sai. Ba nhận định còn lại đều có trong tài liệu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, giáo dục có những tính chất cơ bản nào?",
+   "pa": [
+    "Phổ biến và vĩnh hằng; nhân văn; xã hội – lịch sử; giai cấp",
+    "Phổ biến và vĩnh hằng; xã hội – lịch sử; giai cấp; dân tộc",
+    "Phổ biến; vĩnh hằng; xã hội – lịch sử; giai cấp",
+    "Phổ biến và vĩnh hằng; nhân văn; dân tộc; giai cấp"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu 4 tính chất: phổ biến và vĩnh hằng; nhân văn; xã hội – lịch sử; giai cấp. “Phổ biến” và “vĩnh hằng” là một tính chất, không tách đôi; “dân tộc” là tính chất của nền giáo dục Việt Nam theo Luật Giáo dục, không nằm trong 4 tính chất này."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Tính chất nào của giáo dục thể hiện ở chỗ giáo dục hiện diện trong tất cả các chế độ, giai đoạn lịch sử?",
+   "pa": [
+    "Tính nhân văn",
+    "Tính phổ biến và vĩnh hằng",
+    "Tính xã hội – lịch sử",
+    "Tính giai cấp"
+   ],
+   "dung": 1,
+   "giaiThich": "Hiện diện trong mọi chế độ, mọi giai đoạn lịch sử là tính phổ biến và vĩnh hằng. Tính xã hội – lịch sử nói về sự quy định của xã hội với giáo dục; tính nhân văn nói về giá trị chung; tính giai cấp nói về lợi ích giai cấp."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tính phổ biến và vĩnh hằng, giáo dục có quan hệ thế nào với tính chất, cơ cấu xã hội?",
+   "pa": [
+    "Không hoàn toàn lệ thuộc vào tính chất, cơ cấu xã hội",
+    "Chỉ lệ thuộc vào cơ cấu của xã hội có giai cấp",
+    "Hoàn toàn độc lập với tính chất, cơ cấu xã hội",
+    "Hoàn toàn lệ thuộc vào tính chất, cơ cấu xã hội"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu: giáo dục “không hoàn toàn lệ thuộc vào tính chất, cơ cấu xã hội như thế nào”. “Hoàn toàn lệ thuộc” và “hoàn toàn độc lập” đều thêm từ tuyệt đối; “chỉ lệ thuộc xã hội có giai cấp” không có trong tài liệu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tính phổ biến và vĩnh hằng, trong bất kì chế độ xã hội nào, mục đích giáo dục vẫn là gì?",
+   "pa": [
+    "Hướng con người đến cái hay, cái đẹp, cái tốt",
+    "Nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài",
+    "Phục vụ lợi ích của giai cấp nắm quyền",
+    "Chăm sóc, dạy dỗ, đào tạo con người"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: mục đích giáo dục trong mọi chế độ “vẫn là chăm sóc, dạy dỗ, đào tạo con người”. “Nâng cao dân trí…” là nhiệm vụ của giáo dục XHCN; “lợi ích giai cấp” thuộc tính giai cấp; “cái hay, cái đẹp, cái tốt” thuộc tính nhân văn."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, vì sao giáo dục mang tính vĩnh hằng?",
+   "pa": [
+    "Vì giáo dục luôn phản ánh giá trị văn hoá, đạo đức chung của nhân loại",
+    "Vì mục đích, nội dung giáo dục không đổi qua các giai đoạn lịch sử",
+    "Vì giáo dục tồn tại, phát triển cùng sự tồn tại, phát triển của xã hội",
+    "Vì giai cấp thống trị luôn duy trì giáo dục để củng cố địa vị"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu kết thúc tính phổ biến và vĩnh hằng: “giáo dục tồn tại và phát triển cùng với sự tồn tại và phát triển của xã hội loài người”. Phản ánh giá trị chung là tính nhân văn; nội dung “không đổi” trái với tính xã hội – lịch sử; duy trì địa vị là tính giai cấp."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, giá trị nhân văn là gì?",
+   "pa": [
+    "Giá trị tinh hoa văn hoá được chọn lọc, chuyển giao qua các thế hệ loài người",
+    "Giá trị bảo đảm lợi ích của giai cấp nắm quyền trong từng chế độ xã hội cụ thể",
+    "Giá trị chung bảo đảm sự sống, tồn tại, phát triển chung của mọi dân tộc, quốc gia",
+    "Giá trị văn hoá, đạo đức, thẩm mĩ riêng tạo nên bản sắc của từng dân tộc"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu: giá trị nhân văn là “giá trị chung đảm bảo sự sống, tồn tại và phát triển chung của mọi dân tộc, quốc gia trên Trái Đất”. Bản sắc riêng là “nét bản sắc văn hoá truyền thống” được giáo dục phản ánh cùng giá trị nhân văn; lợi ích giai cấp thuộc tính giai cấp; tinh hoa văn hoá được chuyển giao thuộc phần bản chất."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống: \"Giá trị nhân văn là những giá trị vì (1)……; vì (2)……\"",
+   "pa": [
+    "Vì con người, cho con người; vì sự sống hôm nay và ngày mai",
+    "Vì cộng đồng, cho cộng đồng; vì tương lai của nhân loại",
+    "Vì con người, cho con người; vì sự phát triển của xã hội",
+    "Vì dân tộc, cho dân tộc; vì sự sống hôm nay và ngày mai"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu: giá trị nhân văn là “những giá trị vì con người, cho con người, những giá trị vì sự sống hôm nay và ngày mai”. Các phương án khác thay một vế bằng “dân tộc”, “cộng đồng” hoặc “sự phát triển của xã hội”."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tính nhân văn của giáo dục thể hiện ở việc giáo dục luôn phản ánh những gì?",
+   "pa": [
+    "Trình độ phát triển kinh tế – xã hội của từng giai đoạn lịch sử",
+    "Giá trị chung của nhân loại, không phụ thuộc bản sắc của từng dân tộc",
+    "Giá trị chung của nhân loại và bản sắc văn hoá truyền thống từng dân tộc",
+    "Lợi ích của giai cấp nắm quyền trong mọi hoạt động giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo dục luôn phản ánh giá trị nhân văn, văn hoá, đạo đức, thẩm mĩ chung của nhân loại “và những nét bản sắc văn hoá truyền thống của từng dân tộc, quốc gia”. Phương án “không phụ thuộc bản sắc” đảo vế; lợi ích giai cấp là tính giai cấp; trình độ kinh tế – xã hội là tính xã hội – lịch sử."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tính nhân văn, giáo dục luôn hướng con người đến điều gì?",
+   "pa": [
+    "Cái đúng, cái tốt, cái đẹp",
+    "Cái hay, cái mới, cái tiến bộ",
+    "Cái chân, cái thiện, cái mĩ",
+    "Cái hay, cái đẹp, cái tốt"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: “giáo dục luôn hướng con người đến những cái hay, cái đẹp, cái tốt, phát huy những yếu tố tích cực”. Các bộ ba khác nghe quen nhưng không phải từ ngữ của tài liệu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tính xã hội – lịch sử thể hiện tính quy định của yếu tố nào đối với giáo dục?",
+   "pa": [
+    "Nhân loại – qua các giá trị văn hoá, đạo đức, thẩm mĩ chung của loài người",
+    "Giai cấp nắm quyền – qua việc giành độc quyền về giáo dục trong xã hội",
+    "Xã hội – qua mối liên hệ có tính quy luật với trình độ phát triển xã hội",
+    "Nhà giáo dục – qua vai trò chủ đạo của mình trong hoạt động giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Tính xã hội – lịch sử: giáo dục có mối liên hệ có tính quy luật với trình độ phát triển xã hội, “thể hiện tính quy định của xã hội đối với giáo dục”. Độc quyền giáo dục là tính giai cấp; giá trị chung nhân loại là tính nhân văn; vai trò chủ đạo của nhà giáo dục thuộc mục đối tượng nghiên cứu của Giáo dục học."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Vì giáo dục nảy sinh trên cơ sở kinh tế – xã hội nhất định, những gì của giáo dục chịu sự quy định của xã hội?",
+   "pa": [
+    "Tính chất, mục đích, nhiệm vụ và nội dung",
+    "Mục đích, nhiệm vụ, phương pháp và đánh giá",
+    "Tính chất, mục tiêu, chương trình và kế hoạch",
+    "Mục đích, nội dung, phương pháp và hình thức"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu: “tính chất, mục đích, nhiệm vụ và nội dung của một nền giáo dục bao giờ cũng chịu sự quy định của xã hội”. Các phương án khác thay một hoặc hai yếu tố bằng phương pháp, hình thức, chương trình, đánh giá."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, biến đổi của toàn bộ hệ thống giáo dục bắt nguồn sâu xa từ đâu?",
+   "pa": [
+    "Biến đổi về trình độ sản xuất, tính chất của quan hệ sản xuất",
+    "Biến đổi về chính trị – xã hội, cấu trúc xã hội, hệ tư tưởng",
+    "Biến đổi về mục đích, nội dung, phương pháp giáo dục",
+    "Biến đổi về trình độ dân trí, chất lượng nguồn nhân lực"
+   ],
+   "dung": 0,
+   "giaiThich": "Xã hội biến đổi “bắt nguồn từ những biến đổi về trình độ sản xuất, tính chất của quan hệ sản xuất”, kéo theo biến đổi chính trị – xã hội, cấu trúc xã hội, hệ tư tưởng, rồi hệ thống giáo dục biến đổi. Biến đổi chính trị, cấu trúc là khâu trung gian (hệ quả); mục đích, nội dung giáo dục là cái bị biến đổi."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Ứng với năm giai đoạn phát triển của xã hội loài người là năm nền giáo dục nào?",
+   "pa": [
+    "Cộng sản nguyên thuỷ, chiếm hữu nô lệ, phong kiến, Phục Hưng, tư bản chủ nghĩa",
+    "Cổ đại, trung đại, Phục Hưng, cận đại, hiện đại theo tiến trình lịch sử",
+    "Tự phát, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, xã hội chủ nghĩa",
+    "Cộng sản nguyên thuỷ, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, xã hội chủ nghĩa"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu năm nền giáo dục: cộng sản nguyên thuỷ, chiếm hữu nô lệ, phong kiến, tư bản chủ nghĩa, xã hội chủ nghĩa. “Tự phát” là dạng giáo dục ban đầu (phần bản chất); “Phục Hưng”, “cổ đại” là mốc trong lịch sử hình thành Giáo dục học."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Từ tính xã hội – lịch sử, tài liệu rút ra đặc điểm nào của giáo dục?",
+   "pa": [
+    "“Nhất thành bất biến”",
+    "“Không nhất thành bất biến”",
+    "Có tính “vạn năng”",
+    "Tồn tại vĩnh hằng"
+   ],
+   "dung": 1,
+   "giaiThich": "Từ tính xã hội – lịch sử, tài liệu kết luận giáo dục “không nhất thành bất biến”. “Vạn năng” là quan niệm của thuyết duy cảm; “vĩnh hằng” là tính chất khác (phổ biến và vĩnh hằng)."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, sao chép nguyên bản mô hình giáo dục của nước này cho nước khác là việc làm thế nào?",
+   "pa": [
+    "Cần thiết – vì giáo dục mang tính nhân văn",
+    "Chấp nhận được – vì giáo dục mang tính phổ biến",
+    "Phản khoa học – vì giáo dục mang tính giai cấp",
+    "Phản khoa học – vì giáo dục mang tính xã hội – lịch sử"
+   ],
+   "dung": 3,
+   "giaiThich": "Ngay sau kết luận “không nhất thành bất biến” của tính xã hội – lịch sử, tài liệu gọi việc sao chép nguyên bản mô hình giáo dục là “phản khoa học”. Gắn với tính giai cấp là sai căn cứ; hai phương án “cần thiết”, “chấp nhận được” trái tài liệu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, cải tiến, thay đổi, điều chỉnh, cải cách giáo dục qua từng thời kì là gì?",
+   "pa": [
+    "Một nhu cầu chủ quan",
+    "Một quy luật quan trọng",
+    "Một tất yếu lịch sử",
+    "Một tất yếu khách quan"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: những cải tiến, cải cách giáo dục qua từng thời kì “là một tất yếu khách quan”. “Tất yếu lịch sử” là cách nói về sự xuất hiện hiện tượng giáo dục (phần bản chất); “quy luật quan trọng” là cách nói về tính giai cấp."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, tính giai cấp của giáo dục là gì đối với việc xây dựng và phát triển nhà trường?",
+   "pa": [
+    "Một yếu tố quyết định",
+    "Một nguyên tắc cơ bản nhất",
+    "Một tất yếu khách quan",
+    "Một quy luật quan trọng"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: tính giai cấp “là một quy luật quan trọng trong việc xây dựng và phát triển nhà trường”. “Nguyên tắc cơ bản nhất” là cách định nghĩa nguyên lí giáo dục; “tất yếu khách quan” nói về cải cách giáo dục."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Tính giai cấp của giáo dục thể hiện ở việc trả lời những câu hỏi nào?",
+   "pa": [
+    "Giáo dục ai? Ai giáo dục? Giáo dục cái gì? Để làm gì?",
+    "Giáo dục cho ai? Nhằm mục đích gì? Giáo dục cái gì? Ở đâu?",
+    "Giáo dục cái gì? Như thế nào? Bằng phương tiện gì? Ở đâu?",
+    "Giáo dục cho ai? Nhằm mục đích gì? Bằng cách nào? Khi nào?"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu: tính giai cấp thể hiện ở chỗ “giáo dục cho ai? Giáo dục nhằm mục đích gì? Giáo dục cái gì? Giáo dục ở đâu?”. Các phương án khác chen vào câu hỏi về cách thức, thời điểm, phương tiện."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong xã hội có giai cấp, tài liệu xác định nhà trường và giáo dục là gì?",
+   "pa": [
+    "Nhà trường là môi trường thân thiện; giáo dục là phương thức truyền bá tư tưởng",
+    "Nhà trường là công cụ chuyên chính giai cấp; giáo dục là phương thức đấu tranh giai cấp",
+    "Nhà trường là phương thức đấu tranh giai cấp; giáo dục là công cụ chuyên chính giai cấp",
+    "Nhà trường là đơn vị cơ sở; giáo dục là trận địa đấu tranh giai cấp của xã hội"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu: “giáo dục là một phương thức đấu tranh giai cấp, nhà trường là công cụ của chuyên chính giai cấp”. Phương án thứ hai đảo vị trí hai vế; “môi trường thân thiện” thuộc phần vai trò giáo dục với môi trường; “đơn vị cơ sở” là cách nói về giáo dục phổ thông."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, nền giáo dục trong xã hội có giai cấp đối kháng mang những tính chất nào?",
+   "pa": [
+    "Bất bình đẳng, phân chia rõ rệt, phát triển phiến diện",
+    "Dân chủ hạn chế, phân hoá giàu nghèo, phát triển phiến diện",
+    "Bất bình đẳng, độc quyền tri thức, phát triển không đều",
+    "Bất bình đẳng, phân chia đẳng cấp, phát triển toàn diện"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu: nền giáo dục trong xã hội có giai cấp đối kháng mang “tính chất bất bình đẳng, phân chia rõ rệt và tính chất phát triển phiến diện”. “Phát triển toàn diện” là đặc điểm của giáo dục XHCN; các cụm khác thay từ khoá."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Khi bàn về tính giai cấp, tài liệu nêu nền giáo dục XHCN Việt Nam mang tính chất gì?",
+   "pa": [
+    "Giai cấp, nhân đạo sâu sắc, hướng vào phục vụ riêng giai cấp công nhân",
+    "Dân chủ, nhân đạo sâu sắc, hướng vào phát triển toàn diện, hài hoà nhân cách",
+    "Bình đẳng, dân tộc sâu sắc, hướng vào nâng cao dân trí cho toàn dân",
+    "Dân chủ, nhân văn sâu sắc, hướng vào phát triển năng lực riêng của cá nhân"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu: nền giáo dục XHCN Việt Nam “mang tính dân chủ, tính nhân đạo sâu sắc, hướng vào việc phát triển toàn diện và hài hoà nhân cách của mọi thành viên”. Các phương án khác đổi “nhân đạo” thành “nhân văn”, đổi đích hướng tới hoặc thêm ý không có trong tài liệu."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Khi bàn về tính giai cấp, tài liệu nêu nhiệm vụ chung của giáo dục trong nhà trường XHCN Việt Nam là gì?",
+   "pa": [
+    "Phát triển toàn diện, đào tạo nhân lực, phát hiện nhân tài",
+    "Nâng cao dân trí, phát triển nguồn nhân lực, hội nhập quốc tế",
+    "Nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài",
+    "Truyền bá hệ tư tưởng, đào tạo nhân lực, bồi dưỡng nhân tài"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu: “nhiệm vụ chung của giáo dục là nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài cho đất nước”. Các phương án khác thay một vế bằng “hội nhập quốc tế”, “truyền bá hệ tư tưởng”, “phát hiện nhân tài”."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, ngay trong một xã hội nhất định, ở mỗi thời kì lịch sử, giáo dục thế nào?",
+   "pa": [
+    "Mang tính chất và hình thái cụ thể giống nhau",
+    "Có mục đích như nhau, chỉ khác về phương pháp",
+    "Mang tính chất và hình thái cụ thể khác nhau",
+    "Có nội dung như nhau, chỉ khác về hình thức"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu (tính xã hội – lịch sử): “ngay trong một xã hội nhất định, ở mỗi thời kì lịch sử, giáo dục mang những tính chất và hình thái cụ thể khác nhau”; mục đích, nội dung, phương pháp… đều chịu sự quy định của điều kiện xã hội từng giai đoạn. Các phương án còn lại cho rằng một phần nào đó “như nhau” là sai."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Phủ định",
+   "hoi": "Biểu hiện nào sau đây KHÔNG thuộc tính giai cấp của giáo dục theo tài liệu?",
+   "pa": [
+    "Tính giai cấp thể hiện từ mục đích, nội dung đến phương pháp, hình thức",
+    "Giáo dục hướng con người đến cái hay, cái đẹp, cái tốt",
+    "Giáo dục là phương thức truyền bá tư tưởng của giai cấp thống trị",
+    "Giai cấp thống trị giành độc quyền về giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Hướng con người đến cái hay, cái đẹp, cái tốt là biểu hiện của tính nhân văn. Ba ý còn lại đều được tài liệu nêu trong tính giai cấp."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nét đặc trưng cơ bản của giáo dục với tư cách là một hiện tượng xã hội là gì?",
+   "pa": [
+    "Truyền đạt và lĩnh hội những kinh nghiệm lịch sử - xã hội loài người",
+    "Truyền đạt và lĩnh hội nền văn hóa của xã hội loài người",
+    "Truyền đạt những kinh nghiệm lịch sử - xã hội loài người",
+    "Lĩnh hội những kinh nghiệm lịch sử - xã hội loài người"
+   ],
+   "dung": 0,
+   "giaiThich": "Bản chất của giáo dục là truyền thụ và lĩnh hội kinh nghiệm lịch sử - xã hội của các thế hệ. Các phương án còn lại thiếu một vế (chỉ truyền đạt hoặc chỉ lĩnh hội) hoặc thay đối tượng bằng nền văn hóa."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "“Khi nào còn loài người thì còn giáo dục” thể hiện tính chất nào của giáo dục?",
+   "pa": [
+    "Tính nhân văn",
+    "Tính vĩnh hằng",
+    "Tính xã hội - lịch sử",
+    "Tính giai cấp"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo dục tồn tại cùng sự tồn tại của loài người nên mang tính phổ biến, vĩnh hằng. Tính giai cấp, nhân văn, xã hội - lịch sử nói về nội dung, hướng đích và sự biến đổi theo thời kỳ của giáo dục."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo dục hướng con người đến cái hay, cái đẹp, cái tốt, phát huy yếu tố tích cực để hoàn thiện nhân cách. Đó là tính chất nào của giáo dục?",
+   "pa": [
+    "Tính giai cấp",
+    "Tính xã hội - lịch sử",
+    "Tính nhân văn",
+    "Tính vĩnh hằng"
+   ],
+   "dung": 2,
+   "giaiThich": "Hướng đến cái đẹp, cái tốt, yếu tố tích cực để hoàn thiện nhân cách là tính nhân văn. Tính giai cấp thể hiện ở mục đích, nội dung, phương pháp; tính xã hội - lịch sử là sự khác nhau qua các thời kỳ."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong các yếu tố sau, yếu tố nào thể hiện tập trung nhất tính giai cấp của giáo dục?",
+   "pa": [
+    "Nội dung giáo dục",
+    "Hình thức tổ chức giáo dục",
+    "Phương pháp giáo dục",
+    "Mục đích giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Theo đề ôn, tính giai cấp thể hiện tập trung nhất ở mục đích giáo dục. Nội dung, phương pháp, hình thức tổ chức cũng mang tính giai cấp nhưng không tập trung bằng."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Dù trong thời phong kiến, tư bản chủ nghĩa hay định hướng xã hội chủ nghĩa, giáo dục vẫn giúp chăm sóc, răn dạy, giáo dục điều hay lẽ phải cho con người. Đó là tính chất nào của giáo dục?",
+   "pa": [
+    "Tính phổ biến và vĩnh hằng",
+    "Tính giai cấp",
+    "Tính nhân văn",
+    "Tính xã hội - lịch sử"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo dục hiện diện ở mọi thời đại, mọi chế độ nên mang tính phổ biến, vĩnh hằng. Tính xã hội - lịch sử nói về sự khác nhau giữa các thời kỳ, tính giai cấp nói về mục đích, nội dung, phương pháp."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Thời kỳ Bắc thuộc, chế độ bóc lột phương Bắc ép dân ta học chữ Hán, đưa nội dung và sách dạy chữ Hán vào đời sống người Việt. Điều này thể hiện tính chất nào của giáo dục?",
+   "pa": [
+    "Tính giai cấp",
+    "Tính phổ biến và vĩnh hằng",
+    "Tính xã hội - lịch sử",
+    "Tính nhân văn"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo dục phục vụ lợi ích của giai cấp, chế độ thống trị (mục đích, nội dung, phương pháp) nên mang tính giai cấp. Tính xã hội - lịch sử nói về sự biến đổi giữa các thời kỳ, không nhấn vào lợi ích chế độ thống trị."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Người Pháp đặt mục tiêu hủy diệt Nho học, chữ Hán, chữ Nôm, thay bằng chữ Pháp, chữ quốc ngữ để phục vụ guồng máy cai trị. Điều này thể hiện tính chất nào của giáo dục?",
+   "pa": [
+    "Tính phổ biến và vĩnh hằng",
+    "Tính nhân văn",
+    "Tính xã hội - lịch sử",
+    "Tính giai cấp"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo dục phục vụ mục đích cai trị của chế độ thống trị nên thể hiện tính giai cấp."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo dục là một hiện tượng như thế nào?",
+   "pa": [
+    "Tự nhiên",
+    "Xã hội",
+    "Xã hội đặc biệt",
+    "Tự nhiên – xã hội"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu: giáo dục là một hiện tượng xã hội đặc biệt vì chỉ có trong xã hội loài người giáo dục mới nảy sinh, phát triển và tồn tại vĩnh hằng. Chỉ nói “xã hội” là thiếu ý “đặc biệt”."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Mô tả “Giáo dục tồn tại song hành với sự tồn tại và phát triển của con người” phù hợp với tính chất cơ bản nào của giáo dục?",
+   "pa": [
+    "Văn hóa – xã hội",
+    "Giai cấp",
+    "Xã hội – lịch sử",
+    "Phổ biến và vĩnh hằng"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: giáo dục tồn tại và phát triển cùng với sự tồn tại và phát triển của xã hội loài người, đó là tính phổ biến và vĩnh hằng. “Văn hóa – xã hội” là một chức năng của giáo dục, không phải tính chất; xã hội – lịch sử nói về sự khác nhau giữa các thời kì."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Mục tiêu, nội dung giáo dục thời phong kiến (đào tạo người trung thành với vua, thuộc Tứ thư Ngũ kinh) khác hẳn ngày nay (đào tạo công dân toàn cầu). Đây là minh chứng cho tính chất nào?",
+   "pa": [
+    "Tính xã hội và lịch sử",
+    "Tính nhân văn",
+    "Tính phổ biến và vĩnh hằng",
+    "Tính giai cấp"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu: tính chất, mục đích, nhiệm vụ, nội dung của một nền giáo dục chịu sự quy định của xã hội ở giai đoạn ấy; thời kì lịch sử khác nhau thì nền giáo dục khác nhau, đó là tính xã hội – lịch sử. Phổ biến và vĩnh hằng nói về điểm chung không đổi qua các thời kì."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Dù ở chế độ phong kiến hay hiện đại, giáo dục đều phải truyền thụ kinh nghiệm xã hội và đào tạo thế hệ trẻ. Điều này thể hiện tính chất nào?",
+   "pa": [
+    "Tính nhân văn",
+    "Tính xã hội và lịch sử",
+    "Tính phổ biến và vĩnh hằng",
+    "Tính giai cấp"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu: trong bất kì chế độ xã hội hay giai đoạn lịch sử nào, mục đích của giáo dục vẫn là chăm sóc, dạy dỗ, đào tạo con người, truyền thụ kinh nghiệm xã hội cho thế hệ trẻ, đó là tính phổ biến và vĩnh hằng. Câu này nhấn vào điểm chung giữa các thời kì, khác với câu hỏi về sự khác biệt (tính xã hội – lịch sử)."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Thực dân Pháp thi hành chính sách “ngu dân”, hạn chế mở trường để giữ dân trí thấp, củng cố chế độ thuộc địa. Điều này thể hiện rõ nhất tính chất nào của giáo dục?",
+   "pa": [
+    "Tính phổ biến và vĩnh hằng",
+    "Tính xã hội và lịch sử",
+    "Tính nhân văn",
+    "Tính giai cấp"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: trong xã hội có giai cấp, giáo dục bao giờ cũng mang tính giai cấp, phản ánh lợi ích của giai cấp đó trong hoạt động giáo dục. Chính sách ngu dân nhằm bảo vệ lợi ích của chính quyền thực dân, nên thể hiện tính giai cấp."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Giáo dục và nhà trường trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là công cụ chuyên chính của giai cấp công nhân. Điều này thể hiện tính chất gì của giáo dục?",
+   "pa": [
+    "Tính nhân văn",
+    "Tính giai cấp",
+    "Tính xã hội – lịch sử",
+    "Tính phổ biến và vĩnh hằng"
+   ],
+   "dung": 1,
+   "giaiThich": "Đề 1, câu 16. Giáo dục là công cụ của một giai cấp, phản ánh lợi ích của giai cấp đó, nên đây là tính giai cấp. Tài liệu nêu tính giai cấp là quy luật quan trọng, thể hiện trong mục đích, nội dung, phương pháp và hình thức tổ chức giáo dục."
+  }
+ ]
+}

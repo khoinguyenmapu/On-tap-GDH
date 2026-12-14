@@ -1,0 +1,46 @@
+{
+ "id": "5-4-2_noi-dung-danh-gia",
+ "ten": "Nội dung đánh giá kết quả hoạt động trải nghiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.4.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung đánh giá kết quả hoạt động trải nghiệm là gì?",
+   "pa": [
+    "Mức độ nắm vững kiến thức, kĩ năng các môn học được xác định trong chương trình giáo dục phổ thông",
+    "Các biểu hiện của hạnh kiểm, học lực được xác định trong quy chế đánh giá, xếp loại học sinh",
+    "Mức độ hoàn thành kế hoạch hoạt động của tập thể lớp được xác định trong kế hoạch chủ nhiệm",
+    "Các biểu hiện của phẩm chất, năng lực chung, năng lực đặc thù được xác định trong chương trình Hoạt động trải nghiệm"
+   ],
+   "dung": 3,
+   "giaiThich": "Nội dung đánh giá là các biểu hiện của phẩm chất, năng lực chung, năng lực đặc thù được xác định trong chương trình Hoạt động trải nghiệm."
+  },
+  {
+   "muc": "5.4.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Các năng lực đặc thù được đánh giá trong hoạt động trải nghiệm gồm những gì?",
+   "pa": [
+    "Năng lực thích ứng với cuộc sống, năng lực tự chủ và tự học, năng lực định hướng nghề nghiệp",
+    "Năng lực thích ứng với cuộc sống, năng lực thiết kế và tổ chức hoạt động, năng lực định hướng nghề nghiệp",
+    "Năng lực thiết kế và tổ chức hoạt động, năng lực giao tiếp và hợp tác, năng lực định hướng nghề nghiệp",
+    "Năng lực thích ứng với cuộc sống, năng lực thiết kế và tổ chức hoạt động, năng lực giải quyết vấn đề và sáng tạo"
+   ],
+   "dung": 1,
+   "giaiThich": "Năng lực đặc thù của hoạt động trải nghiệm: thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp."
+  },
+  {
+   "muc": "5.4.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nội dung đánh giá là các yêu cầu cần đạt cụ thể của mỗi học sinh được thể hiện thông qua điều gì?",
+   "pa": [
+    "Bài kiểm tra định kì, kết quả thi đua của lớp và hồ sơ học bạ của học sinh",
+    "Hoạt động của giáo viên chủ nhiệm, ý kiến của cha mẹ học sinh và nhận xét của bạn bè",
+    "Hoạt động theo chủ đề hoạt động trải nghiệm, quá trình tham gia hoạt động nhóm/tập thể và các sản phẩm của học sinh trong mỗi hoạt động",
+    "Hoạt động theo kế hoạch của nhà trường, quá trình tham gia sinh hoạt dưới cờ và kết quả các môn học"
+   ],
+   "dung": 2,
+   "giaiThich": "Nội dung đánh giá là các yêu cầu cần đạt về phẩm chất và năng lực cụ thể của mỗi học sinh thông qua hoạt động theo chủ đề hoạt động trải nghiệm, thông qua quá trình tham gia hoạt động nhóm/tập thể và các sản phẩm của học sinh trong mỗi hoạt động."
+  }
+ ]
+}

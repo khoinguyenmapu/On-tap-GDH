@@ -1,0 +1,215 @@
+{
+ "id": "3-2-4_danh-gia-ket-qua-giao-duc",
+ "ten": "Đánh giá kết quả giáo dục trong nhà trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "3.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Bộ Giáo dục và Đào tạo, đánh giá kết quả giáo dục học sinh phổ thông được hiểu là gì?",
+   "pa": [
+    "Quá trình thu thập, xử lí điểm số qua kiểm tra định kì, thi cuối kì; xếp loại, khen thưởng học sinh; diễn giải thông tin định lượng",
+    "Quá trình thu thập, xử lí thông tin qua quan sát, theo dõi, trao đổi, kiểm tra, nhận xét; tư vấn, hướng dẫn, động viên học sinh; diễn giải thông tin định tính hoặc định lượng",
+    "Quá trình thu thập, xử lí thông tin qua quan sát, kiểm tra; so sánh học sinh với nhau; diễn giải thông tin định tính hoặc định lượng",
+    "Quá trình thu thập thông tin qua kiểm tra viết, vấn đáp; tư vấn, hướng dẫn học sinh; xếp loại kết quả học tập và rèn luyện"
+   ],
+   "dung": 1,
+   "giaiThich": "Đánh giá kết quả giáo dục là quá trình thu thập, xử lí thông tin thông qua quan sát, theo dõi, trao đổi, kiểm tra, nhận xét quá trình học tập, rèn luyện; tư vấn, hướng dẫn, động viên học sinh; diễn giải thông tin định tính hoặc định lượng về kết quả học tập, rèn luyện, sự hình thành và phát triển phẩm chất, năng lực."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Quy chế đánh giá, xếp loại học sinh tiểu học được quy định theo văn bản nào?",
+   "pa": [
+    "Thông tư số 27/2021/TT-BGDĐT",
+    "Thông tư số 22/2022/TT-BGDĐT",
+    "Thông tư số 20/2018/TT-BGDĐT",
+    "Thông tư số 27/2020/TT-BGDĐT"
+   ],
+   "dung": 0,
+   "giaiThich": "Học sinh tiểu học theo Thông tư số 27/2021/TT-BGDĐT; học sinh trung học theo Thông tư số 22/2022/TT-BGDĐT; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp giáo viên."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Quy chế đánh giá, xếp loại học sinh trung học được quy định theo văn bản nào?",
+   "pa": [
+    "Thông tư số 27/2021/TT-BGDĐT",
+    "Thông tư số 20/2018/TT-BGDĐT",
+    "Thông tư số 22/2022/TT-BGDĐT",
+    "Thông tư số 22/2021/TT-BGDĐT"
+   ],
+   "dung": 2,
+   "giaiThich": "Học sinh trung học theo Thông tư số 22/2022/TT-BGDĐT."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục tiêu đánh giá kết quả giáo dục là gì?",
+   "pa": [
+    "Cung cấp thông tin chính xác, kịp thời về thứ hạng của từng học sinh so với các học sinh khác trong lớp",
+    "Cung cấp thông tin chính xác, đầy đủ về nội dung kiến thức, kĩ năng học sinh đã ghi nhớ sau mỗi học kì",
+    "Cung cấp thông tin kịp thời về kết quả thực hiện nhiệm vụ của giáo viên và chất lượng quản lí của nhà trường",
+    "Cung cấp thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt của chương trình và sự tiến bộ của học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Mục tiêu đánh giá là cung cấp thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt của chương trình và sự tiến bộ của học sinh để hướng dẫn hoạt động học tập, điều chỉnh hoạt động dạy học, quản lí và phát triển chương trình, bảo đảm sự tiến bộ của từng học sinh, nâng cao chất lượng giáo dục."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Căn cứ đánh giá kết quả giáo dục là gì?",
+   "pa": [
+    "Các nội dung kiến thức, kĩ năng được quy định trong sách giáo khoa của từng môn học, hoạt động giáo dục",
+    "Các yêu cầu cần đạt về phẩm chất, năng lực quy định trong chương trình tổng thể và các chương trình môn học, hoạt động giáo dục",
+    "Các chuẩn nghề nghiệp của giáo viên được quy định trong chương trình tổng thể và chương trình cấp học",
+    "Các yêu cầu cần đạt về phẩm chất, năng lực quy định trong kế hoạch giáo dục của từng nhà trường"
+   ],
+   "dung": 1,
+   "giaiThich": "Căn cứ đánh giá là các yêu cầu cần đạt về phẩm chất, năng lực được quy định trong chương trình tổng thể và các chương trình môn học, hoạt động giáo dục."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Phạm vi đánh giá kết quả giáo dục bao gồm những gì?",
+   "pa": [
+    "Môn học và hoạt động giáo dục bắt buộc, môn học và chuyên đề học tập lựa chọn, hoạt động ngoại khoá",
+    "Môn học bắt buộc, môn học lựa chọn, hoạt động trải nghiệm và nội dung giáo dục của địa phương",
+    "Môn học và hoạt động giáo dục bắt buộc, môn học và chuyên đề học tập lựa chọn, môn học tự chọn",
+    "Môn học và hoạt động giáo dục bắt buộc, môn học tự chọn, hoạt động phục vụ cộng đồng"
+   ],
+   "dung": 2,
+   "giaiThich": "Phạm vi đánh giá gồm các môn học và hoạt động giáo dục bắt buộc, môn học và chuyên đề học tập lựa chọn và môn học tự chọn."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Đối tượng đánh giá kết quả giáo dục là gì?",
+   "pa": [
+    "Kết quả học tập, rèn luyện của học sinh, so sánh sự tiến bộ giữa các học sinh trong lớp",
+    "Sản phẩm và quá trình dạy học, giáo dục của giáo viên, ghi nhận kết quả thực hiện chương trình",
+    "Sản phẩm học tập của học sinh, ghi nhận mức độ ghi nhớ kiến thức, kĩ năng của học sinh",
+    "Sản phẩm và quá trình học tập, rèn luyện của học sinh, ghi nhận, khích lệ sự tiến bộ của học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Đối tượng đánh giá là sản phẩm và quá trình học tập, rèn luyện của học sinh, ghi nhận, khích lệ sự tiến bộ của học sinh."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung đánh giá kết quả giáo dục học sinh gồm mấy nội dung chính?",
+   "pa": [
+    "Hai nội dung",
+    "Ba nội dung",
+    "Bốn nội dung",
+    "Một nội dung"
+   ],
+   "dung": 0,
+   "giaiThich": "Gồm hai nội dung: (1) đánh giá quá trình học tập, sự tiến bộ và kết quả học tập đáp ứng yêu cầu cần đạt; (2) đánh giá sự hình thành, phát triển phẩm chất, năng lực của học sinh."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nội dung đánh giá thứ hai của kết quả giáo dục học sinh là gì?",
+   "pa": [
+    "Quá trình học tập, sự tiến bộ và kết quả học tập đáp ứng yêu cầu cần đạt của từng môn học, hoạt động giáo dục",
+    "Sự hình thành và phát triển kiến thức, kĩ năng nền tảng của học sinh qua các cấp học",
+    "Sự hình thành và phát triển phẩm chất chủ yếu, năng lực cốt lõi (năng lực chung và năng lực đặc thù) của học sinh",
+    "Mức độ thực hiện các nhiệm vụ học tập và rèn luyện theo kế hoạch giáo dục của nhà trường"
+   ],
+   "dung": 2,
+   "giaiThich": "Nội dung (2): đánh giá sự hình thành và phát triển phẩm chất, năng lực của học sinh thông qua những phẩm chất chủ yếu (yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm) cùng những năng lực cốt lõi gồm năng lực chung và năng lực đặc thù."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đánh giá kết quả giáo dục được thực hiện bằng những hình thức nào?",
+   "pa": [
+    "Đánh giá định tính và định lượng, thông qua đánh giá đầu vào và đánh giá cuối khoá",
+    "Đánh giá định tính và định lượng, thông qua đánh giá thường xuyên và đánh giá định kì",
+    "Đánh giá chẩn đoán và đánh giá tổng kết, thông qua đánh giá thường xuyên và đánh giá định kì",
+    "Đánh giá bằng nhận xét và đánh giá bằng điểm số, thông qua đánh giá của giáo viên và nhà trường"
+   ],
+   "dung": 1,
+   "giaiThich": "Đánh giá bằng các hình thức định tính và định lượng thông qua đánh giá thường xuyên và đánh giá định kì ở cơ sở giáo dục, \"kết hợp giữa đánh giá bằng nhận xét và đánh giá bằng điểm số đối với các môn học\"."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đánh giá bằng nhận xét ở các môn học được thực hiện như thế nào?",
+   "pa": [
+    "Nhận xét sự tiến bộ về thái độ, hành vi và kết quả thực hiện nhiệm vụ học tập trong quá trình học tập môn học, hoạt động giáo dục",
+    "Nhận xét kết quả thực hiện các yêu cầu về chuẩn kiến thức, kĩ năng của môn học, hoạt động giáo dục",
+    "Nhận xét mức độ ghi nhớ kiến thức, kĩ năng của học sinh sau mỗi bài kiểm tra định kì",
+    "Nhận xét mức độ hoàn thành chương trình môn học của học sinh sau mỗi năm học"
+   ],
+   "dung": 0,
+   "giaiThich": "Đánh giá bằng nhận xét sự tiến bộ về thái độ, hành vi và kết quả thực hiện các nhiệm vụ học tập trong quá trình học tập môn học, hoạt động giáo dục; đánh giá bằng điểm số kết quả thực hiện các yêu cầu về chuẩn kiến thức, kĩ năng."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đối với các môn học kết hợp nhận xét và điểm số, sau mỗi học kì, cả năm học cần làm gì?",
+   "pa": [
+    "Nhận xét kết quả học tập môn học; chỉ tính điểm trung bình các môn học, không tính điểm trung bình môn",
+    "Chỉ tính điểm trung bình môn học và điểm trung bình các môn học, không cần nhận xét sự tiến bộ",
+    "Nhận xét sự tiến bộ về thái độ, hành vi; xếp loại các môn học, không tính điểm trung bình các môn học",
+    "Nhận xét sự tiến bộ về thái độ, hành vi, kết quả học tập; tính điểm trung bình môn học và điểm trung bình các môn học"
+   ],
+   "dung": 3,
+   "giaiThich": "Với môn kết hợp nhận xét và điểm số: nhận xét sự tiến bộ về thái độ, hành vi, kết quả học tập môn học sau mỗi học kì, cả năm học; tính điểm trung bình môn học và tính điểm trung bình các môn học sau mỗi học kì, cả năm học."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điền vào chỗ trống: \"Đánh giá thường xuyên do (1)…… tổ chức; kết hợp đánh giá của (2)……; trong đó đánh giá của (3)…… là quan trọng nhất\"",
+   "pa": [
+    "Giáo viên phụ trách môn học tổ chức; kết hợp giáo viên, cha mẹ, bản thân học sinh, học sinh khác; đánh giá của giáo viên quan trọng nhất",
+    "Cơ sở giáo dục tổ chức; kết hợp giáo viên, cha mẹ, bản thân học sinh, học sinh khác; đánh giá của giáo viên quan trọng nhất",
+    "Giáo viên phụ trách môn học tổ chức; kết hợp giáo viên, cha mẹ, bản thân học sinh, học sinh khác; đánh giá của cha mẹ quan trọng nhất",
+    "Giáo viên phụ trách môn học tổ chức; kết hợp giáo viên, nhà trường, cha mẹ học sinh; đánh giá của giáo viên quan trọng nhất"
+   ],
+   "dung": 0,
+   "giaiThich": "Đánh giá thường xuyên do giáo viên phụ trách môn học tổ chức, kết hợp đánh giá của giáo viên, của cha mẹ học sinh, của bản thân học sinh được đánh giá và của các học sinh khác, trong đó đánh giá của giáo viên là quan trọng nhất."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đánh giá định kì do ai tổ chức và nhằm mục đích gì?",
+   "pa": [
+    "Giáo viên phụ trách môn học tổ chức, phục vụ điều chỉnh hoạt động dạy học và tư vấn học sinh",
+    "Cơ sở giáo dục tổ chức, phục vụ xếp loại học sinh và khen thưởng cuối năm học",
+    "Cơ quan quản lí giáo dục tổ chức, phục vụ quản lí chất lượng giáo dục của địa phương",
+    "Cơ sở giáo dục tổ chức, phục vụ quản lí hoạt động dạy học, bảo đảm chất lượng ở cơ sở giáo dục và phát triển chương trình"
+   ],
+   "dung": 3,
+   "giaiThich": "Đánh giá định kì do cơ sở giáo dục tổ chức để phục vụ công tác quản lí các hoạt động dạy học, bảo đảm chất lượng ở cơ sở giáo dục và phục vụ phát triển chương trình."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp đánh giá theo tiếp cận năng lực học sinh là phối hợp các phương pháp nào?",
+   "pa": [
+    "Quan sát, vấn đáp, kiểm tra viết bằng trắc nghiệm, thi đua, khen thưởng, đánh giá qua điểm số",
+    "Quan sát, vấn đáp, kiểm tra viết (trắc nghiệm, tự luận hoặc kết hợp), đánh giá qua hồ sơ học tập, sản phẩm, hoạt động của học sinh",
+    "Quan sát, đàm thoại, kiểm tra viết, đánh giá qua sổ liên lạc và bảng điểm của học sinh",
+    "Quan sát, vấn đáp, thực hành, đánh giá qua hồ sơ nhà trường, sản phẩm và dự án của giáo viên"
+   ],
+   "dung": 1,
+   "giaiThich": "Gồm phương pháp quan sát, vấn đáp, kiểm tra viết bằng trắc nghiệm, tự luận hoặc kết hợp, phương pháp đánh giá qua hồ sơ học tập, các sản phẩm, hoạt động của học sinh..."
+  },
+  {
+   "muc": "3.2.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Kĩ thuật, công cụ đánh giá thường xuyên nào được tài liệu nêu?",
+   "pa": [
+    "Phiếu quan sát, bảng điểm, sổ theo dõi, hỏi – đáp nhanh, kịch bản phỏng vấn",
+    "Phiếu quan sát, bảng kiểm tra, nhật kí ghi chép, đề thi học kì, kịch bản phỏng vấn",
+    "Phiếu quan sát, bảng kiểm tra, nhật kí ghi chép, hỏi – đáp nhanh, kịch bản phỏng vấn",
+    "Phiếu đánh giá, bảng kiểm tra, sổ chủ nhiệm, hỏi – đáp nhanh, bài thi cuối năm"
+   ],
+   "dung": 2,
+   "giaiThich": "Các kĩ thuật, công cụ gồm phiếu quan sát, bảng kiểm tra, nhật kí ghi chép, hỏi – đáp nhanh, sản phẩm học sinh, bài trắc nghiệm, bài thực hành, dự án học tập, bài báo cáo, trình diễn thực, phiếu hỏi, kịch bản phỏng vấn... tạo cơ hội để học sinh tham gia tích cực vào quá trình đánh giá."
+  }
+ ]
+}

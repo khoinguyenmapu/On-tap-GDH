@@ -1,0 +1,85 @@
+{
+ "id": "5-6-3_lua-chon-hinh-thuc-phuong-phap",
+ "ten": "Lựa chọn hình thức, phương pháp, phương tiện tổ chức chủ đề",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.6.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi lựa chọn hình thức, phương pháp tổ chức chủ đề, giáo viên có thể làm gì trong một hoạt động?",
+   "pa": [
+    "Chỉ lựa chọn một hình thức và một phương pháp duy nhất để đảm bảo tính thống nhất của hoạt động",
+    "Lựa chọn nhiều hình thức và phương pháp có vai trò ngang nhau để đảm bảo sự cân bằng của hoạt động",
+    "Lựa chọn nhiều hình thức và phương pháp khác nhau, trong đó có một hình thức, phương pháp chủ đạo, còn lại là hỗ trợ",
+    "Lựa chọn nhiều hình thức nhưng chỉ một phương pháp, để đảm bảo tính khả thi của hoạt động"
+   ],
+   "dung": 2,
+   "giaiThich": "Có thể trong một hoạt động lựa chọn nhiều hình thức, phương pháp khác nhau được thực hiện đan xen; trong đó có một hình thức, phương pháp chủ đạo, còn lại là các hỗ trợ."
+  },
+  {
+   "muc": "5.6.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức thể nghiệm, tương tác được lựa chọn phổ biến khi tổ chức chủ đề gồm những hình thức nào?",
+   "pa": [
+    "Thực địa, thực tế, cắm trại, tham quan, du lịch",
+    "Toạ đàm, hội nghị, hội thảo, diễn đàn, sân khấu tương tác, hội thi, cuộc thi, trò chơi",
+    "Thực hành lao động, hoạt động tình nguyện, thiện nguyện phục vụ cộng đồng",
+    "Dự án, nghiên cứu khoa học, câu lạc bộ, đội, nhóm theo sở thích"
+   ],
+   "dung": 1,
+   "giaiThich": "Hình thức thể nghiệm, tương tác: toạ đàm, hội nghị, hội thảo, diễn đàn, sân khấu tương tác, hội thi, cuộc thi, trò chơi..."
+  },
+  {
+   "muc": "5.6.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức khám phá được lựa chọn phổ biến khi tổ chức chủ đề gồm những hình thức nào?",
+   "pa": [
+    "Thực địa, thực tế, cắm trại, tham quan, du lịch",
+    "Toạ đàm, hội nghị, hội thảo, diễn đàn, sân khấu tương tác",
+    "Thực hành lao động, hoạt động tình nguyện, thiện nguyện phục vụ cộng đồng",
+    "Dự án, nghiên cứu khoa học, câu lạc bộ, đội, nhóm theo sở thích"
+   ],
+   "dung": 0,
+   "giaiThich": "Hình thức khám phá: thực địa, thực tế, cắm trại, tham quan, du lịch..."
+  },
+  {
+   "muc": "5.6.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức cống hiến được lựa chọn phổ biến khi tổ chức chủ đề gồm những hình thức nào?",
+   "pa": [
+    "Thực địa, thực tế, cắm trại, tham quan, du lịch",
+    "Toạ đàm, hội nghị, hội thảo, diễn đàn, hội thi, trò chơi",
+    "Dự án, nghiên cứu khoa học, câu lạc bộ, đội, nhóm theo sở thích",
+    "Thực hành lao động, hoạt động tình nguyện, thiện nguyện phục vụ cộng đồng"
+   ],
+   "dung": 3,
+   "giaiThich": "Hình thức cống hiến: thực hành lao động, hoạt động tình nguyện, thiện nguyện phục vụ cộng đồng..."
+  },
+  {
+   "muc": "5.6.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức nghiên cứu được lựa chọn phổ biến khi tổ chức chủ đề gồm những hình thức nào?",
+   "pa": [
+    "Dự án, nghiên cứu khoa học, câu lạc bộ, đội, nhóm theo sở thích",
+    "Thực địa, thực tế, cắm trại, tham quan, du lịch",
+    "Toạ đàm, hội nghị, hội thảo, diễn đàn, hội thi, trò chơi",
+    "Thực hành lao động, hoạt động tình nguyện, thiện nguyện phục vụ cộng đồng"
+   ],
+   "dung": 0,
+   "giaiThich": "Hình thức nghiên cứu: dự án, nghiên cứu khoa học, câu lạc bộ, đội, nhóm theo sở thích..."
+  },
+  {
+   "muc": "5.6.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi tổ chức hoạt động trải nghiệm, giáo viên cần làm gì với phương tiện, điều kiện tổ chức?",
+   "pa": [
+    "Đề xuất nhà trường mua sắm đầy đủ phương tiện; huy động kinh phí từ cha mẹ học sinh; phối hợp với các doanh nghiệp ở địa phương",
+    "Chỉ sử dụng phương tiện, điều kiện sẵn có của nhà trường; hạn chế huy động đóng góp của học sinh và gia đình",
+    "Khai thác phương tiện sẵn có của nhà trường; huy động sự đóng góp của học sinh; không cần phối hợp với các tổ chức bên ngoài",
+    "Khai thác phương tiện, điều kiện sẵn có của nhà trường; huy động sự đóng góp của học sinh và gia đình; phối hợp với các cơ quan, đơn vị, tổ chức ở địa phương"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên cần khai thác những phương tiện, điều kiện sẵn có của nhà trường, huy động sự đóng góp của học sinh và gia đình học sinh, cần phối hợp với các cơ quan, đơn vị, tổ chức ở địa phương để có sự trợ giúp và đảm bảo tính khả thi, tính tiết kiệm."
+  }
+ ]
+}

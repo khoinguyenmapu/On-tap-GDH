@@ -1,0 +1,774 @@
+{
+ "id": "1-1-4_dac-diem-hoat-dong-su-pham",
+ "ten": "Đặc điểm hoạt động sư phạm của giáo viên",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, hoạt động sư phạm là hoạt động như thế nào?",
+   "pa": [
+    "Có mục đích, có kế hoạch khoa học",
+    "Có kế hoạch, có phương pháp khoa học",
+    "Có mục đích, có tổ chức chặt chẽ",
+    "Có mục tiêu, có nội dung khoa học"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu định nghĩa hoạt động sư phạm là hoạt động có mục đích, có kế hoạch khoa học nhằm hình thành và phát triển toàn diện nhân cách con người. Các phương án còn lại thay một vế bằng \"tổ chức chặt chẽ\", \"phương pháp\", \"mục tiêu, nội dung\"."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, mục đích giáo dục của hoạt động sư phạm là gì?",
+   "pa": [
+    "Đào tạo những thế hệ sau cho đất nước",
+    "Đào tạo nguồn nhân lực cho xã hội",
+    "Đào tạo đội ngũ nhà giáo cho xã hội",
+    "Bồi dưỡng nhân tài cho đất nước"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu ghi mục đích giáo dục của hoạt động sư phạm là đào tạo nguồn nhân lực cho xã hội. \"Đào tạo những thế hệ sau\" gắn với nhận định của Chủ tịch Hồ Chí Minh về nghề vẻ vang nhất; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, hoạt động sư phạm có bao nhiêu yếu tố cấu thành?",
+   "pa": [
+    "Ba yếu tố",
+    "Sáu yếu tố",
+    "Bốn yếu tố",
+    "Năm yếu tố"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động sư phạm có năm yếu tố cấu thành: mục đích, đối tượng, công cụ, sản phẩm, môi trường và điều kiện. \"Môi trường, điều kiện\" là một yếu tố nên không tính thành sáu."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Phủ định",
+   "hoi": "Yếu tố nào KHÔNG nằm trong các yếu tố cấu thành hoạt động sư phạm theo tài liệu?",
+   "pa": [
+    "Công cụ",
+    "Sản phẩm",
+    "Phương pháp",
+    "Đối tượng"
+   ],
+   "dung": 2,
+   "giaiThich": "Năm yếu tố là mục đích, đối tượng, công cụ, sản phẩm, môi trường và điều kiện; phương pháp không phải một yếu tố riêng. Công cụ, sản phẩm, đối tượng đều thuộc năm yếu tố."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Xét ở yếu tố mục đích, hoạt động sư phạm được coi là góp phần làm gì?",
+   "pa": [
+    "Tái sản xuất văn hóa xã hội",
+    "Đào tạo những thế hệ sau",
+    "Tạo ra những con người sáng tạo",
+    "Sáng tạo ra con người"
+   ],
+   "dung": 3,
+   "giaiThich": "Ở yếu tố mục đích, hoạt động sư phạm được coi là góp phần \"sáng tạo ra con người\". \"Tạo ra những con người sáng tạo\" là lí do Phạm Văn Đồng coi nghề dạy học là nghề sáng tạo bậc nhất; \"đào tạo những thế hệ sau\" là nhận định của Chủ tịch Hồ Chí Minh; \"tái sản xuất văn hóa\" thuộc ý dấu nối văn hóa của giáo viên."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Ở yếu tố mục đích, hoạt động sư phạm chuẩn bị cho người học những gì theo yêu cầu xã hội?",
+   "pa": [
+    "Kỹ năng, kỹ xảo",
+    "Nghề nghiệp, việc làm",
+    "Năng lực, phẩm chất",
+    "Tri thức, kỹ năng"
+   ],
+   "dung": 2,
+   "giaiThich": "Mục đích của hoạt động sư phạm gồm chuẩn bị năng lực, phẩm chất theo yêu cầu xã hội. \"Tri thức, kỹ năng\" và \"kỹ năng, kỹ xảo\" thuộc yếu tố công cụ; \"nghề nghiệp, việc làm\" không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Đối tượng của hoạt động sư phạm được tài liệu xác định là gì?",
+   "pa": [
+    "Người học, thế hệ trẻ đang lớn lên",
+    "Nguồn nhân lực cho toàn xã hội",
+    "Nhân cách toàn diện của người học",
+    "Tri thức, kỹ năng, kỹ xảo cần truyền đạt"
+   ],
+   "dung": 0,
+   "giaiThich": "Đối tượng là con người, cụ thể là người học, thế hệ trẻ đang lớn lên. Tri thức, kỹ năng, kỹ xảo là công cụ; nhân cách toàn diện của người học là sản phẩm; nguồn nhân lực cho xã hội là mục đích giáo dục của hoạt động sư phạm."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi mô tả yếu tố đối tượng, tài liệu nói thế hệ trẻ đang ở giai đoạn nào của nhân cách?",
+   "pa": [
+    "Đang bắt đầu hình thành nhân cách",
+    "Đang phát triển mạnh nhất về nhân cách",
+    "Đang ổn định dần về nhân cách",
+    "Đã hình thành xong nhân cách"
+   ],
+   "dung": 0,
+   "giaiThich": "Ở yếu tố đối tượng, tài liệu mô tả thế hệ trẻ đang lớn lên và đang bắt đầu hình thành nhân cách. \"Phát triển mạnh nhất\" là cách tài liệu nói về giai đoạn học ở trường trong phần chức năng đặt nền móng và định hướng của giáo viên, không phải mô tả đối tượng; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo yếu tố đối tượng, sự phát triển nhân cách người học chịu tác động như thế nào?",
+   "pa": [
+    "Chỉ từ nhân cách giáo viên, không từ nhân tố khác",
+    "Rất lớn từ nhân cách giáo viên và nhiều nhân tố khác",
+    "Hoàn toàn từ môi trường sư phạm của nhà trường",
+    "Rất lớn từ gia đình, rất ít từ nhân cách giáo viên"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu ghi: phát triển nhân cách người học chịu tác động rất lớn từ nhân cách giáo viên và nhiều nhân tố khác. Các phương án còn lại thêm từ tuyệt đối (\"chỉ\", \"hoàn toàn\") hoặc đảo vai trò của nhân cách giáo viên."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Hệ thống tri thức, kỹ năng, kỹ xảo và phương tiện dạy học thuộc yếu tố nào của hoạt động sư phạm?",
+   "pa": [
+    "Môi trường, điều kiện",
+    "Mục đích",
+    "Đối tượng",
+    "Công cụ"
+   ],
+   "dung": 3,
+   "giaiThich": "Đây là thành phần của yếu tố công cụ. Môi trường, điều kiện cũng nhắc đến \"phương tiện\" nhưng gồm không gian, hoàn cảnh, điều kiện vật chất và tinh thần, không có tri thức, kỹ năng, kỹ xảo; đối tượng là người học; mục đích là phát triển toàn diện nhân cách."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Phủ định",
+   "hoi": "Nội dung nào KHÔNG thuộc yếu tố công cụ của hoạt động sư phạm?",
+   "pa": [
+    "Các dạng hoạt động và giao lưu",
+    "Phương tiện dạy học",
+    "Điều kiện vật chất và tinh thần",
+    "Hệ thống tri thức, kỹ năng, kỹ xảo"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều kiện vật chất và tinh thần thuộc yếu tố môi trường, điều kiện. Hệ thống tri thức, kỹ năng, kỹ xảo; các dạng hoạt động và giao lưu; phương tiện dạy học đều là công cụ của hoạt động sư phạm."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong các công cụ của hoạt động sư phạm, công cụ nào quan trọng nhất?",
+   "pa": [
+    "Hoạt động và giao lưu",
+    "Hệ thống tri thức khoa học",
+    "Phương tiện dạy học hiện đại",
+    "Nhân cách của giáo viên"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu khẳng định nhân cách của giáo viên là công cụ quan trọng nhất. Tri thức, phương tiện dạy học, hoạt động và giao lưu cũng là công cụ nhưng không được xếp là quan trọng nhất."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Sản phẩm của hoạt động sư phạm là gì?",
+   "pa": [
+    "Hiệu quả kinh tế cho xã hội",
+    "Tri thức, kỹ năng của người học",
+    "Nhân cách toàn diện của người học",
+    "Nguồn nhân lực cho toàn xã hội"
+   ],
+   "dung": 2,
+   "giaiThich": "Sản phẩm là nhân cách toàn diện của người học. Nguồn nhân lực cho xã hội là mục đích giáo dục; tri thức, kỹ năng thuộc công cụ; hiệu quả kinh tế là điều hoạt động sư phạm đem lại, không phải sản phẩm."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nhận định nào đúng về sản phẩm của hoạt động sư phạm?",
+   "pa": [
+    "Không tạo sản phẩm vật chất trực tiếp, chỉ đem lại hiệu quả tinh thần",
+    "Không tạo sản phẩm vật chất trực tiếp nên ít đem lại hiệu quả kinh tế",
+    "Không tạo sản phẩm vật chất trực tiếp nhưng đem lại hiệu quả kinh tế lớn",
+    "Tạo ra sản phẩm vật chất trực tiếp và đem lại hiệu quả kinh tế lớn"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu ghi: hoạt động sư phạm không tạo sản phẩm vật chất trực tiếp nhưng đem lại hiệu quả kinh tế lớn. Các phương án còn lại đảo một vế: cho rằng có tạo sản phẩm vật chất, ít hiệu quả kinh tế, hoặc chỉ có hiệu quả tinh thần."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Tài liệu nhận xét việc đánh giá chất lượng sản phẩm của hoạt động sư phạm như thế nào?",
+   "pa": [
+    "Rất khó khăn, tốn kém",
+    "Rất khó khăn, lâu dài",
+    "Dễ dàng nhưng lâu dài",
+    "Khó khăn nhưng nhanh chóng"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu ghi việc đánh giá chất lượng rất khó khăn, lâu dài. Các phương án còn lại đổi một vế thành \"nhanh chóng\", \"dễ dàng\" hoặc \"tốn kém\"."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Tình huống",
+   "hoi": "Giáo viên thấy sự tiến bộ về nhân cách của học sinh phải nhiều năm mới rõ, khó đo ngay bằng điểm số. Điều này thể hiện đặc thù của yếu tố nào?",
+   "pa": [
+    "Đối tượng",
+    "Mục đích",
+    "Công cụ",
+    "Sản phẩm"
+   ],
+   "dung": 3,
+   "giaiThich": "Việc đánh giá chất lượng rất khó khăn, lâu dài là đặc thù của yếu tố sản phẩm (nhân cách toàn diện của người học). Đối tượng nói về người học đang lớn lên; mục đích nói về phát triển toàn diện nhân cách; công cụ nói về tri thức, hoạt động, phương tiện và nhân cách giáo viên."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Yếu tố môi trường, điều kiện của hoạt động sư phạm bao gồm những gì?",
+   "pa": [
+    "Không gian, hoàn cảnh, tri thức, điều kiện vật chất và tinh thần",
+    "Không gian, thời gian, phương tiện, điều kiện vật chất và tinh thần",
+    "Không gian, hoàn cảnh, phương tiện, các dạng hoạt động và giao lưu",
+    "Không gian, hoàn cảnh, phương tiện, điều kiện vật chất và tinh thần"
+   ],
+   "dung": 3,
+   "giaiThich": "Môi trường, điều kiện gồm không gian, hoàn cảnh, phương tiện, điều kiện vật chất và tinh thần. \"Tri thức\" và \"các dạng hoạt động và giao lưu\" thuộc yếu tố công cụ; \"thời gian\" không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, môi trường, điều kiện của hoạt động sư phạm phải đáp ứng điều gì?",
+   "pa": [
+    "Đáp ứng điều lệ của nhà trường",
+    "Đáp ứng chuẩn nghề nghiệp giáo viên",
+    "Đáp ứng chuẩn mực sư phạm",
+    "Đáp ứng mong muốn của người học"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu ghi môi trường, điều kiện phải đáp ứng chuẩn mực sư phạm. Chuẩn nghề nghiệp giáo viên là Thông tư 20/2018; điều lệ nhà trường xuất hiện ở nhiệm vụ gương mẫu của giáo viên; mong muốn của người học không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Ý \"không xa thực tế cuộc sống\" thuộc yếu tố nào của hoạt động sư phạm?",
+   "pa": [
+    "Yếu tố môi trường, điều kiện",
+    "Yếu tố công cụ của hoạt động",
+    "Yếu tố sản phẩm của hoạt động",
+    "Yếu tố mục đích của hoạt động"
+   ],
+   "dung": 0,
+   "giaiThich": "Môi trường, điều kiện của hoạt động sư phạm phải đáp ứng chuẩn mực sư phạm và không xa thực tế cuộc sống. Mục đích, công cụ, sản phẩm không chứa ý này."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, môi trường sư phạm diễn ra ở những đâu?",
+   "pa": [
+    "Trường học, gia đình và cộng đồng",
+    "Trường học, lớp học và gia đình",
+    "Nhà trường và các tổ chức đoàn thể",
+    "Trường học, tổ chuyên môn và cộng đồng"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu ghi môi trường sư phạm diễn ra ở trường học, gia đình và cộng đồng. Các phương án còn lại bỏ gia đình hoặc cộng đồng và thay bằng lớp học, tổ chuyên môn, tổ chức đoàn thể."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao hoạt động sư phạm đòi hỏi người giáo viên có những phẩm chất và năng lực đặc thù?",
+   "pa": [
+    "Vì chỉ mang tính nghệ thuật, không theo khuôn mẫu nào",
+    "Vì vừa mang tính khoa học, vừa mang tính nghệ thuật cao",
+    "Vì vừa mang tính chính trị, vừa mang tính xã hội cao",
+    "Vì vừa mang tính khoa học, vừa mang tính kỹ thuật cao"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu giải thích: hoạt động sư phạm vừa mang tính khoa học, vừa mang tính nghệ thuật cao, nên đòi hỏi phẩm chất và năng lực đặc thù. Các phương án còn lại thay \"nghệ thuật\" bằng \"kỹ thuật\", thêm từ \"chỉ\" bỏ mất tính khoa học, hoặc đổi sang tính chính trị, xã hội."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhận định \"nghề dạy học là nghề sáng tạo bậc nhất\" được tài liệu gắn với ai?",
+   "pa": [
+    "Comenxki",
+    "Phạm Văn Đồng",
+    "Hồ Chí Minh",
+    "Nghị quyết Trung ương 2 khóa VIII"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu dẫn nhận định của Phạm Văn Đồng. Chủ tịch Hồ Chí Minh coi nghề đào tạo những thế hệ sau là nghề vẻ vang nhất; Comenxki gọi giáo viên là người chuyển giao ngọn đuốc văn minh; Nghị quyết Trung ương 2 khóa VIII khẳng định giáo viên giữ vai trò quyết định chất lượng giáo dục."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, vì sao nghề dạy học được coi là nghề sáng tạo bậc nhất?",
+   "pa": [
+    "Vì nó chuyển giao ngọn đuốc văn minh",
+    "Vì nó tạo ra những con người sáng tạo",
+    "Vì nó đào tạo những thế hệ sau",
+    "Vì nó sáng tạo ra con người toàn diện"
+   ],
+   "dung": 1,
+   "giaiThich": "Lí do được nêu là nghề dạy học tạo ra những con người sáng tạo. \"Sáng tạo ra con người\" là cách nói ở yếu tố mục đích; \"đào tạo những thế hệ sau\" là nhận định của Chủ tịch Hồ Chí Minh; \"chuyển giao ngọn đuốc văn minh\" là nhận định của Comenxki."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, tác động sư phạm chỉ hiệu quả khi đáp ứng điều kiện nào?",
+   "pa": [
+    "Phù hợp quy luật tâm lí, nhận thức người học",
+    "Phù hợp với nguyện vọng của cha mẹ học sinh",
+    "Phù hợp với quy luật phát triển kinh tế, xã hội",
+    "Phù hợp với kế hoạch dạy học của nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Tác động sư phạm chỉ hiệu quả khi phù hợp với quy luật tâm lí, nhận thức của người học, nên nhà giáo dục phải nắm vững các quy luật đó. Các phương án còn lại đổi đối tượng của sự phù hợp sang kinh tế, xã hội, kế hoạch nhà trường hoặc cha mẹ học sinh."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Đối tượng của lao động sư phạm là gì?",
+   "pa": [
+    "Con người có nghề nghiệp đã qua đào tạo",
+    "Con người",
+    "Con người có phẩm chất đạo đức tốt",
+    "Con người phát triển toàn diện"
+   ],
+   "dung": 1,
+   "giaiThich": "Đối tượng của hoạt động sư phạm là con người (người học). Con người phát triển toàn diện là sản phẩm."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên dùng hệ thống tri thức, tư cách đạo đức, óc thẩm mỹ, tâm hồn, nhân cách của mình để tác động đến học sinh. Đó là đặc điểm nào của lao động sư phạm?",
+   "pa": [
+    "Đối tượng / sản phẩm",
+    "Mục đích",
+    "Công cụ",
+    "Không gian / thời gian"
+   ],
+   "dung": 2,
+   "giaiThich": "Tri thức, đạo đức, nhân cách của giáo viên là công cụ lao động sư phạm; nhân cách giáo viên là công cụ quan trọng nhất."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Đối với giáo viên trung học phổ thông, việc xác định mục đích hoạt động sư phạm có tầm quan trọng đặc biệt vì sao?",
+   "pa": [
+    "Có cơ sở để chọn đối tượng giáo dục phù hợp với nội dung đã định sẵn",
+    "Có cơ sở để thuyết phục nhiều lực lượng cùng tham gia giáo dục",
+    "Có cơ sở để đặt niềm tin vào việc thực hiện công tác giáo dục",
+    "Có cơ sở để lựa chọn nội dung, phương pháp, hình thức tổ chức hoạt động giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Mục đích định hướng cho toàn bộ hoạt động, từ đó chọn nội dung, phương pháp, hình thức. Đối tượng là người học, không được chọn cho vừa nội dung."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Sản phẩm của hoạt động sư phạm là gì?",
+   "pa": [
+    "Sự tái tạo tri thức có mục đích của học sinh",
+    "Bài học gắn với chủ đề môn học",
+    "Thái độ, tình cảm tích cực của học sinh",
+    "Nhân cách toàn diện của người học"
+   ],
+   "dung": 3,
+   "giaiThich": "Sản phẩm của hoạt động sư phạm là nhân cách toàn diện của người học; thái độ, tình cảm hay tri thức chỉ là một phần."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Tình huống",
+   "hoi": "Người giáo viên cần nắm kiến thức tâm lý và giáo dục có hệ thống khi tổ chức hoạt động sư phạm. Điều này phản ánh tính chất nào của hoạt động sư phạm?",
+   "pa": [
+    "Tính độc lập",
+    "Tính khoa học",
+    "Tính sáng tạo",
+    "Tính nghệ thuật"
+   ],
+   "dung": 1,
+   "giaiThich": "Nắm kiến thức tâm lý, giáo dục một cách hệ thống là yêu cầu về tính khoa học của hoạt động sư phạm."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Đâu là một trong những công cụ quan trọng nhất của hoạt động sư phạm?",
+   "pa": [
+    "Cơ sở vật chất",
+    "Nhân cách của người giáo viên",
+    "Học liệu số",
+    "Các quyết định của Hiệu trưởng"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhân cách của giáo viên là loại công cụ quan trọng nhất, chủ yếu nhất của hoạt động sư phạm."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Môi trường sư phạm là gì?",
+   "pa": [
+    "Không gian, hoàn cảnh, phương tiện đáp ứng những yêu cầu chuẩn mực sư phạm",
+    "Không gian, hoàn cảnh, phương tiện đáp ứng những yêu cầu của đất nước",
+    "Không gian, hoàn cảnh, phương tiện đáp ứng những yêu cầu của nhân loại",
+    "Không gian, hoàn cảnh, phương tiện đáp ứng những yêu cầu của đời sống"
+   ],
+   "dung": 0,
+   "giaiThich": "Môi trường sư phạm đáp ứng yêu cầu chuẩn mực sư phạm, đồng thời không xa rời thực tế cuộc sống; các phương án khác thay “chuẩn mực sư phạm” bằng nhân loại, đời sống, đất nước."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động sư phạm của giáo viên có tính nghệ thuật vì sao?",
+   "pa": [
+    "Người giáo viên phải tích cực đổi mới bài học",
+    "Người giáo viên phải có sự khéo léo trong ứng xử sư phạm",
+    "Người giáo viên phải thấu hiểu tâm lý của học sinh",
+    "Người giáo viên phải có kiến thức chuyên môn tốt"
+   ],
+   "dung": 1,
+   "giaiThich": "Tính nghệ thuật thể hiện ở sự khéo léo trong ứng xử sư phạm. Kiến thức chuyên môn và hiểu tâm lý thuộc tính khoa học; đổi mới bài học thuộc tính sáng tạo."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, mục đích của hoạt động sư phạm quy định điều gì?",
+   "pa": [
+    "Phương hướng, nội dung và phương pháp trong giáo dục",
+    "Phương hướng, tổ chức, đánh giá và các mối quan hệ trong giáo dục",
+    "Phương hướng, tổ chức, đánh giá và nhân cách người học",
+    "Nội dung, tổ chức, đánh giá và các mối quan hệ trong giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Mục đích hoạt động sư phạm quy định phương hướng, tổ chức, đánh giá... và những mối quan hệ trong giáo dục."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, mục đích của hoạt động sư phạm có đặc điểm gì?",
+   "pa": [
+    "Luôn vận động và biến đổi theo các giai đoạn phát triển của xã hội",
+    "Luôn ổn định và thống nhất qua mọi giai đoạn phát triển của xã hội",
+    "Chỉ thay đổi khi chương trình giáo dục của nhà trường thay đổi",
+    "Luôn gắn với trình độ phát triển nhân cách của từng người học"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu mục đích đó luôn vận động và biến đổi theo các giai đoạn phát triển của xã hội, nên giáo viên cần xác định đúng và điều chỉnh kịp thời."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao người giáo viên cần xác định đúng mục đích giáo dục, mục tiêu giáo dục và có sự điều chỉnh kịp thời?",
+   "pa": [
+    "Để hoạt động giáo dục có tính khoa học và đem lại hiệu quả kinh tế",
+    "Để hoạt động giáo dục có tính nghệ thuật và gây hứng thú người học",
+    "Để hoạt động giáo dục có tính định hướng và đem lại hiệu quả cao",
+    "Để hoạt động giáo dục có tính toàn diện và tạo ra nhiều sản phẩm"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu mục tiêu là làm cho hoạt động giáo dục có tính định hướng và đem lại hiệu quả cao."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động sư phạm đòi hỏi ở nhà sư phạm năng lực phẩm chất của những ai?",
+   "pa": [
+    "Nhà khoa học, nhà nghệ thuật, người làm công tác xã hội",
+    "Nhà khoa học, nhà quản lí, người làm công tác xã hội",
+    "Nhà quản lí, nhà tâm lí, người làm công tác xã hội",
+    "Nhà khoa học, nhà quản lí, người làm công tác truyền thông"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động sư phạm không đơn thuần là hoạt động trí óc mà đòi hỏi năng lực phẩm chất của nhà khoa học, nhà quản lí, người làm công tác xã hội."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, hoạt động sư phạm là hoạt động như thế nào về mặt tâm lí – lao động?",
+   "pa": [
+    "Luôn căng thẳng, đòi hỏi sự thích ứng, thấu cảm, sáng tạo không ngừng",
+    "Luôn ổn định, đòi hỏi sự kiên trì, thấu cảm, sáng tạo không ngừng",
+    "Luôn căng thẳng, đòi hỏi sự nghiêm khắc, thấu cảm, kỉ luật không ngừng",
+    "Luôn nhẹ nhàng, đòi hỏi sự thích ứng, kiên nhẫn, sáng tạo không ngừng"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu hoạt động sư phạm luôn căng thẳng, đòi hỏi sự thích ứng, sự thấu cảm, sự sáng tạo không ngừng."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động sư phạm góp phần \"sáng tạo ra con người\" và còn làm gì cho xã hội?",
+   "pa": [
+    "Tạo ra lợi nhuận trực tiếp, thúc đẩy xã hội phát triển",
+    "Tái sản xuất sức lao động xã hội, tạo ra sản phẩm vật chất",
+    "Tái sản xuất sức lao động xã hội, thúc đẩy xã hội phát triển",
+    "Bảo tồn văn hoá xã hội, tạo ra lợi nhuận kinh tế trực tiếp"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu hoạt động sư phạm góp phần \"sáng tạo ra con người\", tái sản xuất sức lao động xã hội, thúc đẩy xã hội phát triển; nó không tạo ra lợi nhuận hay sản phẩm vật chất trực tiếp."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, con người là đối tượng của hoạt động sư phạm khác con người nói chung ở chỗ nào?",
+   "pa": [
+    "Là thế hệ trẻ đang lớn lên, hoàn toàn thụ động trước các tác động giáo dục",
+    "Là thế hệ trẻ đã hình thành nhân cách, cần được giáo dục để hoàn thiện",
+    "Là thế hệ trẻ chỉ chịu tác động của người giáo viên trong nhà trường",
+    "Là thế hệ trẻ đang lớn lên, trong giai đoạn bắt đầu hình thành, phát triển nhân cách"
+   ],
+   "dung": 3,
+   "giaiThich": "Đối tượng là người học – thế hệ trẻ đang lớn lên, trong giai đoạn bắt đầu hình thành, phát triển nhân cách; họ cũng chịu tác động của nhiều nhân tố khác ngoài giáo viên."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động sư phạm có nhiệm vụ gì đối với các nhân tố cùng tác động đến sự phát triển nhân cách người học?",
+   "pa": [
+    "Loại bỏ mọi tác động không phù hợp với mục đích, phương hướng của nhà trường",
+    "Phát huy từng tác động một cách riêng biệt theo nhu cầu của người học",
+    "Giao cho gia đình và xã hội thực hiện các tác động ngoài nhà trường",
+    "Điều chỉnh và thống nhất mọi tác động theo một mục đích, phương hướng đúng đắn"
+   ],
+   "dung": 3,
+   "giaiThich": "Người học chịu nhiều tác động nhiều chiều, nhiều mức độ khác nhau, nên hoạt động sư phạm có nhiệm vụ điều chỉnh và thống nhất mọi tác động theo một mục đích, phương hướng đúng đắn."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Người học – đối tượng của hoạt động sư phạm – được tài liệu xác định là gì?",
+   "pa": [
+    "Khách thể thụ động, tiếp nhận, thực thể tự nhiên có ý thức",
+    "Chủ thể năng động, tiếp nhận, thực thể xã hội có kinh nghiệm",
+    "Chủ thể năng động, sáng tạo, thực thể xã hội có ý thức",
+    "Khách thể năng động, sáng tạo, thực thể xã hội có ý thức"
+   ],
+   "dung": 2,
+   "giaiThich": "Người học là một chủ thể năng động, sáng tạo, là một thực thể xã hội có ý thức, nên tác động sư phạm chỉ hiệu quả khi phát huy tính tích cực, chủ động, sáng tạo của người học."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, tác động sư phạm chỉ có hiệu quả khi có sự thống nhất giữa những gì?",
+   "pa": [
+    "Dạy học và giáo dục, tự hoàn thiện",
+    "Giáo dục và tự giáo dục, tự hoàn thiện",
+    "Giáo dục và tự học, tự hoàn thiện",
+    "Tác động và tương tác, tự hoàn thiện"
+   ],
+   "dung": 1,
+   "giaiThich": "Tác động sư phạm chỉ có hiệu quả khi phát huy tính tích cực của người học, khi có sự thống nhất giữa giáo dục và tự giáo dục, tự hoàn thiện."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Để tác động sư phạm phù hợp các quy luật của sự hình thành và phát triển nhân cách, nhà giáo dục cần có điều gì?",
+   "pa": [
+    "Nắm vững quy luật, có trình độ, hiểu biết sư phạm, có nhân cách tốt đẹp",
+    "Nắm vững quy luật, có kinh nghiệm thực tiễn, có nhân cách tốt đẹp",
+    "Nắm vững quy luật, có trình độ, hiểu biết sư phạm, có sức khoẻ tốt",
+    "Nắm vững chương trình, có trình độ, hiểu biết sư phạm, có nhân cách tốt đẹp"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu nhà giáo dục phải nắm vững những quy luật, có trình độ, hiểu biết sư phạm, có nhân cách tốt đẹp."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao công cụ của hoạt động sư phạm rất đặc biệt?",
+   "pa": [
+    "Vì hoạt động sư phạm tác động đến trí tuệ, kĩ năng, kĩ xảo của con người",
+    "Vì hoạt động sư phạm tác động đến thể chất, tinh thần, nhận thức của con người",
+    "Vì hoạt động sư phạm tác động đến nhân cách, môi trường, điều kiện của con người",
+    "Vì hoạt động sư phạm tác động đến tư tưởng, tình cảm, thái độ của con người"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động sư phạm là hoạt động đặc thù, tác động đến tư tưởng, tình cảm, thái độ của con người nên công cụ hoạt động rất đặc biệt."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Công cụ của hoạt động sư phạm gồm những gì (không kể nhân cách giáo viên)?",
+   "pa": [
+    "Hệ thống tri thức, kĩ năng, kĩ xảo; các dạng hoạt động và giao lưu; không gian và hoàn cảnh sư phạm",
+    "Hệ thống tri thức, kĩ năng, kĩ xảo; các dạng hoạt động và giao lưu; các loại phương tiện dạy học và giáo dục",
+    "Hệ thống tri thức, kĩ năng, kĩ xảo; các phương tiện dạy học; điều kiện vật chất và tinh thần",
+    "Hệ thống nội dung, phương pháp; các dạng hoạt động và giao lưu; các phương tiện dạy học"
+   ],
+   "dung": 1,
+   "giaiThich": "Công cụ gồm hệ thống tri thức, kĩ năng, kĩ xảo; các dạng hoạt động và giao lưu; các loại phương tiện dạy học và giáo dục; trong đó nhân cách giáo viên là công cụ quan trọng nhất, chủ yếu nhất. Không gian, hoàn cảnh, điều kiện vật chất và tinh thần thuộc yếu tố môi trường, điều kiện."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhân cách của giáo viên làm công cụ hoạt động sư phạm gồm những nội dung nào?",
+   "pa": [
+    "Phẩm chất chính trị, đạo đức, phong cách nhà giáo, tình yêu nghề nghiệp, yêu thương người học, kĩ năng sống",
+    "Phẩm chất chính trị, đạo đức, phong cách nhà giáo, tình yêu nghề nghiệp, sức khoẻ, trình độ chuyên môn, nghiệp vụ",
+    "Phẩm chất chính trị, đạo đức, phong cách nhà giáo, tình yêu nghề nghiệp, yêu thương người học, trình độ chuyên môn, nghiệp vụ",
+    "Phẩm chất đạo đức, phong cách nhà giáo, tình yêu nghề nghiệp, yêu thương người học, trình độ ngoại ngữ, tin học"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu giáo viên dùng nhân cách của chính mình, gồm phẩm chất chính trị, đạo đức, phong cách nhà giáo, tình yêu nghề nghiệp, yêu thương người học, trình độ chuyên môn, nghiệp vụ sư phạm và toàn bộ phẩm chất, năng lực nghề nghiệp."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hoạt động sư phạm được tài liệu mô tả là dạng lao động sản xuất nào?",
+   "pa": [
+    "\"Phi vật chất\"",
+    "\"Vật chất gián tiếp\"",
+    "\"Tinh thần thuần tuý\"",
+    "\"Phi lợi nhuận\""
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu hoạt động sư phạm là một dạng lao động sản xuất \"phi vật chất\" nhưng đem lại hiệu quả kinh tế to lớn."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, nhân cách của người học thuộc loại sản phẩm nào so với mọi loại sản phẩm khác?",
+   "pa": [
+    "Sản phẩm vật chất quý giá nhất",
+    "Sản phẩm tinh thần quý giá nhất",
+    "Sản phẩm kinh tế có hiệu quả nhất",
+    "Sản phẩm xã hội cần thiết nhất"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhân cách của người học thuộc về sản phẩm tinh thần quý giá nhất so với mọi loại sản phẩm khác."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Dưới tác động giáo dục, người học có những chuyển biến nào trong nhân cách?",
+   "pa": [
+    "Chuyển biến sâu xa về chất chỉ trong phẩm chất và năng lực nghề nghiệp",
+    "Chuyển biến nhanh chóng về lượng trong toàn bộ phẩm chất, năng lực, thể chất",
+    "Chuyển biến sâu xa về chất trong toàn bộ phẩm chất, năng lực, thể chất",
+    "Chuyển biến sâu xa về chất trong tri thức, kĩ năng và thái độ học tập"
+   ],
+   "dung": 2,
+   "giaiThich": "Người học có những chuyển biến sâu xa về chất trong nhân cách, tức những biến đổi trong toàn bộ phẩm chất, năng lực, thể chất nói chung."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhận định \"Không có một thứ lao động nào mà những sai lầm và thất bại lại dẫn đến những hậu quả nặng nề như lao động của người giáo viên\" là của ai?",
+   "pa": [
+    "Phạm Văn Đồng",
+    "A. F. Đixtecvec",
+    "Raja Roy Singh",
+    "V. A. Xu-khôm-lin-xki"
+   ],
+   "dung": 3,
+   "giaiThich": "Đây là lời của nhà sư phạm nổi tiếng V. A. Xu-khôm-lin-xki khi nói về lao động sư phạm. Phạm Văn Đồng nói nghề dạy học là nghề sáng tạo bậc nhất."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Xu-khôm-lin-xki, người thầy giáo phải lao động như thế nào để thấy được đối tượng sáng tạo của mình?",
+   "pa": [
+    "Từ năm này sang năm khác, từng mười năm trôi qua mới hiểu được",
+    "Từ ngày này sang ngày khác, từng năm trôi qua mới hiểu được",
+    "Từ năm này sang năm khác, từng thế hệ trôi qua mới hiểu được",
+    "Từ khoá học này sang khoá học khác, mỗi năm đều thấy được ngay"
+   ],
+   "dung": 0,
+   "giaiThich": "Trích dẫn nêu người thầy giáo phải lao động từ năm này sang năm khác để thấy được đối tượng sáng tạo của mình; từng mười năm trôi qua bạn mới hiểu được điều đó."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Môi trường sư phạm là môi trường như thế nào?",
+   "pa": [
+    "Được hình thành tự nhiên, ít chịu tác động của giáo viên",
+    "Được xây dựng riêng trong trường học, tách khỏi thực tế",
+    "Được chọn lựa, được xây dựng có mục đích sư phạm",
+    "Được chọn lựa từ gia đình, nhà trường và cộng đồng sẵn có"
+   ],
+   "dung": 2,
+   "giaiThich": "Môi trường sư phạm là một loại môi trường được chọn lựa, được xây dựng có mục đích sư phạm; không chỉ ở trường học mà cả ở gia đình, cộng đồng."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong môi trường sư phạm, các hoạt động và giao tiếp được tổ chức với vai trò nào của giáo viên và người học?",
+   "pa": [
+    "Vai trò chủ động của giáo viên và vai trò chủ đạo của người học",
+    "Vai trò quyết định của giáo viên và vai trò tham gia của người học",
+    "Vai trò chủ đạo của giáo viên và vai trò hỗ trợ của người học",
+    "Vai trò chủ đạo của giáo viên và vai trò chủ động, tích cực của người học"
+   ],
+   "dung": 3,
+   "giaiThich": "Các hoàn cảnh, phương tiện, điều kiện chứa đựng những ảnh hưởng tự giác với các hoạt động, giao tiếp được tổ chức có kế hoạch, với vai trò chủ đạo của giáo viên và vai trò chủ động, tích cực của người học."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Môi trường sư phạm là môi trường thực nhưng có sự định hướng tới đâu?",
+   "pa": [
+    "Quá khứ, những giá trị truyền thống phản ánh trong điều kiện hiện tại",
+    "Tương lai, những yêu cầu của cuộc đời tương lai phản ánh trong điều kiện hiện tại",
+    "Thực tiễn, những yêu cầu của nghề nghiệp phản ánh trong điều kiện hiện tại",
+    "Tương lai, những mục tiêu của nhà trường phản ánh trong điều kiện hiện tại"
+   ],
+   "dung": 1,
+   "giaiThich": "Môi trường sư phạm là môi trường thực nhưng có sự định hướng tới tương lai, những yêu cầu của cuộc đời tương lai phản ánh trong điều kiện và hoàn cảnh hiện tại."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Sự tương tác giữa giáo viên – người học với môi trường được tài liệu mô tả như thế nào?",
+   "pa": [
+    "Tương tác biện chứng giữa yếu tố bên trong của người học với yếu tố bên ngoài",
+    "Tương tác một chiều từ yếu tố bên ngoài đến yếu tố bên trong người học",
+    "Tương tác song phương giữa giáo viên với yếu tố bên ngoài môi trường",
+    "Tương tác tự phát giữa yếu tố bên trong của người học với môi trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu sự tương tác biện chứng của những yếu tố bên trong cơ thể, tâm hồn của người học với những yếu tố bên ngoài đang diễn ra sôi động xung quanh."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Môi trường sư phạm sử dụng các yếu tố tự nhiên và xã hội để làm gì?",
+   "pa": [
+    "Hình thành và phát triển nhân cách cá nhân",
+    "Xây dựng và quản lí nhà trường",
+    "Đánh giá sản phẩm giáo dục",
+    "Truyền đạt tri thức khoa học"
+   ],
+   "dung": 0,
+   "giaiThich": "Các yếu tố tự nhiên và xã hội được giáo viên, người học tiếp cận tích cực cho sự hình thành và phát triển nhân cách cá nhân."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Mục đích của “hoạt động sư phạm” là gì?",
+   "pa": [
+    "Giáo dục phát triển toàn diện nhân cách.",
+    "Truyền thụ kiến thức, kĩ năng, kinh nghiệm.",
+    "Yêu cầu học sinh thực hiện các hoạt động học tập phù hợp.",
+    "Dìu dắt học sinh trên giảng đường học tập."
+   ],
+   "dung": 0,
+   "giaiThich": "Đề 1, câu 35. Tài liệu: mục đích của hoạt động sư phạm là hình thành và phát triển toàn diện nhân cách cho người học. Truyền thụ kiến thức, kĩ năng chỉ là một phần công việc; hai phương án còn lại mô tả việc làm cụ thể chứ không phải mục đích."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong hoạt động sư phạm, đâu là thành tố đóng vai trò quan trọng nhất?",
+   "pa": [
+    "Mục đích",
+    "Nội dung",
+    "Cách thức",
+    "Đối tượng"
+   ],
+   "dung": 0,
+   "giaiThich": "Đề bổ sung, câu 23. Tài liệu: mục đích của hoạt động sư phạm quy định phương hướng, tổ chức, đánh giá và những mối quan hệ trong giáo dục, nên mục đích là thành tố quan trọng nhất. Lưu ý: “công cụ quan trọng nhất” là nhân cách giáo viên, đó là câu hỏi khác."
+  },
+  {
+   "muc": "1.1.4",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao hoạt động sư phạm của người giáo viên mang tính khoa học?",
+   "pa": [
+    "Giáo viên cần có kiến thức chuyên môn tốt",
+    "Giáo viên luôn tích cực động viên học sinh",
+    "Giáo viên cần nhìn thấu học sinh ở mọi phương diện",
+    "Giáo viên phải có tài ứng biến trong nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Đề bổ sung, câu 27 (theo đáp án của đề). Tính khoa học gắn với tri thức chuyên môn vững của giáo viên. Tài ứng biến, sự khéo léo trong ứng xử là biểu hiện của tính nghệ thuật (đề 2, câu 36); động viên, nhìn thấu học sinh không phải lí do được nêu."
+  }
+ ]
+}

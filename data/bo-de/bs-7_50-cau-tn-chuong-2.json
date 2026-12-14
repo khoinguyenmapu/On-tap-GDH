@@ -1,0 +1,693 @@
+{
+ "id": "bs-7_50-cau-tn-chuong-2",
+ "ten": "50 câu TN Chương 2",
+ "ngay": "2026-12-14",
+ "cau": [
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Trong vai trò định hướng và tổ chức sự phát triển cá nhân, giáo dục cần đặc biệt chú trọng điều gì?",
+   "pa": [
+    "Truyền đạt kiến thức theo kịp xu hướng của xã hội.",
+    "Tạo ra môi trường học tập thoải mái và sáng tạo.",
+    "Xác định mục đích giáo dục rõ ràng và phù hợp với từng giai đoạn phát triển.",
+    "Phát triển toàn diện cả về kiến thức, kỹ năng và nhân cách."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Vì sao giáo dục cần đi trước, đón đầu sự phát triển của xã hội?",
+   "pa": [
+    "Để đáp ứng nhu cầu ngày càng cao của thị trường lao động.",
+    "Để tạo ra những công dân có năng lực thích ứng với sự thay đổi của xã hội.",
+    "Để dự đoán và ngăn chặn những tác động tiêu cực của sự phát triển.",
+    "Để xây dựng một xã hội phát triển bền vững và hài hòa."
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Trong việc can thiệp và điều chỉnh các yếu tố phát triển nhân cách, giáo dục đóng vai trò như thế nào đối với di truyền?",
+   "pa": [
+    "Giúp di truyền phát huy tối đa tiềm năng vốn có.",
+    "Hạn chế những ảnh hưởng tiêu cực từ di truyền.",
+    "Thay đổi bản chất của di truyền.",
+    "Bổ sung những yếu tố tích cực từ bên ngoài."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Môi trường có vai trò như thế nào trong quá trình giáo dục?",
+   "pa": [
+    "Cung cấp kiến thức và kỹ năng cho người học.",
+    "Tạo ra không gian học tập và giao tiếp.",
+    "Tác động đến ý thức và hành vi của người học.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Hoạt động cá nhân có vai trò gì trong quá trình tự giáo dục?",
+   "pa": [
+    "Giúp người học khám phá và phát triển bản thân.",
+    "Tạo ra động lực học tập và làm việc.",
+    "Rèn luyện kỹ năng tự học và tự đánh giá.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Yếu tố nào sau đây không phải là yêu cầu của giáo dục trong việc phát triển cá nhân?",
+   "pa": [
+    "Dự báo chính xác xu hướng phát triển của xã hội.",
+    "Thống nhất giữa nhà giáo dục và người học.",
+    "Kết hợp chặt chẽ giữa nhà trường, gia đình và xã hội.",
+    "Nhà giáo dục phải có trình độ chuyên môn cao."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Chức năng kinh tế - sản xuất của giáo dục thể hiện rõ nhất ở vai trò nào?",
+   "pa": [
+    "Đào tạo nhân lực chất lượng cao.",
+    "Nâng cao năng suất lao động.",
+    "Tạo ra nguồn vốn nhân lực vững chắc.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Giáo dục đóng vai trò như thế nào trong việc xây dựng hệ tư tưởng của xã hội?",
+   "pa": [
+    "Tuyên truyền và phổ biến chủ trương, chính sách.",
+    "Góp phần hình thành hệ giá trị chung.",
+    "Định hướng dư luận xã hội.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo trình (tr. 36) nêu: giáo dục là phương thức tuyên truyền, phổ biến chủ trương, đường lối, chính sách (A). Giáo dục tác động lớn đến việc xây dựng hệ tư tưởng chi phối toàn xã hội và hình thành thế giới quan, ý thức, tình cảm, hành vi phù hợp chuẩn mực xã hội (B, C). Cả ba ý đều đúng.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Chức năng văn hóa - xã hội của giáo dục thể hiện ở những khía cạnh nào?",
+   "pa": [
+    "Nâng cao dân trí.",
+    "Bảo tồn và phát triển văn hóa.",
+    "Xây dựng cộng đồng văn minh.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Vì sao cần có sự kết hợp chặt chẽ giữa nhà trường, gia đình và xã hội trong giáo dục?",
+   "pa": [
+    "Để tạo ra môi trường giáo dục toàn diện.",
+    "Để đảm bảo tính liên tục của quá trình giáo dục.",
+    "Để phát huy tối đa tiềm năng của người học.",
+    "Tất cả các đáp án trên."
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo trình (tr. 57) nêu: nhà trường, gia đình, xã hội đều có ưu thế riêng. Phối hợp cả ba tạo sự thống nhất trong tác động lên học sinh, tăng sức mạnh giáo dục và tạo môi trường thống nhất cho sự phát triển nhân cách. Như vậy cả ba lý do A, B, C đều phù hợp.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Đối tượng của hoạt động giáo dục là ai?",
+   "pa": [
+    "Nhà giáo dục",
+    "Người được giáo dục",
+    "Nội dung giáo dục",
+    "Phương pháp giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Mục đích của giáo dục là gì?",
+   "pa": [
+    "Truyền đạt kiến thức",
+    "Phát triển kỹ năng",
+    "Hình thành nhân cách",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Nội dung giáo dục bao gồm những gì?",
+   "pa": [
+    "Kinh nghiệm xã hội được chọn lọc",
+    "Kiến thức khoa học",
+    "Giá trị đạo đức",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Kết quả của hoạt động giáo dục được thể hiện rõ nhất ở đâu?",
+   "pa": [
+    "Trong kiến thức mà người học tiếp thu được",
+    "Trong kỹ năng mà người học rèn luyện được",
+    "Trong sự phát triển nhân cách của người học",
+    "Trong điểm số mà người học đạt được"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Mục tiêu giáo dục trên bình diện xã hội ở Việt Nam hiện nay là gì?",
+   "pa": [
+    "Nâng cao trình độ dân trí",
+    "Phát triển nguồn nhân lực",
+    "Bồi dưỡng nhân tài",
+    "Phát triển toàn diện nhân cách con người Việt Nam"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Theo Luật Giáo dục (2019), mục tiêu giáo dục không bao gồm nội dung nào sau đây?",
+   "pa": [
+    "Nâng cao dân trí",
+    "Phát triển kinh tế",
+    "Bồi dưỡng nhân tài",
+    "Đáp ứng yêu cầu hội nhập quốc tế"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Dân trí được hiểu là gì?",
+   "pa": [
+    "Trình độ văn hóa của người dân",
+    "Số năm học trung bình của người dân",
+    "Khả năng tiếp thu kiến thức của người dân",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Yếu tố nào sau đây không ảnh hưởng đến dân trí?",
+   "pa": [
+    "Hạnh phúc gia đình",
+    "Lối sống",
+    "Sự phát triển kinh tế - xã hội",
+    "Số lượng trường học"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Mục tiêu đào tạo nhân lực tập trung vào yếu tố nào?",
+   "pa": [
+    "Số lượng lao động",
+    "Trình độ chuyên môn của người lao động",
+    "Năng suất lao động",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Đặc điểm nổi bật của người lao động có trình độ cao là gì?",
+   "pa": [
+    "Khả năng tiếp cận cái mới",
+    "Năng động, sáng tạo",
+    "Thích nghi tốt với biến động",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Nhân tài được định nghĩa là gì?",
+   "pa": [
+    "Người có tài năng",
+    "Người có trí tuệ phát triển",
+    "Người có phẩm chất nổi bật",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Yếu tố nào sau đây không phải là biện pháp bồi dưỡng nhân tài?",
+   "pa": [
+    "Tăng cường trường lớp năng khiếu",
+    "Đào tạo nguồn nhân lực lành nghề",
+    "Phát triển giáo dục sau đại học",
+    "Tăng lương cho người lao động"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Vì sao việc nâng cao chất lượng việc làm còn thấp có thể tác động xấu đến khả năng cạnh tranh của nền kinh tế?",
+   "pa": [
+    "Làm giảm năng suất lao động",
+    "Hạn chế thu hút đầu tư nước ngoài",
+    "Giảm khả năng đổi mới công nghệ",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo trình (tr. 51) chỉ ra: lao động chất lượng thấp đồng nghĩa với việc làm không bền vững, trả lương thấp, không đáp ứng việc sử dụng công nghệ hiện đại trong sản xuất và quản lí. Điều này tác động xấu tới khả năng cạnh tranh khi Việt Nam hội nhập sâu. Năng suất thấp, khó thu hút đầu tư và khó đổi mới công nghệ đều là hệ quả, nên chọn D.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Mục đích giáo dục trên bình diện cá nhân là gì?",
+   "pa": [
+    "Hình thành công dân tốt",
+    "Phát triển toàn diện nhân cách",
+    "Đáp ứng yêu cầu của xã hội",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Phẩm chất được hiểu là gì?",
+   "pa": [
+    "Năng lực của con người",
+    "Tính cách của con người",
+    "Những tính tốt thể hiện ở thái độ, hành vi",
+    "Kiến thức của con người"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Chương trình giáo dục phổ thông 2018 tập trung phát triển các phẩm chất chung nào cho học sinh?",
+   "pa": [
+    "Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm",
+    "Năng động, sáng tạo, hợp tác, giao tiếp",
+    "Tự tin, tự lập, tự học, tự đánh giá",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Năng lực được định nghĩa là gì?",
+   "pa": [
+    "Khả năng làm việc của con người",
+    "Trình độ chuyên môn của con người",
+    "Thuộc tính cá nhân được hình thành và phát triển",
+    "Kinh nghiệm của con người"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Chương trình giáo dục phổ thông 2018 tập trung phát triển các năng lực cốt lõi nào?",
+   "pa": [
+    "Tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo",
+    "Tư duy phản biện, tư duy sáng tạo, tư duy logic",
+    "Năng lực ngôn ngữ, năng lực tính toán, năng lực công nghệ thông tin",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Mục tiêu giáo dục phổ thông được chia thành mấy giai đoạn?",
+   "pa": [
+    "1 giai đoạn",
+    "2 giai đoạn",
+    "3 giai đoạn",
+    "4 giai đoạn"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Luật Giáo dục 2019 quy định thời gian thực hiện giáo dục tiểu học là bao nhiêu năm?",
+   "pa": [
+    "4 năm",
+    "5 năm",
+    "6 năm",
+    "7 năm"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Mục tiêu của giáo dục tiểu học là gì?",
+   "pa": [
+    "Trang bị kiến thức cơ bản",
+    "Phát triển năng lực tư duy",
+    "Hình thành cơ sở ban đầu cho sự phát triển toàn diện",
+    "Chuẩn bị cho học sinh vào trung học cơ sở"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Mục tiêu của giáo dục trung học cơ sở là gì?",
+   "pa": [
+    "Củng cố và phát triển kết quả của giáo dục tiểu học",
+    "Đảm bảo học vấn phổ thông nền tảng",
+    "Hiểu biết cần thiết tối thiểu về kỹ thuật và hướng nghiệp",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Mục tiêu của giáo dục trung học phổ thông là gì?",
+   "pa": [
+    "Trang bị kiến thức công dân",
+    "Hoàn thiện học vấn phổ thông",
+    "Phát huy năng lực cá nhân",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Thành tố nào được coi là cơ bản và quan trọng hàng đầu, có tác dụng định hướng cho sự vận động và phát triển của toàn bộ quá trình giáo dục?",
+   "pa": [
+    "Nội dung giáo dục",
+    "Phương pháp giáo dục",
+    "Mục đích, nhiệm vụ giáo dục",
+    "Kết quả giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Quá trình giáo dục cần hướng tới điều gì?",
+   "pa": [
+    "Truyền đạt kiến thức",
+    "Phát triển kỹ năng",
+    "Thực hiện hiệu quả mục đích, nhiệm vụ giáo dục",
+    "Hình thành nhân cách"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo trình (tr. 46) xác định mục đích giáo dục là nhân tố hàng đầu định hướng sự vận động và phát triển của toàn bộ hoạt động giáo dục. Mọi thành tố của quá trình giáo dục đều hướng tới thực hiện hiệu quả mục đích, nhiệm vụ giáo dục. Truyền đạt kiến thức, phát triển kĩ năng hay hình thành nhân cách chỉ là những mặt bộ phận nằm trong mục đích đó.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Nội dung giáo dục được quy định bởi yếu tố nào?",
+   "pa": [
+    "Chương trình giáo dục",
+    "Hệ thống kinh nghiệm xã hội",
+    "Yêu cầu của nhà giáo dục",
+    "Nguyện vọng của người học"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo trình (tr. 46) định nghĩa nội dung giáo dục là hệ thống những kinh nghiệm xã hội được chọn lọc từ kho tàng kinh nghiệm của nhân loại. Chương trình giáo dục (A) chỉ là văn bản cụ thể hóa nội dung đó. Yêu cầu của nhà giáo dục (C) và nguyện vọng của người học (D) không quy định nội dung giáo dục.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Phương pháp giáo dục được định nghĩa là gì?",
+   "pa": [
+    "Cách thức tổ chức hoạt động giáo dục",
+    "Cách thức truyền đạt kiến thức",
+    "Cách thức hoạt động phối hợp giữa nhà giáo dục và người được giáo dục",
+    "Cách thức đánh giá kết quả giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo trình (tr. 46) viết: hình thức, phương pháp, phương tiện giáo dục là cách thức, phương tiện, công cụ hoạt động của nhà giáo dục và người được giáo dục nhằm thực hiện nội dung giáo dục. Phương pháp giáo dục vì thế là cách thức hoạt động phối hợp giữa hai chủ thể. Các phương án A, B, D chỉ nói một phía hoặc một khâu.",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Ai là chủ thể của hoạt động giáo dục?",
+   "pa": [
+    "Người được giáo dục",
+    "Nhà giáo dục",
+    "Cộng đồng",
+    "Gia đình"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Người được giáo dục có vai trò gì trong quá trình giáo dục?",
+   "pa": [
+    "Tiếp thu kiến thức",
+    "Tham gia vào các hoạt động giáo dục",
+    "Vừa là chủ thể, vừa là đối tượng của hoạt động giáo dục",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false,
+   "nguonKiemTra": "Giáo trình GDH chương 2 (tr. 29–57)"
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Kết quả giáo dục được phản ánh ở yếu tố nào?",
+   "pa": [
+    "Trình độ kiến thức",
+    "Kỹ năng thực hành",
+    "Mức độ phát triển nhân cách",
+    "Điểm số đạt được"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Yếu tố nào giúp nhà giáo dục điều chỉnh phương pháp và cách thức giáo dục?",
+   "pa": [
+    "Mục đích giáo dục",
+    "Nội dung giáo dục",
+    "Kết quả giáo dục",
+    "Phương pháp giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Các thành tố của quá trình giáo dục có mối quan hệ như thế nào?",
+   "pa": [
+    "Độc lập với nhau",
+    "Tách rời nhau",
+    "Mật thiết, chặt chẽ, tác động qua lại lẫn nhau",
+    "Không liên quan đến nhau"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Yếu tố nào sau đây không ảnh hưởng đến quá trình giáo dục?",
+   "pa": [
+    "Môi trường kinh tế - xã hội",
+    "Khoa học và công nghệ",
+    "Xu hướng thời trang",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Trong quá trình giáo dục, cần có sự thống nhất biện chứng giữa các thành tố nào?",
+   "pa": [
+    "Mục đích và nội dung",
+    "Phương pháp và phương tiện",
+    "Nhà giáo dục và người được giáo dục",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Mục đích, nhiệm vụ giáo dục có vai trò gì?",
+   "pa": [
+    "Quyết định nội dung giáo dục",
+    "Định hướng cho sự phát triển của quá trình giáo dục",
+    "Tạo động lực cho người học",
+    "Đánh giá kết quả giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Nội dung giáo dục cần đáp ứng yêu cầu nào?",
+   "pa": [
+    "Phù hợp với mục đích giáo dục",
+    "Cập nhật với sự phát triển của xã hội",
+    "Đảm bảo tính khoa học và sư phạm",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.7",
+   "mucDo": "",
+   "hoi": "Nhà giáo dục cần có những phẩm chất và năng lực nào?",
+   "pa": [
+    "Yêu nghề, mến trẻ",
+    "Có trình độ chuyên môn cao",
+    "Có kỹ năng sư phạm tốt",
+    "Tất cả các đáp án trên"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "id": "5-2-2_bo-de",
+ "ten": "Nội dung của hoạt động trải nghiệm ở trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Cấp học nào có tỷ trọng mạch nội dung “Hoạt động hướng nghiệp” trong chương trình hoạt động trải nghiệm, hướng nghiệp (2018) cao nhất?",
+   "pa": [
+    "Trung học phổ thông",
+    "Tiểu học",
+    "Mầm non",
+    "Trung học cơ sở"
+   ],
+   "dung": 0,
+   "giaiThich": "Theo đề ôn, cấp trung học phổ thông có tỷ trọng mạch hướng nghiệp cao nhất; giai đoạn này là giai đoạn giáo dục định hướng nghề nghiệp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Phủ định",
+   "hoi": "Đâu KHÔNG PHẢI là thành tố trong mạch nội dung “Hoạt động hướng nghiệp” (CT 2018)?",
+   "pa": [
+    "Hoạt động khám phá bản thân",
+    "Hoạt động rèn luyện phẩm chất, năng lực phù hợp với định hướng nghề nghiệp",
+    "Hoạt động tìm hiểu về nghề nghiệp",
+    "Hoạt động lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Mạch hướng nghiệp gồm tìm hiểu nghề, rèn luyện phẩm chất, năng lực phù hợp, lựa chọn hướng nghề và lập kế hoạch học tập. Khám phá bản thân thuộc mạch hoạt động hướng vào bản thân."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung hoạt động trải nghiệm được tiến hành theo cách nào?",
+   "pa": [
+    "Chủ điểm từng tháng",
+    "Mạch nội dung",
+    "Định hướng của tổ chuyên môn",
+    "Quyết định của ban giám hiệu"
+   ],
+   "dung": 1,
+   "giaiThich": "Nội dung hoạt động trải nghiệm được tổ chức theo 4 mạch nội dung: hướng vào bản thân, hướng đến xã hội, hướng đến tự nhiên, hướng nghiệp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Yêu cầu cần đạt nào trong chương trình hoạt động trải nghiệm, hướng nghiệp (2018) thuộc mạch “Hoạt động hướng đến xã hội”?",
+   "pa": [
+    "Tham vấn ý kiến người thân, thầy cô về con đường tiếp theo sau trung học cơ sở",
+    "Biết cách thu hút các bạn vào các hoạt động chung",
+    "Hình thành được tư duy phản biện khi đánh giá sự vật, hiện tượng",
+    "Đề xuất và tham gia thực hiện các giải pháp bảo vệ môi trường tự nhiên"
+   ],
+   "dung": 1,
+   "giaiThich": "Thu hút bạn bè vào hoạt động chung thuộc mạch hướng đến xã hội. Tư duy phản biện thuộc mạch hướng vào bản thân; bảo vệ môi trường thuộc mạch hướng đến tự nhiên; tham vấn con đường sau THCS thuộc mạch hướng nghiệp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Ý nào là một trong những mạch nội dung của chương trình Hoạt động trải nghiệm, hướng nghiệp (2018)?",
+   "pa": [
+    "Hướng đến giáo dục",
+    "Hướng đến kinh tế",
+    "Hướng đến giao tiếp",
+    "Hướng đến xã hội"
+   ],
+   "dung": 3,
+   "giaiThich": "Bốn mạch nội dung: hướng vào bản thân, hướng đến xã hội, hướng đến tự nhiên, hướng nghiệp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung hoạt động trải nghiệm trong Chương trình 2018 được triển khai qua mấy mạch nội dung chính?",
+   "pa": [
+    "Ba mạch",
+    "Bốn mạch",
+    "Năm mạch",
+    "Sáu mạch"
+   ],
+   "dung": 1,
+   "giaiThich": "Bốn mạch: hoạt động hướng vào bản thân; hướng đến xã hội; hướng đến tự nhiên; hướng nghiệp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động hướng vào bản thân gồm những hoạt động nào?",
+   "pa": [
+    "Hoạt động khám phá bản thân; hoạt động chăm sóc gia đình",
+    "Hoạt động rèn luyện bản thân; hoạt động xây dựng nhà trường",
+    "Hoạt động khám phá bản thân; hoạt động xây dựng cộng đồng",
+    "Hoạt động khám phá bản thân; hoạt động rèn luyện bản thân"
+   ],
+   "dung": 3,
+   "giaiThich": "Hoạt động hướng vào bản thân gồm hoạt động khám phá bản thân và hoạt động rèn luyện bản thân."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động hướng đến xã hội gồm những hoạt động nào?",
+   "pa": [
+    "Hoạt động chăm sóc gia đình; hoạt động xây dựng nhà trường; hoạt động bảo vệ môi trường",
+    "Hoạt động chăm sóc gia đình; hoạt động xây dựng nhà trường; hoạt động xây dựng cộng đồng",
+    "Hoạt động khám phá bản thân; hoạt động xây dựng nhà trường; hoạt động xây dựng cộng đồng",
+    "Hoạt động chăm sóc gia đình; hoạt động rèn luyện bản thân; hoạt động xây dựng cộng đồng"
+   ],
+   "dung": 1,
+   "giaiThich": "Hoạt động hướng đến xã hội gồm hoạt động chăm sóc gia đình, hoạt động xây dựng nhà trường và hoạt động xây dựng cộng đồng."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động hướng đến tự nhiên gồm những hoạt động nào?",
+   "pa": [
+    "Hoạt động tìm hiểu và bảo tồn cảnh quan thiên nhiên; hoạt động tìm hiểu và bảo vệ môi trường",
+    "Hoạt động tìm hiểu và bảo tồn cảnh quan thiên nhiên; hoạt động chăm sóc gia đình",
+    "Hoạt động tìm hiểu cảnh quan thiên nhiên; hoạt động xây dựng cộng đồng",
+    "Hoạt động bảo vệ môi trường; hoạt động tìm hiểu nghề nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Hoạt động hướng đến tự nhiên gồm hoạt động tìm hiểu và bảo tồn cảnh quan thiên nhiên; hoạt động tìm hiểu và bảo vệ môi trường."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động hướng nghiệp gồm những hoạt động nào?",
+   "pa": [
+    "Tìm hiểu nghề nghiệp; khám phá bản thân; lựa chọn hướng nghề nghiệp; lập kế hoạch học tập theo định hướng nghề nghiệp",
+    "Tìm hiểu nghề nghiệp; rèn luyện phẩm chất phù hợp với nghề nghiệp; xây dựng cộng đồng; lập kế hoạch học tập",
+    "Tìm hiểu nghề nghiệp; rèn luyện phẩm chất, năng lực phù hợp với nghề nghiệp; lựa chọn hướng nghề nghiệp; lập kế hoạch học tập theo định hướng nghề nghiệp",
+    "Tìm hiểu nghề nghiệp; rèn luyện bản thân; lựa chọn hướng nghề nghiệp; tìm hiểu và bảo vệ môi trường"
+   ],
+   "dung": 2,
+   "giaiThich": "Hoạt động hướng nghiệp: hoạt động tìm hiểu nghề nghiệp; hoạt động rèn luyện phẩm chất, năng lực phù hợp với nghề nghiệp; hoạt động lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ở cấp tiểu học, nội dung hoạt động trải nghiệm tập trung vào mạch nào?",
+   "pa": [
+    "Các mạch nội dung hướng đến xã hội, hướng đến tự nhiên và hướng nghiệp",
+    "Các mạch nội dung hướng vào bản thân, hướng đến xã hội và hướng đến tự nhiên",
+    "Mạch nội dung hướng nghiệp là chủ yếu, các mạch còn lại là bổ trợ",
+    "Các mạch nội dung hướng vào bản thân và hướng nghiệp"
+   ],
+   "dung": 1,
+   "giaiThich": "Ở tiểu học, nội dung hoạt động tập trung vào các mạch nội dung hướng vào bản thân, hướng đến xã hội và hướng đến tự nhiên."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ở cấp trung học cơ sở, nội dung hoạt động trải nghiệm tập trung hơn vào các hoạt động nào?",
+   "pa": [
+    "Hoạt động xã hội, hoạt động hướng đến tự nhiên và hoạt động hướng nghiệp, đồng thời vẫn tiếp tục hoạt động hướng vào bản thân",
+    "Hoạt động hướng vào bản thân và hoạt động hướng nghiệp, đồng thời vẫn tiếp tục hoạt động hướng đến tự nhiên",
+    "Hoạt động hướng nghiệp là chủ yếu, đồng thời tiếp tục hoạt động hướng đến xã hội",
+    "Hoạt động hướng đến xã hội và hoạt động hướng đến tự nhiên, không còn hoạt động hướng vào bản thân"
+   ],
+   "dung": 0,
+   "giaiThich": "Ở THCS, nội dung tập trung hơn vào các hoạt động xã hội, hoạt động hướng đến tự nhiên và hoạt động hướng nghiệp, đồng thời hoạt động hướng vào bản thân vẫn được tiếp tục triển khai để phát triển phẩm chất, năng lực."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ở cấp trung học phổ thông, nội dung hoạt động trải nghiệm tập trung hơn vào điều gì?",
+   "pa": [
+    "Hoạt động hướng vào bản thân nhằm phát triển năng lực thích ứng với cuộc sống",
+    "Hoạt động xã hội nhằm phát triển năng lực thiết kế và tổ chức hoạt động",
+    "Hoạt động giáo dục hướng nghiệp nhằm phát triển năng lực định hướng nghề nghiệp",
+    "Hoạt động hướng đến tự nhiên nhằm phát triển năng lực giải quyết vấn đề và sáng tạo"
+   ],
+   "dung": 2,
+   "giaiThich": "Ở THPT, nội dung tập trung hơn vào hoạt động giáo dục hướng nghiệp nhằm phát triển năng lực định hướng nghề nghiệp; học sinh được đánh giá và tự đánh giá về năng lực, sở trường, hứng thú liên quan đến nghề nghiệp, làm cơ sở tự chọn ngành nghề phù hợp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Thông qua các hoạt động hướng nghiệp ở THPT, học sinh được làm gì?",
+   "pa": [
+    "Được tư vấn và hướng dẫn chọn ngành nghề do nhà trường và gia đình định sẵn",
+    "Được trải nghiệm trực tiếp các nghề tại doanh nghiệp, làm cơ sở xác định ngành nghề tương lai",
+    "Được đánh giá điểm số các môn học, làm cơ sở xếp loại và phân luồng học sinh",
+    "Được đánh giá và tự đánh giá về năng lực, sở trường, hứng thú liên quan đến nghề nghiệp, làm cơ sở tự chọn ngành nghề phù hợp"
+   ],
+   "dung": 3,
+   "giaiThich": "Thông qua các hoạt động hướng nghiệp, học sinh được đánh giá và tự đánh giá về năng lực, sở trường, hứng thú liên quan đến nghề nghiệp, làm cơ sở để tự chọn cho mình ngành nghề phù hợp, rèn luyện phẩm chất và năng lực để thích ứng với nghề nghiệp tương lai."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Từ các mạch nội dung, nhà giáo dục ở các trường phổ thông xây dựng nội dung hoạt động trải nghiệm như thế nào?",
+   "pa": [
+    "Theo các bài học riêng lẻ, mỗi bài gồm một nội dung đáp ứng yêu cầu cần đạt của từng khối",
+    "Theo các môn học tích hợp, mỗi môn gồm nhiều nội dung đáp ứng yêu cầu cần đạt của từng cấp",
+    "Theo các chủ điểm của nhà trường, mỗi chủ điểm gồm nhiều hoạt động đáp ứng kế hoạch năm học",
+    "Theo các chủ đề lớn, mỗi chủ đề gồm nhiều nội dung nhỏ đáp ứng yêu cầu cần đạt của từng lớp"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhà giáo dục xây dựng nội dung hoạt động trải nghiệm theo các chủ đề lớn, mỗi chủ đề gồm nhiều nội dung nhỏ đáp ứng yêu cầu cần đạt của từng lớp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nội dung hoạt động trải nghiệm phải là những chủ đề có tính chất nào?",
+   "pa": [
+    "Chủ đề chuyên sâu, đi sâu kiến thức, kĩ năng của từng môn học và lĩnh vực nhất định",
+    "Chủ đề cố định, được quy định thống nhất và bắt buộc như nhau cho học sinh cả nước",
+    "Chủ đề tích hợp, tổng hợp kiến thức, kĩ năng của nhiều lĩnh vực học tập và giáo dục khác nhau",
+    "Chủ đề tự do, do từng giáo viên lựa chọn hoàn toàn theo sở thích và kinh nghiệm cá nhân"
+   ],
+   "dung": 2,
+   "giaiThich": "Nội dung hoạt động trải nghiệm phải là những chủ đề tích hợp, tổng hợp kiến thức, kĩ năng của nhiều lĩnh vực học tập và giáo dục khác nhau như giáo dục giá trị sống, kĩ năng sống, thẩm mĩ, thể chất, lao động, an toàn giao thông, môi trường, giới tính, phòng chống ma tuý, HIV/AIDS và tệ nạn xã hội..."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Các chủ đề hoạt động trải nghiệm có tính chất mở như thế nào?",
+   "pa": [
+    "Có nội dung hoạt động bắt buộc cho từng địa phương và nội dung tự chọn tuỳ theo kế hoạch của hiệu trưởng",
+    "Có nội dung hoạt động bắt buộc cho học sinh cả nước và nội dung phân hoá tuỳ nhu cầu, năng lực, sở trường của học sinh và điều kiện của cơ sở giáo dục",
+    "Có nội dung hoạt động đồng nhất cho mọi học sinh cả nước và nội dung bổ sung tuỳ theo yêu cầu của cha mẹ học sinh",
+    "Có nội dung hoạt động tự chọn cho học sinh cả nước và nội dung bắt buộc tuỳ điều kiện của cơ sở giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Các chủ đề mang tính chất mở với những nội dung hoạt động bắt buộc cho học sinh cả nước và phân hoá tuỳ nhu cầu, năng lực, sở trường của học sinh và điều kiện đáp ứng của cơ sở giáo dục."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nội dung giáo dục của địa phương trong hoạt động trải nghiệm thường là những nội dung nào?",
+   "pa": [
+    "Những vấn đề về kinh tế, xã hội hoặc thời sự về văn hoá, lịch sử, địa lí, môi trường, hướng nghiệp của địa phương",
+    "Những vấn đề về kinh tế, chính trị hoặc thời sự về văn hoá, lịch sử, địa lí, pháp luật của quốc gia",
+    "Những vấn đề về kinh tế, xã hội hoặc thời sự về văn hoá, khoa học, công nghệ, môi trường của thế giới",
+    "Những vấn đề về văn hoá, lịch sử, địa lí, môi trường của địa phương không liên quan đến hướng nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Nội dung giáo dục địa phương là những vấn đề về kinh tế, xã hội hoặc thời sự về văn hoá, lịch sử, địa lí, môi trường, hướng nghiệp... của địa phương."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Phủ định",
+   "hoi": "Yêu cầu cần đạt nào KHÔNG THUỘC mạch nội dung “Hoạt động hướng đến bản thân” (CT HĐTN, HN 2018)?",
+   "pa": [
+    "Nhận diện được sự chủ động của bản thân trong môi trường học tập, giao tiếp khác nhau",
+    "Thể hiện sự chăm sóc đến các thành viên trong gia đình",
+    "Nhận diện được sự trưởng thành của bản thân",
+    "Tuân thủ kỷ luật, quy định của nhóm, tập thể trường, lớp, cộng đồng"
+   ],
+   "dung": 1,
+   "giaiThich": "Đề 1, câu 6. Theo lời giải trong tài liệu, ba yêu cầu còn lại là YCCĐ thuộc mạch hướng đến bản thân của lớp 10, 12 và 11. Chăm sóc thành viên gia đình thuộc “Hoạt động chăm sóc gia đình”, một hoạt động của mạch hướng đến xã hội."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tỷ trọng mạch nội dung “Hoạt động hướng đến tự nhiên” trong chương trình HĐTN, HN ở cấp THCS là bao nhiêu?",
+   "pa": [
+    "20%",
+    "15%",
+    "25%",
+    "30%"
+   ],
+   "dung": 1,
+   "giaiThich": "Đề 1, câu 37. Bảng phân bổ: ở THCS, hướng vào bản thân 40%, hướng đến xã hội 25%, hướng đến tự nhiên 15%, hướng nghiệp 20%. 20% là hướng nghiệp, 25% là xã hội ở THCS."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tỷ trọng mạch nội dung “Hoạt động hướng vào bản thân” trong chương trình HĐTN, HN ở cấp THPT là bao nhiêu?",
+   "pa": [
+    "30%",
+    "20%",
+    "10%",
+    "40%"
+   ],
+   "dung": 0,
+   "giaiThich": "Đề 2, câu 10. Bảng phân bổ: ở THPT, hướng vào bản thân 30%, xã hội 25%, tự nhiên 15%, hướng nghiệp 30%. 40% là hướng vào bản thân ở THCS; 60% là ở tiểu học."
+  }
+ ]
+}

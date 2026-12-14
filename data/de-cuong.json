@@ -1,0 +1,458 @@
+[
+ {
+  "ma": "P1",
+  "ten": "Phần 1. Nhập môn nghề giáo",
+  "cap": 0,
+  "trongTam": false
+ },
+ {
+  "ma": "1.1",
+  "ten": "Hoạt động sư phạm của giáo viên",
+  "cap": 1,
+  "trongTam": false
+ },
+ {
+  "ma": "1.1.1",
+  "ten": "Sự ra đời và phát triển của nghề giáo",
+  "cap": 2,
+  "trongTam": false
+ },
+ {
+  "ma": "1.1.2",
+  "ten": "Vị trí, vai trò của giáo viên",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "1.1.3",
+  "ten": "Chức năng, nhiệm vụ, quyền hạn của giáo viên",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "1.1.4",
+  "ten": "Đặc điểm hoạt động sư phạm của giáo viên",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "1.2",
+  "ten": "Nhân cách của giáo viên phổ thông",
+  "cap": 1,
+  "trongTam": false
+ },
+ {
+  "ma": "1.2.1",
+  "ten": "Yêu cầu đối với nhân cách giáo viên",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "1.2.2",
+  "ten": "Chuẩn nghề nghiệp của giáo viên cơ sở giáo dục phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "1.2.3",
+  "ten": "Phát triển nghề nghiệp giáo viên phổ thông",
+  "cap": 2,
+  "trongTam": false
+ },
+ {
+  "ma": "1.3",
+  "ten": "Rèn luyện để trở thành giáo viên hiệu quả",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "1.3.1",
+  "ten": "Xây dựng động cơ học tập",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "1.3.2",
+  "ten": "Xây dựng kế hoạch rèn luyện",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "1.3.3",
+  "ten": "Thực hiện và đánh giá kế hoạch rèn luyện",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "P2",
+  "ten": "Phần 2. Những vấn đề chung của Giáo dục học",
+  "cap": 0,
+  "trongTam": true
+ },
+ {
+  "ma": "2.1",
+  "ten": "Giáo dục học là một khoa học",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "2.1.1",
+  "ten": "Giáo dục là một hiện tượng xã hội đặc biệt",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "2.1.2",
+  "ten": "Khái quát về sự hình thành và phát triển của Giáo dục học",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "2.2",
+  "ten": "Vai trò của giáo dục đối với sự phát triển xã hội và cá nhân",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "2.2.1",
+  "ten": "Vai trò của giáo dục đối với sự phát triển xã hội",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "2.2.2",
+  "ten": "Vai trò của giáo dục đối với sự phát triển cá nhân",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "2.3",
+  "ten": "Mục đích và nguyên lí giáo dục",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "2.3.1",
+  "ten": "Mục đích giáo dục",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "2.3.2",
+  "ten": "Nguyên lí giáo dục",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "P3",
+  "ten": "Phần 3. Hoạt động giáo dục trong nhà trường phổ thông",
+  "cap": 0,
+  "trongTam": true
+ },
+ {
+  "ma": "3.1",
+  "ten": "Những vấn đề chung của hoạt động giáo dục trong nhà trường phổ thông",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "3.1.1",
+  "ten": "Khái niệm, bản chất của hoạt động giáo dục",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "3.1.2",
+  "ten": "Đặc điểm của hoạt động giáo dục",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "3.1.3",
+  "ten": "Nguyên tắc của hoạt động giáo dục",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "3.2",
+  "ten": "Các thành tố cơ bản của hoạt động giáo dục",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "3.2.1",
+  "ten": "Mục tiêu giáo dục trong nhà trường phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "3.2.2",
+  "ten": "Nội dung giáo dục trong nhà trường phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "3.2.3",
+  "ten": "Hình thức, phương pháp giáo dục trong nhà trường phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "3.2.4",
+  "ten": "Đánh giá kết quả giáo dục trong nhà trường phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "3.2.5",
+  "ten": "Điều kiện tổ chức hoạt động giáo dục trong nhà trường phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "3.2.6",
+  "ten": "Xử lí tình huống sư phạm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "P4",
+  "ten": "Phần 4. Công tác chủ nhiệm lớp trong nhà trường phổ thông",
+  "cap": 0,
+  "trongTam": true
+ },
+ {
+  "ma": "4.1",
+  "ten": "Chức năng, nhiệm vụ của giáo viên chủ nhiệm lớp",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "4.1.1",
+  "ten": "Chức năng của giáo viên chủ nhiệm lớp",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "4.1.2",
+  "ten": "Nhiệm vụ của giáo viên chủ nhiệm lớp",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "4.2",
+  "ten": "Nội dung và phương pháp công tác chủ nhiệm lớp",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "4.2.1",
+  "ten": "Tìm hiểu học sinh lớp chủ nhiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "4.2.2",
+  "ten": "Xây dựng kế hoạch giáo dục của lớp chủ nhiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "4.2.3",
+  "ten": "Xây dựng và giáo dục tập thể học sinh lớp chủ nhiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "4.2.4",
+  "ten": "Tổ chức các hoạt động giáo dục toàn diện học sinh lớp chủ nhiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "4.2.5",
+  "ten": "Phát triển môi trường giáo dục lớp học",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "4.2.6",
+  "ten": "Phối hợp với các lực lượng giáo dục trong và ngoài trường",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "4.2.7",
+  "ten": "Đánh giá kết quả giáo dục học sinh lớp chủ nhiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "4.3",
+  "ten": "Những yêu cầu về phẩm chất và năng lực của giáo viên chủ nhiệm lớp",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "P5",
+  "ten": "Phần 5. Tổ chức hoạt động trải nghiệm trong nhà trường phổ thông",
+  "cap": 0,
+  "trongTam": true
+ },
+ {
+  "ma": "5.1",
+  "ten": "Bản chất của hoạt động trải nghiệm ở trường phổ thông",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "5.2",
+  "ten": "Mục tiêu và nội dung của hoạt động trải nghiệm ở trường phổ thông",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "5.2.1",
+  "ten": "Mục tiêu của hoạt động trải nghiệm ở trường phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.2.2",
+  "ten": "Nội dung của hoạt động trải nghiệm ở trường phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.3",
+  "ten": "Phương thức tổ chức hoạt động trải nghiệm ở trường phổ thông",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "5.3.1",
+  "ten": "Hình thức và phương pháp tổ chức hoạt động trải nghiệm ở trường phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.3.2",
+  "ten": "Loại hình tổ chức hoạt động trải nghiệm ở trường phổ thông",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.4",
+  "ten": "Đánh giá kết quả hoạt động trải nghiệm ở trường phổ thông",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "5.4.1",
+  "ten": "Mục đích đánh giá kết quả hoạt động trải nghiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.4.2",
+  "ten": "Nội dung đánh giá kết quả hoạt động trải nghiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.4.3",
+  "ten": "Hình thức và phương pháp đánh giá kết quả hoạt động trải nghiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.5",
+  "ten": "Điều kiện tổ chức hoạt động trải nghiệm ở trường phổ thông",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "5.6",
+  "ten": "Qui trình thiết kế kế hoạch chủ đề hoạt động trải nghiệm",
+  "cap": 1,
+  "trongTam": true
+ },
+ {
+  "ma": "5.6.1",
+  "ten": "Xác định mục tiêu, yêu cầu cần đạt của chủ đề",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.6.2",
+  "ten": "Thiết kế nội dung hoạt động của chủ đề",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.6.3",
+  "ten": "Lựa chọn hình thức, phương pháp, phương tiện tổ chức của chủ đề",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.6.4",
+  "ten": "Chuẩn bị tổ chức của chủ đề hoạt động trải nghiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "5.6.5",
+  "ten": "Thiết kế tiến trình tổ chức của chủ đề hoạt động trải nghiệm",
+  "cap": 2,
+  "trongTam": true
+ },
+ {
+  "ma": "PBS",
+  "ten": "Phần bổ sung. Câu hỏi từ các tài liệu ôn tập khác",
+  "cap": 0,
+  "trongTam": false
+ },
+ {
+  "ma": "BS.1",
+  "ten": "Đề cương ôn tập Giáo dục học 4 chương (BIONEX)",
+  "cap": 1,
+  "trongTam": false
+ },
+ {
+  "ma": "BS.2",
+  "ten": "Câu hỏi theo chương GDH",
+  "cap": 1,
+  "trongTam": false
+ },
+ {
+  "ma": "BS.3",
+  "ten": "50 câu TN GDH (trùng với \"Đề tham khảo GDH\")",
+  "cap": 1,
+  "trongTam": false
+ },
+ {
+  "ma": "BS.4",
+  "ten": "Trắc nghiệm GDH 151 câu",
+  "cap": 1,
+  "trongTam": false
+ },
+ {
+  "ma": "BS.5",
+  "ten": "80 câu TN GDH (ThS Nguyễn Thúy Quỳnh)",
+  "cap": 1,
+  "trongTam": false
+ },
+ {
+  "ma": "BS.6",
+  "ten": "50 câu TN về Nhiệm vụ và quyền hạn của GV",
+  "cap": 1,
+  "trongTam": false
+ },
+ {
+  "ma": "BS.7",
+  "ten": "50 câu TN Chương 2",
+  "cap": 1,
+  "trongTam": false
+ }
+]

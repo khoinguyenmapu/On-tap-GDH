@@ -1,0 +1,189 @@
+{
+ "id": "3-2-1_muc-tieu-giao-duc",
+ "ten": "Mục tiêu giáo dục trong nhà trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "3.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động giáo dục trong nhà trường phổ thông là một hệ thống có cấu trúc bởi những thành tố nào?",
+   "pa": [
+    "Chủ thể và đối tượng; mục tiêu; nội dung; hình thức, phương pháp, phương tiện; đánh giá; kết quả giáo dục",
+    "Chủ thể và đối tượng; mục tiêu; nội dung; hình thức, phương pháp, phương tiện; môi trường, điều kiện; kết quả giáo dục",
+    "Chủ thể; mục tiêu; nội dung; hình thức, phương pháp, phương tiện; môi trường, điều kiện; kết quả giáo dục",
+    "Chủ thể và đối tượng; mục đích; nội dung; hình thức, phương pháp, phương tiện; môi trường, điều kiện; kết quả"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu thành tố gồm chủ thể và đối tượng giáo dục, mục tiêu, nội dung, hình thức, phương pháp, phương tiện, môi trường, điều kiện và kết quả giáo dục."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điền vào chỗ trống: \"Khi một thành tố của hoạt động giáo dục thay đổi thì (1)……; vì vậy, khi tổ chức hoạt động giáo dục cần (2)……\"",
+   "pa": [
+    "Không ảnh hưởng thành tố khác; cần thực hiện từng thành tố theo thứ tự trong kế hoạch",
+    "Kéo theo thay đổi các thành tố khác; cần thực hiện tuần tự, ưu tiên thành tố mục tiêu",
+    "Kéo theo thay đổi các thành tố khác; cần thực hiện đồng bộ, đảm bảo thống nhất biện chứng các thành tố",
+    "Kéo theo thay đổi các thành tố khác; cần giữ nguyên thành tố còn lại để đảm bảo ổn định"
+   ],
+   "dung": 2,
+   "giaiThich": "Các thành tố tương tác biện chứng, khi một thành tố thay đổi sẽ kéo theo sự thay đổi của các thành tố khác, nên cần thực hiện đồng bộ, đảm bảo sự thống nhất biện chứng."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Mục tiêu Chương trình giáo dục phổ thông 2018 được xác định theo định hướng nào?",
+   "pa": [
+    "Trang bị tri thức, kĩ năng cho học sinh",
+    "Phát triển toàn diện nhân cách học sinh",
+    "Chuẩn bị cho học sinh tiếp tục học lên",
+    "Phát triển phẩm chất, năng lực học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Mục tiêu chương trình giáo dục phổ thông (Bộ Giáo dục và Đào tạo, 2018) được xác định theo định hướng phát triển phẩm chất, năng lực học sinh."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo mục tiêu Chương trình giáo dục phổ thông 2018, học sinh được giúp làm chủ điều gì và biết vận dụng thế nào?",
+   "pa": [
+    "Làm chủ kiến thức phổ thông, biết vận dụng hiệu quả kiến thức, kĩ năng vào đời sống và tự học suốt đời",
+    "Làm chủ kiến thức nền tảng, biết vận dụng hiệu quả kiến thức, kĩ năng vào học tập và nghề nghiệp",
+    "Làm chủ kiến thức phổ thông, biết ghi nhớ kiến thức, kĩ năng và tự học suốt đời",
+    "Làm chủ kiến thức chuyên sâu, biết vận dụng hiệu quả kiến thức, kĩ năng vào đời sống và nghiên cứu"
+   ],
+   "dung": 0,
+   "giaiThich": "Mục tiêu: giúp học sinh làm chủ kiến thức phổ thông, biết vận dụng hiệu quả kiến thức, kĩ năng đã học vào đời sống và tự học suốt đời, có định hướng lựa chọn nghề nghiệp phù hợp, biết xây dựng và phát triển hài hoà các mối quan hệ xã hội, có cá tính, nhân cách và đời sống tâm hồn phong phú."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục tiêu chương trình giáo dục cấp tiểu học định hướng chính vào điều gì?",
+   "pa": [
+    "Giáo dục về giá trị bản thân, nghề nghiệp, cộng đồng và những thói quen, nền nếp cần thiết trong học tập, sinh hoạt",
+    "Giáo dục về giá trị bản thân, gia đình, xã hội và những kĩ năng, tri thức cần thiết trong học tập, sinh hoạt",
+    "Giáo dục về giá trị bản thân, gia đình, cộng đồng và những thói quen, nền nếp cần thiết trong học tập, sinh hoạt",
+    "Giáo dục về giá trị gia đình, cộng đồng và các chuẩn mực chung của xã hội trong học tập, sinh hoạt"
+   ],
+   "dung": 2,
+   "giaiThich": "Cấp tiểu học: giúp học sinh hình thành và phát triển những yếu tố căn bản đặt nền móng cho sự phát triển hài hoà về thể chất và tinh thần, phẩm chất và năng lực; định hướng chính vào giáo dục về giá trị bản thân, gia đình, cộng đồng và những thói quen, nền nếp cần thiết trong học tập và sinh hoạt."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục tiêu chương trình giáo dục cấp trung học cơ sở nhấn mạnh điều nào?",
+   "pa": [
+    "Tiếp tục phát triển phẩm chất, năng lực cần thiết đối với người lao động, ý thức và nhân cách công dân",
+    "Hình thành những yếu tố căn bản đặt nền móng cho sự phát triển hài hoà về thể chất và tinh thần",
+    "Lựa chọn nghề nghiệp phù hợp năng lực, sở thích, thích ứng với toàn cầu hoá và cách mạng công nghiệp mới",
+    "Tự điều chỉnh bản thân theo các chuẩn mực chung của xã hội, có hiểu biết ban đầu về các ngành nghề và ý thức hướng nghiệp"
+   ],
+   "dung": 3,
+   "giaiThich": "Cấp THCS: phát triển các phẩm chất, năng lực đã hình thành ở tiểu học, tự điều chỉnh bản thân theo các chuẩn mực chung của xã hội, vận dụng phương pháp học tập tích cực, có hiểu biết ban đầu về ngành nghề và ý thức hướng nghiệp. Các phương án còn lại lần lượt là mục tiêu cấp THPT, tiểu học, THPT."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục tiêu chương trình giáo dục cấp trung học phổ thông nhấn mạnh điều nào?",
+   "pa": [
+    "Khả năng tự điều chỉnh bản thân theo chuẩn mực xã hội; hiểu biết ban đầu về các ngành nghề",
+    "Khả năng lựa chọn nghề nghiệp phù hợp năng lực, sở thích, điều kiện, hoàn cảnh; khả năng thích ứng với toàn cầu hoá và cách mạng công nghiệp mới",
+    "Khả năng hình thành thói quen, nền nếp học tập; giá trị bản thân, gia đình, cộng đồng",
+    "Khả năng hoàn chỉnh tri thức, kĩ năng nền tảng; ý thức hướng nghiệp ban đầu"
+   ],
+   "dung": 1,
+   "giaiThich": "Cấp THPT: tiếp tục phát triển phẩm chất, năng lực cần thiết đối với người lao động, ý thức và nhân cách công dân, khả năng tự học và ý thức học tập suốt đời, khả năng lựa chọn nghề nghiệp phù hợp để tiếp tục học lên, học nghề hoặc tham gia lao động, khả năng thích ứng với toàn cầu hoá và cách mạng công nghiệp mới."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Bảng 3.1, các phẩm chất chủ yếu cần giáo dục cho học sinh phổ thông là gì?",
+   "pa": [
+    "Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm",
+    "Yêu nước, nhân ái, chăm chỉ, trung thực, đoàn kết",
+    "Yêu nước, nhân ái, kỉ luật, trung thực, trách nhiệm",
+    "Yêu nước, nhân ái, chăm chỉ, tự chủ, trách nhiệm"
+   ],
+   "dung": 0,
+   "giaiThich": "Năm phẩm chất chủ yếu: yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Bảng 3.1, các năng lực chung được hình thành, phát triển thông qua những gì?",
+   "pa": [
+    "Tất cả các môn học và hoạt động giáo dục",
+    "Một số môn học và hoạt động giáo dục nhất định",
+    "Các môn học tự chọn và chuyên đề học tập",
+    "Hoạt động trải nghiệm và hoạt động giáo dục địa phương"
+   ],
+   "dung": 0,
+   "giaiThich": "Năng lực chung được hình thành, phát triển thông qua tất cả các môn học và hoạt động giáo dục; năng lực đặc thù chủ yếu qua một số môn học và hoạt động giáo dục nhất định."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Ba năng lực chung theo Bảng 3.1 là gì?",
+   "pa": [
+    "Tự chủ và tự học; giao tiếp và hợp tác; tính toán và sáng tạo",
+    "Tự chủ và tự quản; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo",
+    "Tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo",
+    "Tự chủ và tự học; ngôn ngữ và giao tiếp; giải quyết vấn đề và hợp tác"
+   ],
+   "dung": 2,
+   "giaiThich": "Ba năng lực chung: năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Bảy năng lực đặc thù theo Bảng 3.1 gồm những năng lực nào?",
+   "pa": [
+    "Ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ, sáng tạo",
+    "Ngôn ngữ, tính toán, khoa học, công nghệ, tin học, giao tiếp, thể chất",
+    "Ngôn ngữ, tính toán, tự nhiên, công nghệ, tin học, thẩm mĩ, thể chất",
+    "Ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ, thể chất"
+   ],
+   "dung": 3,
+   "giaiThich": "Bảy năng lực đặc thù: năng lực ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ, thể chất."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phẩm chất chủ yếu, năng lực chung cốt lõi và năng lực đặc thù được mô tả chi tiết thành gì để định hướng giáo viên?",
+   "pa": [
+    "Các tiêu chí đánh giá ứng với từng môn học, lớp học",
+    "Các yêu cầu cần đạt ứng với cấp tiểu học, trung học",
+    "Các chuẩn đầu ra ứng với từng chủ đề, bài học",
+    "Các nội dung cốt lõi ứng với cấp tiểu học, trung học"
+   ],
+   "dung": 1,
+   "giaiThich": "Toàn bộ phẩm chất chủ yếu, năng lực chung cốt lõi và năng lực đặc thù được mô tả chi tiết thành các yêu cầu cần đạt ứng với cấp tiểu học, trung học – định hướng căn bản cho giáo viên."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mục tiêu giáo dục bài học, chủ đề giáo dục (mục tiêu học tập) là gì?",
+   "pa": [
+    "Kết quả dự kiến học sinh đạt được sau khi kết thúc bài học/chủ đề, thể hiện ở yêu cầu cần đạt về phẩm chất và năng lực",
+    "Kết quả bắt buộc học sinh đạt được sau mỗi năm học, thể hiện ở điểm số của các môn học",
+    "Kế hoạch dự kiến giáo viên thực hiện trong bài học/chủ đề, thể hiện ở nội dung và phương pháp",
+    "Mô hình nhân cách cần hình thành cho học sinh ở mỗi cấp học, thể hiện ở phẩm chất và năng lực"
+   ],
+   "dung": 0,
+   "giaiThich": "Mục tiêu giáo dục bài học, chủ đề (mục tiêu học tập) là kết quả dự kiến học sinh đạt được sau khi kết thúc môn học/hoạt động giáo dục, bài học/chủ đề, thể hiện ở yêu cầu cần đạt về phẩm chất và năng lực."
+  },
+  {
+   "muc": "3.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Các mục tiêu học tập định hướng cho điều gì trong hoạt động dạy học và giáo dục?",
+   "pa": [
+    "Tổ chức nội dung, xây dựng chương trình, quy định cách thức tuyển chọn giáo viên và học sinh",
+    "Lựa chọn hình thức, phương pháp, phương tiện, quy định điều kiện cơ sở vật chất của nhà trường",
+    "Tổ chức nội dung, lựa chọn hình thức, phương pháp, phương tiện, quy định mối quan hệ tương tác giáo viên – học sinh",
+    "Tổ chức nội dung, lựa chọn chương trình, quy định mối quan hệ giữa nhà trường và gia đình"
+   ],
+   "dung": 2,
+   "giaiThich": "Các mục tiêu học tập định hướng cho toàn bộ hoạt động dạy học và giáo dục: tổ chức nội dung, lựa chọn và vận dụng hình thức, phương pháp, phương tiện, quy định mối quan hệ tương tác giữa hoạt động của giáo viên và hoạt động của học sinh; đồng thời là tiêu chuẩn kiểm tra, đánh giá."
+  }
+ ]
+}

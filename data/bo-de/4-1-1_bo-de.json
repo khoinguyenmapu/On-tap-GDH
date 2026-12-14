@@ -1,0 +1,332 @@
+{
+ "id": "4-1-1_bo-de",
+ "ten": "Chức năng của giáo viên chủ nhiệm lớp",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "4.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Chức năng đầu tiên của giáo viên chủ nhiệm lớp là gì?",
+   "pa": [
+    "Người thay thế Hiệu trưởng quản lí toàn diện học sinh của một lớp",
+    "Cầu nối giữa Hiệu trưởng, các tổ chức trong trường, giáo viên bộ môn với tập thể học sinh",
+    "Người chịu trách nhiệm phối hợp các lực lượng giáo dục",
+    "Cố vấn cho hoạt động tự quản của tập thể học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Chức năng thứ nhất: quản lí - giáo dục toàn diện học sinh một lớp. Cố vấn, cầu nối, phối hợp lực lượng là các chức năng còn lại."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Khi nhà trường thông báo về học phí học kỳ sắp tới, cô B (giáo viên chủ nhiệm lớp 11A5) thông báo ngay cho học sinh. Điều này thể hiện cô đã làm gì?",
+   "pa": [
+    "Truyền đạt chủ trương của nhà trường cho học sinh",
+    "Bác bỏ chủ trương của nhà trường",
+    "Đề xuất nguyện vọng của học sinh về học phí đến Ban giám hiệu",
+    "Lắng nghe học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm là cầu nối, đại diện cho nhà trường. Thông báo chủ trương của trường cho học sinh là truyền đạt; đề xuất nguyện vọng lên Ban giám hiệu là chiều ngược lại."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Ý nào đúng khi nói về giáo viên chủ nhiệm?",
+   "pa": [
+    "Giáo viên chủ nhiệm giáo dục học sinh của một lớp",
+    "Giáo viên chủ nhiệm là đường dây đứt đoạn trong mối quan hệ giữa học sinh và nhà trường",
+    "Giáo viên chủ nhiệm chỉ thực hiện quản lí lớp học",
+    "Giáo viên chủ nhiệm chỉ có vị trí thứ yếu trong nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm quản lí và giáo dục học sinh một lớp, giữ vị trí đặc biệt quan trọng, là cầu nối giữa tập thể học sinh với nhà trường."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo viên chủ nhiệm lớp ở trường phổ thông là giáo viên như thế nào?",
+   "pa": [
+    "Có năng lực, uy tín và kinh nghiệm giảng dạy, được tổ chuyên môn lựa chọn giao nhiệm vụ quản lí và giáo dục học sinh một lớp",
+    "Có năng lực, uy tín và kinh nghiệm giáo dục, được hiệu trưởng lựa chọn giao nhiệm vụ quản lí và giáo dục học sinh một lớp",
+    "Có năng lực, thâm niên và trình độ chuyên môn cao, được hiệu trưởng phân công quản lí và giảng dạy học sinh một lớp",
+    "Có năng lực, uy tín và kinh nghiệm giáo dục, được cha mẹ học sinh tín nhiệm giao nhiệm vụ quản lí học sinh một lớp"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên chủ nhiệm lớp là giáo viên có năng lực, uy tín và kinh nghiệm giáo dục được hiệu trưởng lựa chọn giao nhiệm vụ quản lí và giáo dục học sinh một lớp."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo viên chủ nhiệm lớp thay mặt ai để quản lí, giáo dục toàn diện học sinh một lớp?",
+   "pa": [
+    "Hiệu trưởng",
+    "Phó hiệu trưởng phụ trách chuyên môn",
+    "Tổ trưởng tổ chuyên môn",
+    "Hội đồng sư phạm nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm là người thay mặt hiệu trưởng quản lí, giáo dục toàn diện học sinh một lớp học."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Chức năng của giáo viên chủ nhiệm lớp gồm mấy chức năng?",
+   "pa": [
+    "Ba chức năng",
+    "Hai chức năng",
+    "Bốn chức năng",
+    "Năm chức năng"
+   ],
+   "dung": 2,
+   "giaiThich": "Bốn chức năng: người quản lí – giáo dục toàn diện học sinh; cố vấn cho hoạt động tự quản; \"cầu nối\" với các lực lượng giáo dục trong nhà trường; người tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm có vị trí như thế nào trong hệ thống tổ chức của nhà trường?",
+   "pa": [
+    "Vị trí trung gian giữa hiệu trưởng và học sinh",
+    "Vị trí độc lập với các tổ chuyên môn",
+    "Vị trí tương đương với tổng phụ trách Đội",
+    "Vị trí đặc biệt quan trọng"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên chủ nhiệm lớp có vị trí đặc biệt quan trọng trong hệ thống tổ chức của nhà trường."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Với vai trò nhà quản lí lớp học, giáo viên chủ nhiệm chịu trách nhiệm trước ai về công tác quản lí học sinh?",
+   "pa": [
+    "Ban đại diện cha mẹ học sinh",
+    "Hiệu trưởng",
+    "Tổng phụ trách Đội",
+    "Tổ trưởng chuyên môn"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên chủ nhiệm là nhà quản lí lớp học, thay mặt hiệu trưởng, chịu trách nhiệm trước hiệu trưởng về công tác quản lí học sinh."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Chức năng \"quản lí – giáo dục toàn diện học sinh\" đòi hỏi giáo viên chủ nhiệm phải làm điều nào sau đây?",
+   "pa": [
+    "Định hướng xây dựng kế hoạch của tập thể; hướng dẫn chọn giải pháp; tư vấn giúp đỡ giải quyết khó khăn",
+    "Truyền đạt chủ trương, kế hoạch của nhà trường; tập hợp ý kiến của học sinh; bảo vệ quyền lợi chính đáng",
+    "Xây dựng kế hoạch phát triển tập thể học sinh; tổ chức, chỉ đạo các hoạt động; tổ chức kiểm tra, đánh giá kết quả",
+    "Phối hợp với cha mẹ học sinh qua hội nghị định kì; phát huy ban đại diện cha mẹ; phối hợp với tổ chức xã hội"
+   ],
+   "dung": 2,
+   "giaiThich": "Chức năng này đòi hỏi giáo viên chủ nhiệm: xây dựng kế hoạch phát triển tập thể học sinh; tổ chức, chỉ đạo các hoạt động phát triển tập thể và giáo dục toàn diện từng cá nhân; tổ chức kiểm tra, đánh giá kết quả học tập, rèn luyện, kết quả hoạt động và phát triển của tập thể. Các phương án còn lại thuộc chức năng cố vấn, cầu nối và phối hợp ngoài nhà trường."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, quản lí và giáo dục là hai mặt có quan hệ như thế nào?",
+   "pa": [
+    "Độc lập tương đối; giáo dục tốt không phụ thuộc vào quản lí, quản lí tốt không thay thế giáo dục",
+    "Thống nhất biện chứng; giáo dục là mặt chủ yếu, quản lí chỉ là điều kiện hỗ trợ khi cần thiết",
+    "Đối lập nhau; giáo dục đề cao tự giác còn quản lí đề cao kỉ luật nên cần tiến hành lần lượt",
+    "Thống nhất biện chứng; giáo dục tốt cần quản lí tốt và quản lí tốt giúp giáo dục tốt"
+   ],
+   "dung": 3,
+   "giaiThich": "Quản lí và giáo dục là hai mặt thống nhất biện chứng. Để giáo dục tốt phải quản lí tốt và quản lí tốt giúp giáo dục được tốt; giáo viên chủ nhiệm cần tiến hành đồng thời cả hai mặt."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Chức năng nào được tài liệu gọi là chức năng đặc trưng của giáo viên chủ nhiệm?",
+   "pa": [
+    "Cố vấn cho hoạt động tự quản của tập thể học sinh",
+    "Quản lí – giáo dục toàn diện học sinh một lớp học",
+    "\"Cầu nối\" giữa tập thể học sinh với các lực lượng giáo dục trong nhà trường",
+    "Tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Cố vấn cho hoạt động tự quản của tập thể học sinh là chức năng đặc trưng của giáo viên chủ nhiệm, thể hiện ở vai trò định hướng, hướng dẫn, hỗ trợ cá nhân và tập thể học sinh."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi làm cố vấn cho hoạt động tự quản, giáo viên chủ nhiệm cần tránh điều nào?",
+   "pa": [
+    "Định hướng xây dựng kế hoạch hoạt động của tập thể học sinh và hướng dẫn chọn giải pháp",
+    "Tư vấn giúp đỡ giải quyết khó khăn và tạo điều kiện cho học sinh hoàn thành tốt công việc",
+    "Trực tiếp tổ chức, điều hành công việc của lớp, làm thay học sinh; hoặc \"khoán trắng\", thả lỏng",
+    "Luôn yêu cầu cao về tính tự quản, chủ động, tích cực ở học sinh trong các hoạt động của lớp"
+   ],
+   "dung": 2,
+   "giaiThich": "Giáo viên chủ nhiệm không trực tiếp tổ chức, điều hành công việc của lớp, không làm thay học sinh, cũng không \"khoán trắng\" hay thả lỏng. Ba phương án còn lại là việc nên làm."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điều kiện quan trọng để giáo viên chủ nhiệm thực hiện tốt chức năng cố vấn tự quản là gì?",
+   "pa": [
+    "Xây dựng được kế hoạch chủ nhiệm khoa học, bồi dưỡng đội ngũ cán bộ lớp và phát huy vai trò điều hành của giáo viên",
+    "Xây dựng được đội ngũ cán bộ lớp có năng lực, bồi dưỡng các phần tử tích cực và phát huy sức mạnh tự quản của tập thể",
+    "Xây dựng được mối quan hệ tốt với cha mẹ học sinh, bồi dưỡng ban đại diện và phát huy sức mạnh của gia đình",
+    "Xây dựng được nề nếp lớp học chặt chẽ, bồi dưỡng học sinh giỏi và phát huy sức mạnh kỉ luật của tập thể"
+   ],
+   "dung": 1,
+   "giaiThich": "Điều kiện quan trọng là xây dựng được đội ngũ cán bộ lớp có năng lực, bồi dưỡng các phần tử tích cực và phát huy sức mạnh tự quản của tập thể học sinh."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Để làm tốt chức năng cố vấn tự quản, giáo viên chủ nhiệm cần có hiểu biết và kĩ năng nào?",
+   "pa": [
+    "Ý thức rõ vai trò của tập thể học sinh; hiểu biết lí luận tập thể; kĩ năng xây dựng, bồi dưỡng đội ngũ tự quản và phát triển tập thể",
+    "Ý thức rõ vai trò của giáo viên; hiểu biết lí luận quản lí; kĩ năng xây dựng, bồi dưỡng đội ngũ tự quản và phát triển tập thể",
+    "Ý thức rõ vai trò của tập thể học sinh; hiểu biết lí luận tập thể; kĩ năng thuyết phục, vận động các lực lượng giáo dục",
+    "Ý thức rõ vai trò của gia đình; hiểu biết lí luận giáo dục; kĩ năng xây dựng, bồi dưỡng đội ngũ giáo viên bộ môn"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm cần ý thức rõ vai trò của tập thể học sinh; hiểu biết đầy đủ lí luận tập thể; có kĩ năng xây dựng, bồi dưỡng đội ngũ tự quản và phát triển tập thể học sinh; có năng lực đánh giá, dự báo chính xác khả năng học sinh."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo chức năng \"cầu nối\", giáo viên chủ nhiệm có mấy vai trò đại diện và đại diện cho ai?",
+   "pa": [
+    "Hai vai trò: đại diện cho nhà trường và đại diện cho cha mẹ học sinh",
+    "Hai vai trò: đại diện cho hiệu trưởng và đại diện cho các lực lượng giáo dục ngoài nhà trường",
+    "Ba vai trò: đại diện cho nhà trường, học sinh và cha mẹ học sinh",
+    "Hai vai trò: đại diện cho nhà trường và đại diện cho học sinh, tập thể học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên chủ nhiệm là người đại diện cho nhà trường và là người đại diện cho học sinh và tập thể học sinh."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Với tư cách người đại diện cho nhà trường, giáo viên chủ nhiệm làm gì?",
+   "pa": [
+    "Đại diện hiệu trưởng truyền đạt chủ trương, yêu cầu, kế hoạch giáo dục của nhà trường đến học sinh",
+    "Lắng nghe, tập hợp ý kiến, nguyện vọng của học sinh để phản ánh với ban giám hiệu",
+    "Bảo vệ quyền lợi chính đáng của học sinh và tạo môi trường học tập thuận lợi",
+    "Phối hợp với cha mẹ học sinh qua hội nghị định kì, phiếu liên lạc, tiếp xúc riêng"
+   ],
+   "dung": 0,
+   "giaiThich": "Là người đại diện cho nhà trường, giáo viên chủ nhiệm đại diện hiệu trưởng truyền đạt chủ trương, yêu cầu, kế hoạch giáo dục của nhà trường đến học sinh. Hai phương án đầu còn lại thuộc vai trò đại diện cho học sinh."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi truyền đạt yêu cầu của nhà trường, giáo viên chủ nhiệm cần gợi ý giải pháp cho lớp như thế nào?",
+   "pa": [
+    "Đảm bảo đúng yêu cầu chung của nhà trường, không điều chỉnh theo điều kiện của lớp để đạt thành tích cao",
+    "Phù hợp điều kiện, khả năng của lớp, đồng thời tạo áp lực vừa phải để học sinh cố gắng đạt thành tích",
+    "Đảm bảo yêu cầu chung của nhà trường, đồng thời để lớp tự quyết định mọi giải pháp thực hiện",
+    "Vừa đảm bảo yêu cầu chung vừa phù hợp điều kiện, khả năng của lớp, tránh gây áp lực cho học sinh và chạy theo thành tích"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên chủ nhiệm cần gợi ý với lớp về giải pháp, phương hướng thực hiện sao cho vừa đảm bảo yêu cầu chung vừa phù hợp với điều kiện và khả năng của lớp, tránh gây áp lực cho học sinh và chạy theo thành tích."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Với tư cách người đại diện cho học sinh và tập thể học sinh, giáo viên chủ nhiệm có trách nhiệm gì?",
+   "pa": [
+    "Truyền đạt ý kiến, nguyện vọng của cha mẹ học sinh đến học sinh; bảo vệ uy tín chính đáng của nhà trường",
+    "Lắng nghe, tập hợp ý kiến, nguyện vọng của học sinh để phản ánh với ban giám hiệu và các lực lượng giáo dục; bảo vệ quyền lợi chính đáng của học sinh",
+    "Lắng nghe, tập hợp ý kiến của học sinh để phản ánh với cha mẹ học sinh; bảo vệ quyền lợi chính đáng của lớp",
+    "Lắng nghe, tập hợp ý kiến của học sinh để quyết định các giải pháp; bảo vệ quyền lợi chính đáng của giáo viên"
+   ],
+   "dung": 1,
+   "giaiThich": "Là người thường xuyên tiếp xúc, gần gũi học sinh, giáo viên chủ nhiệm lắng nghe, tập hợp ý kiến, nguyện vọng của học sinh để phản ánh với ban giám hiệu và các lực lượng giáo dục trong trường; phối hợp tạo môi trường, điều kiện thuận lợi; bảo vệ quyền lợi chính đáng của học sinh."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nhiệm vụ rất quan trọng của giáo viên chủ nhiệm khi làm \"cầu nối\" trong nhà trường là gì?",
+   "pa": [
+    "Tổ chức phối hợp các lực lượng giáo dục ngoài trường, thống nhất tác động giáo dục theo kế hoạch của gia đình",
+    "Tổ chức các hoạt động tập thể trong trường, thống nhất đánh giá học sinh theo một tiêu chí chung",
+    "Tổ chức phối hợp các lực lượng giáo dục trong trường, thống nhất tác động giáo dục theo một chương trình hành động chung",
+    "Tổ chức kiểm tra, đánh giá học sinh trong trường, thống nhất kết quả theo một chương trình hành động chung"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhiệm vụ tổ chức phối hợp các lực lượng giáo dục trong trường, thống nhất tác động giáo dục theo một chương trình hành động chung là nhiệm vụ rất quan trọng của giáo viên chủ nhiệm."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Để làm \"cầu nối\" trong nhà trường, giáo viên chủ nhiệm cần có phẩm chất, năng lực nào?",
+   "pa": [
+    "Trách nhiệm cao, say sưa với nghề, yêu thương học sinh; năng lực chuyên môn sâu; biết đề cao thành tích; có ý chí vượt khó",
+    "Trách nhiệm cao, say sưa với nghề, yêu thương học sinh; năng lực thuyết phục; biết xây dựng và giữ gìn uy tín; có ý chí vượt khó",
+    "Trách nhiệm cao, nghiêm khắc với học sinh; năng lực thuyết phục; biết xây dựng và giữ gìn uy tín; có ý chí vượt khó",
+    "Trách nhiệm cao, say sưa với nghề, yêu thương học sinh; năng lực thuyết phục; biết thoả hiệp để tránh xung đột; có ý chí vượt khó"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên chủ nhiệm cần có trách nhiệm cao, say sưa với nghề, yêu thương học sinh; có năng lực thuyết phục, khả năng thiết lập quan hệ tốt đẹp với các lực lượng giáo dục, biết xây dựng và giữ gìn uy tín, có ý chí vượt khó, không ngại thử thách, kiên định lí tưởng giáo dục thế hệ trẻ."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc phối hợp các lực lượng giáo dục ngoài nhà trường trong giáo dục học sinh được tài liệu xác định là gì?",
+   "pa": [
+    "Một phương pháp giáo dục đồng thời là một trong những nhiệm vụ chính của hiệu trưởng",
+    "Một hình thức giáo dục đồng thời là một trong những nội dung đánh giá giáo viên chủ nhiệm",
+    "Một nguyên tắc giáo dục đồng thời là một trong những nội dung thực hiện xã hội hoá giáo dục",
+    "Một nguyên tắc quản lí đồng thời là một trong những điều kiện của việc thực hiện chương trình"
+   ],
+   "dung": 2,
+   "giaiThich": "Phối hợp các lực lượng giáo dục ngoài nhà trường (gia đình, đoàn thể xã hội, cộng đồng dân cư...) là một nguyên tắc giáo dục đồng thời là một trong những nội dung thực hiện xã hội hoá giáo dục."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm phối hợp với cha mẹ học sinh thông qua những hình thức nào?",
+   "pa": [
+    "Hội nghị cha mẹ học sinh định kì, phiếu liên lạc, tiếp xúc riêng, trao đổi thông tin qua phương tiện liên lạc, công nghệ",
+    "Hội nghị cha mẹ học sinh bất thường, sổ theo dõi, tiếp xúc chung, trao đổi thông tin qua phương tiện liên lạc, công nghệ",
+    "Hội nghị cha mẹ học sinh định kì, phiếu liên lạc, thăm gia đình, đề nghị cha mẹ đóng góp kinh phí hoạt động",
+    "Hội nghị cha mẹ học sinh định kì, phiếu đánh giá, tiếp xúc riêng, trao đổi thông tin qua mạng xã hội"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm đóng vai trò nòng cốt trong việc phối hợp với cha mẹ học sinh thông qua hội nghị cha mẹ học sinh định kì, phiếu liên lạc, tiếp xúc riêng, trao đổi thông tin qua phương tiện liên lạc, công nghệ; đồng thời phát huy vai trò của ban đại diện cha mẹ học sinh lớp."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm cần làm gì đối với ban đại diện cha mẹ học sinh lớp?",
+   "pa": [
+    "Giao toàn quyền quản lí các hoạt động giáo dục của lớp",
+    "Thay thế ban đại diện trong việc huy động kinh phí cho lớp",
+    "Chỉ đạo ban đại diện thực hiện các nhiệm vụ của nhà trường",
+    "Phát huy vai trò và định hướng cho ban đại diện hoạt động"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên chủ nhiệm đồng thời phát huy vai trò của ban đại diện cha mẹ học sinh lớp, định hướng cho ban đại diện cha mẹ học sinh lớp hoạt động."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Để làm tốt chức năng phối hợp các lực lượng ngoài nhà trường, giáo viên chủ nhiệm cần làm gì?",
+   "pa": [
+    "Đánh giá đúng vai trò của giáo dục gia đình và xã hội; rèn kĩ năng giao tiếp, thuyết phục, vận động; học hỏi, tích luỹ kinh nghiệm phối hợp",
+    "Đánh giá đúng vai trò của giáo dục nhà trường; rèn kĩ năng quản lí, điều hành; học hỏi kinh nghiệm xây dựng tập thể",
+    "Đánh giá đúng vai trò của giáo dục gia đình; rèn kĩ năng giao tiếp, thuyết phục; tập trung phối hợp với cha mẹ học sinh",
+    "Đánh giá đúng vai trò của các tổ chức xã hội; rèn kĩ năng vận động, kêu gọi; huy động nguồn lực tài chính cho lớp"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm cần đánh giá đúng vai trò của giáo dục gia đình và các lực lượng giáo dục xã hội; rèn luyện kĩ năng giao tiếp, thuyết phục, vận động; tích cực học hỏi, tích luỹ kinh nghiệm trong tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Cô M (giáo viên chủ nhiệm) lắng nghe các nguyện vọng của lớp về giờ sinh hoạt rồi báo cáo với ban giám hiệu và đề nghị điều chỉnh. Cô đang thực hiện chức năng nào?",
+   "pa": [
+    "Cố vấn cho hoạt động tự quản của tập thể học sinh",
+    "Tổ chức phối hợp các lực lượng giáo dục ngoài nhà trường",
+    "Đại diện cho học sinh và tập thể học sinh trong chức năng \"cầu nối\" với các lực lượng giáo dục trong trường",
+    "Đại diện cho nhà trường truyền đạt yêu cầu đến học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Việc lắng nghe, tập hợp nguyện vọng của học sinh để phản ánh với ban giám hiệu thuộc vai trò đại diện cho học sinh và tập thể học sinh trong chức năng \"cầu nối\"."
+  }
+ ]
+}

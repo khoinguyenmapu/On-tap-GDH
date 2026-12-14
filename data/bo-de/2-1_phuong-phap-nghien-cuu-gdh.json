@@ -1,0 +1,176 @@
+{
+  "id": "2-1_phuong-phap-nghien-cuu-gdh",
+  "ten": "Phương pháp nghiên cứu của Giáo dục học",
+  "ngay": "2026-12-11",
+  "cau": [
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Nhóm phương pháp nào nhận thức đối tượng bằng con đường suy luận dựa trên tài liệu lí thuyết?",
+      "pa": [
+        "Nhóm phương pháp thống kê toán học",
+        "Nhóm phương pháp nghiên cứu thực tiễn",
+        "Nhóm phương pháp nghiên cứu lí luận",
+        "Nhóm phương pháp tổng kết kinh nghiệm"
+      ],
+      "dung": 2,
+      "giaiThich": "Nhóm phương pháp nghiên cứu lí luận nhận thức khoa học “bằng con đường suy luận dựa trên các tài liệu lí thuyết”. Thực tiễn là xem xét đối tượng trực tiếp; thống kê toán học xử lí số liệu; tổng kết kinh nghiệm chỉ là một phương pháp trong nhóm thực tiễn."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Trong nhóm phương pháp nghiên cứu lí luận, tài liệu được xử lí bằng những thao tác nào?",
+      "pa": [
+        "Thu thập, thống kê, xử lí, kết luận",
+        "Phân tích, so sánh, khái quát, trừu tượng hoá",
+        "Phân tích, tổng hợp, phân loại, hệ thống hoá",
+        "Quan sát, điều tra, thực nghiệm, tổng kết"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu: các tài liệu lí thuyết “được phân tích, tổng hợp, phân loại, hệ thống hoá” để tạo thành tri thức, lí thuyết giáo dục mới. Quan sát, điều tra, thực nghiệm thuộc nhóm thực tiễn; thống kê thuộc nhóm thống kê toán học."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, điều tra giáo dục bằng phiếu hỏi còn được gọi là gì?",
+      "pa": [
+        "Ankét",
+        "Phỏng vấn",
+        "Lấy ý kiến chuyên gia",
+        "Trắc nghiệm"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu: điều tra bằng trò chuyện (phỏng vấn) và điều tra bằng phiếu hỏi (ankét). Lấy ý kiến chuyên gia là một phương pháp riêng trong nhóm thực tiễn."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Nhóm phương pháp thống kê toán học được dùng để làm gì?",
+      "pa": [
+        "Thu thập tài liệu lí thuyết từ sách báo, văn bản, nghị quyết, công trình",
+        "Xem xét, phân tích đối tượng nghiên cứu trực tiếp trong thực tiễn giáo dục",
+        "Tổng kết kinh nghiệm giáo dục tiên tiến để rút ra bài học thực tiễn",
+        "Xây dựng lí thuyết, xác định thông số, xử lí dữ liệu thu từ phương pháp khác"
+      ],
+      "dung": 3,
+      "giaiThich": "Tài liệu: nhóm thống kê toán học dùng lí thuyết, logic toán học để xây dựng lí thuyết giáo dục hoặc xác định thông số liên quan tới đối tượng, và dùng thống kê để xử lí dữ liệu từ các phương pháp khác. Thu thập tài liệu lí thuyết là nhóm lí luận; xem xét trực tiếp, tổng kết kinh nghiệm là nhóm thực tiễn."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Phủ định",
+      "hoi": "Phương pháp nào KHÔNG thuộc nhóm phương pháp nghiên cứu thực tiễn?",
+      "pa": [
+        "Phương pháp quan sát sư phạm",
+        "Phương pháp nghiên cứu sản phẩm hoạt động",
+        "Phương pháp lấy ý kiến chuyên gia",
+        "Phương pháp phân tích, tổng hợp tài liệu"
+      ],
+      "dung": 3,
+      "giaiThich": "Phân tích, tổng hợp tài liệu lí thuyết thuộc nhóm phương pháp nghiên cứu lí luận. Quan sát sư phạm, nghiên cứu sản phẩm hoạt động, lấy ý kiến chuyên gia đều thuộc nhóm thực tiễn."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, phương pháp nghiên cứu của Giáo dục học gồm những nhóm nào?",
+      "pa": [
+        "Nghiên cứu lí luận; nghiên cứu thực tiễn; thực nghiệm sư phạm",
+        "Nghiên cứu lí luận; tổng kết kinh nghiệm; thống kê toán học",
+        "Nghiên cứu lí luận; nghiên cứu thực tiễn; thống kê toán học",
+        "Quan sát sư phạm; điều tra giáo dục; thống kê toán học"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu chia ba nhóm: nghiên cứu lí luận, nghiên cứu thực tiễn, thống kê toán học. Thực nghiệm sư phạm, tổng kết kinh nghiệm, quan sát sư phạm, điều tra giáo dục đều là phương pháp trong nhóm nghiên cứu thực tiễn, không phải tên nhóm."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Trong nhóm phương pháp nghiên cứu lí luận, tài liệu lí thuyết được thu thập từ những nguồn nào?",
+      "pa": [
+        "Biên bản quan sát, phiếu hỏi, sản phẩm hoạt động của học sinh",
+        "Sách báo, tạp chí, văn bản, nghị quyết, công trình nghiên cứu",
+        "Ý kiến chuyên gia, kinh nghiệm tiên tiến, kết quả thực nghiệm",
+        "Số liệu thống kê, thông số đo đạc, dữ liệu từ phương pháp khác"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu: tài liệu lí thuyết thu thập từ sách báo, tạp chí, tài liệu tham khảo, văn bản, nghị quyết, công trình nghiên cứu của người khác… Phiếu hỏi, sản phẩm hoạt động, ý kiến chuyên gia, kinh nghiệm, thực nghiệm thuộc nhóm thực tiễn; số liệu, thông số thuộc nhóm thống kê toán học."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Nhóm phương pháp nghiên cứu lí luận xử lí tài liệu nhằm tạo thành điều gì?",
+      "pa": [
+        "Quy luật vận động của đối tượng nghiên cứu được rút ra từ số liệu",
+        "Tri thức, lí thuyết giáo dục mới làm cơ sở khoa học cho vấn đề nghiên cứu",
+        "Kinh nghiệm giáo dục tiên tiến để phổ biến rộng rãi vào thực tiễn",
+        "Thông số liên quan tới đối tượng nghiên cứu được xác định cụ thể"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu: tài liệu được phân tích, tổng hợp, phân loại, hệ thống hoá “để tạo thành những tri thức, lí thuyết giáo dục mới làm cơ sở khoa học cho vấn đề nghiên cứu”. Tìm quy luật vận động, xác định thông số là việc của nhóm thống kê toán học; kinh nghiệm tiên tiến gắn với tổng kết kinh nghiệm (nhóm thực tiễn)."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, nhóm phương pháp nghiên cứu thực tiễn tiếp cận đối tượng khoa học như thế nào?",
+      "pa": [
+        "Nhận thức đối tượng bằng con đường suy luận từ tài liệu lí thuyết",
+        "Dùng lí thuyết, logic toán học để xác định thông số của đối tượng",
+        "Phân loại, hệ thống hoá đối tượng thành lí thuyết giáo dục mới",
+        "Xem xét, phân tích đối tượng một cách trực tiếp trong thực tiễn"
+      ],
+      "dung": 3,
+      "giaiThich": "Tài liệu: nhóm nghiên cứu thực tiễn là nhóm phương pháp “xem xét, phân tích đối tượng khoa học một cách trực tiếp trong thực tiễn”. Suy luận từ tài liệu lí thuyết, phân loại, hệ thống hoá thành lí thuyết là nhóm lí luận; logic toán học, xác định thông số là nhóm thống kê toán học."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, phương pháp điều tra giáo dục gồm những hình thức nào?",
+      "pa": [
+        "Điều tra bằng quan sát và điều tra bằng phiếu hỏi",
+        "Điều tra bằng trò chuyện và điều tra bằng phiếu hỏi",
+        "Điều tra bằng trò chuyện và lấy ý kiến chuyên gia",
+        "Điều tra bằng phiếu hỏi và nghiên cứu sản phẩm"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu: phương pháp điều tra giáo dục gồm điều tra bằng trò chuyện (phỏng vấn) và điều tra bằng phiếu hỏi (ankét). Quan sát sư phạm, lấy ý kiến chuyên gia, nghiên cứu sản phẩm hoạt động là các phương pháp riêng trong cùng nhóm thực tiễn."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, phương pháp thực nghiệm sư phạm thuộc nhóm phương pháp nào?",
+      "pa": [
+        "Nhóm phương pháp nghiên cứu thực tiễn",
+        "Nhóm phương pháp nghiên cứu lí luận",
+        "Nhóm phương pháp thống kê toán học",
+        "Nhóm phương pháp tổng kết kinh nghiệm"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu liệt kê thực nghiệm sư phạm cùng quan sát, điều tra, nghiên cứu sản phẩm, tổng kết kinh nghiệm, lấy ý kiến chuyên gia trong nhóm nghiên cứu thực tiễn. Tổng kết kinh nghiệm là một phương pháp, không phải một nhóm."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Thông hiểu",
+      "hoi": "Nhóm thống kê toán học dùng lí thuyết, logic toán học xây dựng lí thuyết hay xác định thông số nhằm mục đích gì?",
+      "pa": [
+        "Tìm ra quy luật vận động của đối tượng",
+        "Tạo tri thức, lí thuyết giáo dục mới",
+        "Làm rõ bản chất của hiện tượng giáo dục",
+        "Tổng kết kinh nghiệm giáo dục tiên tiến"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu: nhóm thống kê toán học xây dựng lí thuyết giáo dục hoặc xác định thông số liên quan tới đối tượng “nhằm tìm ra quy luật vận động của đối tượng”. Tạo tri thức, lí thuyết mới là kết quả của nhóm lí luận; tổng kết kinh nghiệm thuộc nhóm thực tiễn; bản chất giáo dục là một nhiệm vụ nghiên cứu."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Nhóm phương pháp thống kê toán học sử dụng những công cụ nào để xây dựng lí thuyết giáo dục?",
+      "pa": [
+        "Các lí thuyết toán học, các phương pháp logic toán học",
+        "Các thao tác phân tích, tổng hợp, phân loại, hệ thống hoá",
+        "Các phiếu hỏi, biên bản quan sát, sản phẩm hoạt động",
+        "Các lí thuyết triết học, phương pháp luận khoa học"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu: đây là nhóm phương pháp sử dụng các lí thuyết toán học, các phương pháp logic toán học để xây dựng lí thuyết giáo dục hoặc xác định thông số. Phân tích, tổng hợp, phân loại, hệ thống hoá là thao tác của nhóm lí luận; phiếu hỏi, quan sát, sản phẩm hoạt động thuộc nhóm thực tiễn."
+    }
+  ]
+}

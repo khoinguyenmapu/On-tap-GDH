@@ -1,0 +1,287 @@
+{
+ "id": "bs-2_cau-hoi-theo-chuong",
+ "ten": "Câu hỏi theo chương GDH",
+ "ngay": "2026-12-14",
+ "cau": [
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Đâu KHÔNG PHẢI là nhiệm vụ của nhà giáo được quy định trong Luật Giáo dục (2019)?",
+   "pa": [
+    "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo;…",
+    "Gương mẫu thực hiện nghĩa vụ pháp lý, điều lệ nhà trường, quy tắc ứng xử của nhà giáo",
+    "Giảng dạy, giáo dục theo mục tiêu, nguyên lí giáo dục, thực hiện đầy đủ và có chất lượng chương trình giáo dục.",
+    "Tôn trọng, đối xử công bằng với người học;…"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Hãy hoàn thành câu nói sau của Cố Thủ tướng Phạm Văn Đồng: “Nghề dạy học là một nghề _____ bậc nhất trong các nghề _____...”",
+   "pa": [
+    "Sáng tạo",
+    "Đáng trân trọng",
+    "Đáng tự hào",
+    "Trân quý"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Điền vào chỗ trống trong câu sau: “Giáo dục xã hội chủ nghĩa góp phần làm cho cấu trúc xã hội trở nên thuần nhất hơn bằng cách xóa bỏ sự _______...”",
+   "pa": [
+    "phân chia giai cấp",
+    "phân chia thừa mức",
+    "cạnh tranh bất bình đẳng",
+    "phân chia sắc tộc"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Điều vào chỗ trống trong câu sau: “Nền giáo dục xã hội chủ nghĩa của Việt Nam là nền dân chủ mang tính _______, tính _______ sâu sắc.”",
+   "pa": [
+    "dân tộc – dân chủ",
+    "nhân dân – nhân đạo",
+    "dân chủ - nhân dân.",
+    "dân chủ - nhân đạo"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Cấu trúc của “Tài” gồm:",
+   "pa": [
+    "Khả năng – Năng lực - Tài năng – Thiên tài",
+    "Năng khiếu – Năng lực - Tài năng – Thiên bẩm",
+    "Năng khiếu – Năng lực - Tài năng – Thiên tài",
+    "Năng khiếu – Năng lực - Tài lực – Thiên tài"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Điều này sau đây KHÔNG là một đặc trưng chung của hoạt động giáo dục?",
+   "pa": [
+    "Tuân theo những quy luật khách quan.",
+    "Độ lâu về thời gian.",
+    "Có sự tương tác thống nhất, phối hợp giữa hoạt động của người học và nhà giáo dục.",
+    "Là một dạng vận động và phát triển liên tục, kế tiếp của các trạng thái."
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Hãy chọn từ đúng để mô tả mối quan hệ giữa giáo dục trung học phổ thông với việc đào tạo, phát triển nguồn nhân lực ở các trình độ cao hơn?",
+   "pa": [
+    "Bước đệm",
+    "Bản lề",
+    "Xúc tác",
+    "Keo dính"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Hệ thống môn học bắt buộc, môn học lựa chọn theo định hướng nghề nghiệp được quy định trong văn bản nào?",
+   "pa": [
+    "Kế hoạch giáo dục phổ thông",
+    "Chương trình giáo dục phổ thông tổng thể",
+    "Chương trình giáo dục phổ thông",
+    "Đề cương giáo dục phổ thông"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Theo Thông tư số 32/2018/TT-BGDĐT (2018), Chương trình giáo dục phổ thông hướng tới việc giúp học sinh vận dụng thực tiễn và xây dựng quá trình nào ở học sinh?",
+   "pa": [
+    "Tự học suốt đời",
+    "Tự học tăng cường",
+    "Tự học theo năng lực",
+    "Tự học có định hướng"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Số lượng thành viên trong Hội đồng trường dao động trong khoảng nào sau đây",
+   "pa": [
+    "Từ 8-13 người",
+    "Từ 9-13 người",
+    "Từ 8-12 người",
+    "Từ 9-14 người"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Đâu KHÔNG PHẢI là một trong các thành phần của Hội đồng trường phổ thông?",
+   "pa": [
+    "Đại diện các tổ chuyên môn",
+    "Đại diện Tổ văn phòng",
+    "Đại diện cơ quan hành chính địa phương",
+    "Đại diện công đoàn"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Đâu KHÔNG PHẢI là một thành tố của hoạt động giáo dục?",
+   "pa": [
+    "Mục đích giáo dục",
+    "Nội dung giáo dục",
+    "Tiêu chí giáo dục",
+    "Kết quả giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Đâu là một trong những hình thức tổ chức Hoạt động giáo dục cụ thể ở nhà trường phổ thông?",
+   "pa": [
+    "Dự giờ tổ chuyên môn",
+    "Hỗ trọ giáo viên giảng dạy",
+    "Đóng vai",
+    "Đưa ra câu hỏi gợi mở"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Có bao nhiêu bước tổ chức trong tiến trình tổ chức cho học sinh hợp tác trong nhóm?",
+   "pa": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Lớp 12A4 đang ôn thi để chuẩn bị cho kỳ thi tốt nghiệp và xét tuyển cao đẳng, đại học. Tuy nhiên, thầy G là giáo viên bộ môn Toán của lớp gần đây không thường xuyên lên lớp do buồn chuyện gia đình khiến cho học sinh hoang mang và lo lắng vì chỉ còn 2 tháng nữa là kỳ thi sẽ đến. Thấy thế, cô H là GVCN đã chủ động liên hệ thầy G để hỏi rõ nguyên nhân và động viên thầy cố gắng để cùng cô hỗ trợ ôn thi cho tập thể lớp. Điều nào sau đây KHÔNG THỂ HIỆN rõ nhất vai trò của cô H?",
+   "pa": [
+    "Phối hợp với các lực lượng giáo dục trong nhà trường.",
+    "Khả năng thuyết phục và thiết lập mối quan hệ tốt đẹp",
+    "Xây dựng tinh thần trách nhiệm với công việc",
+    "Bảo vệ lợi ích chính đáng của người học"
+   ],
+   "dung": 2,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Ý nào sau đây thể hiện nhiệm vụ của một giáo viên chủ nhiệm THCS và THPT?",
+   "pa": [
+    "Tham gia công tác cán bộ ở cơ sở địa phương.",
+    "Chịu trách nhiệm về chất lượng, hiệu quả giáo dục và đào tạo.",
+    "Tăng cường hoạt động quản lí về tài chính đối với lớp học.",
+    "Duy trì sĩ số lớp ở bất kỳ mức độ nào."
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Đâu là một trong các tổ chức, đoàn thể gắn liền với giáo viên tại nhà trường phổ thông?",
+   "pa": [
+    "Bộ phận tham vấn học đường",
+    "Công đoàn",
+    "Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+    "Đội Thiếu niên Tiền phong Hồ Chí Minh"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Học sinh khi tham gia Hoạt động trải nghiệm có thể:",
+   "pa": [
+    "tạo dựng mối quan hệ xã hội",
+    "tiến hành các thao tác cơ bản",
+    "rèn luyện tính kiên trì",
+    "xây dựng niềm tin cho bản thân"
+   ],
+   "dung": 3,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Hoạt động trải nghiệm, hướng nghiệp được tổ chức trong tiết sinh hoạt lớp bên cạnh hoạt động nào sau đây?",
+   "pa": [
+    "Tổ chức đóng góp ý kiến",
+    "Tổng kết hành chính lớp học",
+    "Hoạt động lao động lớp học",
+    "Thực hiện tham gia vui chơi"
+   ],
+   "dung": 1,
+   "giaiThich": "",
+   "deXuat": false
+  },
+  {
+   "muc": "BS.2",
+   "mucDo": "",
+   "hoi": "Công cụ đánh giá kết quả hoạt động trải nghiệm, hướng nghiệp nào sau đây KHÔNG THUỘC phương pháp quan sát?",
+   "pa": [
+    "Các phương tiện minh chứng",
+    "Phiếu ghi chép",
+    "Bảng kiểm",
+    "Thang đo"
+   ],
+   "dung": 0,
+   "giaiThich": "",
+   "deXuat": false
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "5-4-1_muc-dich-danh-gia",
+ "ten": "Mục đích đánh giá kết quả hoạt động trải nghiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.4.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Chương trình Hoạt động trải nghiệm 2018, mục đích đánh giá kết quả hoạt động trải nghiệm là gì?",
+   "pa": [
+    "Thu thập thông tin chính xác, đầy đủ về mức độ nắm vững kiến thức, kĩ năng và thứ hạng của học sinh so với các học sinh khác",
+    "Thu thập thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt về phẩm chất, năng lực và sự tiến bộ của học sinh trong và sau các giai đoạn trải nghiệm",
+    "Thu thập thông tin chính xác, kịp thời về kết quả thực hiện nhiệm vụ của giáo viên trong và sau các giai đoạn trải nghiệm",
+    "Thu thập thông tin chính xác, kịp thời về mức độ tham gia hoạt động của học sinh để xếp loại thi đua cuối học kì"
+   ],
+   "dung": 1,
+   "giaiThich": "Mục đích đánh giá là thu thập thông tin chính xác, kịp thời, có giá trị về mức độ đáp ứng yêu cầu cần đạt về phẩm chất, năng lực chung, năng lực đặc thù so với chương trình Hoạt động trải nghiệm; sự tiến bộ của học sinh trong và sau các giai đoạn trải nghiệm."
+  },
+  {
+   "muc": "5.4.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Kết quả đánh giá hoạt động trải nghiệm là căn cứ để làm gì đối với học sinh?",
+   "pa": [
+    "Định hướng học sinh tiếp tục học tập, rèn luyện hoàn thiện bản thân",
+    "Xếp loại học lực và hạnh kiểm của học sinh cuối năm học",
+    "So sánh, phân loại học sinh trong cùng một lớp học",
+    "Xét khen thưởng các cá nhân học sinh tiêu biểu trong trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Kết quả đánh giá là căn cứ để định hướng học sinh tiếp tục học tập, rèn luyện hoàn thiện bản thân và là căn cứ quan trọng để các nhà quản lí và đội ngũ giáo viên điều chỉnh chương trình và các hoạt động giáo dục trong nhà trường."
+  },
+  {
+   "muc": "5.4.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Kết quả đánh giá hoạt động trải nghiệm là căn cứ quan trọng để ai điều chỉnh chương trình và hoạt động giáo dục?",
+   "pa": [
+    "Học sinh và cha mẹ học sinh",
+    "Các nhà quản lí và cha mẹ học sinh",
+    "Các nhà quản lí và đội ngũ giáo viên",
+    "Đội ngũ giáo viên và các tổ chức xã hội"
+   ],
+   "dung": 2,
+   "giaiThich": "Kết quả đánh giá là căn cứ quan trọng để các nhà quản lí và đội ngũ giáo viên điều chỉnh chương trình và các hoạt động giáo dục trong nhà trường."
+  }
+ ]
+}

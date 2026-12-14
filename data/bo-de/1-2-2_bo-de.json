@@ -1,0 +1,423 @@
+{
+ "id": "1-2-2_bo-de",
+ "ten": "Chuẩn nghề nghiệp của giáo viên cơ sở giáo dục phổ thông",
+ "ngay": "2026-12-11",
+ "cau": [
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, giáo viên tiểu học có cử nhân chuyên ngành phù hợp (không thuộc ngành đào tạo giáo viên) cần thêm gì để đạt trình độ chuẩn?",
+   "pa": [
+    "Chứng chỉ chức danh nghề nghiệp",
+    "Bằng thạc sĩ ngành giáo dục tiểu học",
+    "Chứng chỉ nghiệp vụ sư phạm",
+    "Bằng cao đẳng sư phạm tiểu học"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm b khoản 1 Điều 28: cử nhân ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ nghiệp vụ sư phạm đối với giáo viên tiểu học, THCS, THPT."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, Chính phủ quy định lộ trình thực hiện trình độ chuẩn được đào tạo cho giáo viên những cấp nào?",
+   "pa": [
+    "Mầm non, tiểu học, trung học cơ sở",
+    "Mầm non và tiểu học",
+    "Tiểu học, trung học cơ sở, trung học phổ thông",
+    "Tiểu học và trung học cơ sở"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 3 Điều 28: Chính phủ quy định lộ trình thực hiện trình độ chuẩn được đào tạo của giáo viên mầm non, tiểu học, trung học cơ sở."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông hiện hành được quy định tại văn bản nào?",
+   "pa": [
+    "Thông tư 20/2018/TT-BGDĐT",
+    "Thông tư 15/2026/TT-BGDĐT",
+    "Thông tư 30/2020/TT-BGDĐT",
+    "Thông tư 30/2026/TT-BGDĐT"
+   ],
+   "dung": 3,
+   "giaiThich": "Thông tư 30/2026/TT-BGDĐT (14/4/2026) quy định chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông, bãi bỏ Thông tư 20/2018. Thông tư 15/2026 ban hành Điều lệ trường."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, chuẩn nghề nghiệp nhà giáo là gì?",
+   "pa": [
+    "Hệ thống các tiêu chuẩn theo từng cấp học, trình độ đào tạo",
+    "Hệ thống các tiêu chuẩn theo từng chức danh nhà giáo",
+    "Hệ thống các tiêu chí theo từng hạng chức danh nghề nghiệp",
+    "Hệ thống các tiêu chuẩn theo từng vị trí việc làm"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 1 Điều 13: chuẩn nghề nghiệp nhà giáo là hệ thống các tiêu chuẩn theo từng chức danh nhà giáo. \"Cấp học, trình độ đào tạo\" là căn cứ xác định chức danh (Điều 12)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, chuẩn nghề nghiệp nhà giáo gồm những tiêu chuẩn nào?",
+   "pa": [
+    "Đạo đức nhà giáo; trình độ đào tạo, bồi dưỡng; năng lực chuyên môn, nghiệp vụ",
+    "Phẩm chất nhà giáo; phát triển chuyên môn, nghiệp vụ; môi trường giáo dục",
+    "Đạo đức nhà giáo; trình độ đào tạo, bồi dưỡng; năng lực ngoại ngữ, tin học",
+    "Đạo đức nhà giáo; trình độ lý luận chính trị; năng lực chuyên môn, nghiệp vụ"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 1 Điều 13 Luật Nhà giáo và các Điều 6–15 Thông tư 30/2026 dùng ba tiêu chuẩn: đạo đức; trình độ đào tạo, bồi dưỡng; năng lực chuyên môn, nghiệp vụ. \"Phẩm chất nhà giáo; phát triển chuyên môn, nghiệp vụ; môi trường giáo dục\" là tên tiêu chuẩn trong chuẩn cũ (Thông tư 20/2018)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, chuẩn nghề nghiệp giáo viên mỗi cấp học gồm bao nhiêu tiêu chuẩn?",
+   "pa": [
+    "Bốn tiêu chuẩn",
+    "Ba tiêu chuẩn",
+    "Hai tiêu chuẩn",
+    "Năm tiêu chuẩn"
+   ],
+   "dung": 1,
+   "giaiThich": "Mỗi cấp có ba tiêu chuẩn (ví dụ THPT: Điều 13 đạo đức, Điều 14 trình độ đào tạo, bồi dưỡng, Điều 15 năng lực chuyên môn, nghiệp vụ). Năm tiêu chuẩn, mười lăm tiêu chí là cấu trúc của Thông tư 20/2018 đã bị bãi bỏ."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, chuẩn nghề nghiệp nhà giáo được áp dụng thế nào?",
+   "pa": [
+    "Thống nhất cho nhà giáo và cán bộ quản lý giáo dục",
+    "Chỉ cho nhà giáo trong cơ sở giáo dục công lập",
+    "Thống nhất cho cơ sở giáo dục công lập và ngoài công lập",
+    "Riêng cho từng loại hình cơ sở giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 2 Điều 13: chuẩn nghề nghiệp nhà giáo được áp dụng thống nhất đối với nhà giáo trong cơ sở giáo dục công lập, ngoài công lập."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, ai quy định chi tiết chuẩn nghề nghiệp nhà giáo (trừ ngành Công an, Quốc phòng)?",
+   "pa": [
+    "Bộ trưởng Bộ Nội vụ",
+    "Chính phủ",
+    "Thủ tướng Chính phủ",
+    "Bộ trưởng Bộ Giáo dục và Đào tạo"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 5 Điều 13: Bộ trưởng Bộ GDĐT quy định chi tiết chuẩn nghề nghiệp nhà giáo; khoản 6 dành cho Bộ trưởng Bộ Công an, Bộ Quốc phòng."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, cơ quan quản lý giáo dục, cơ sở giáo dục sử dụng chuẩn nghề nghiệp vào việc gì?",
+   "pa": [
+    "Tuyển dụng, bố trí, đánh giá, đào tạo, bồi dưỡng nhà giáo",
+    "Bổ nhiệm, điều động, biệt phái, thuyên chuyển nhà giáo",
+    "Tuyển sinh, đánh giá, xếp loại, khen thưởng học sinh",
+    "Tuyển dụng, xếp lương, khen thưởng, kỷ luật nhà giáo"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 3 Điều 13: sử dụng chuẩn nghề nghiệp trong tuyển dụng, bố trí, đánh giá, đào tạo, bồi dưỡng nhà giáo; xây dựng và thực hiện chính sách phát triển đội ngũ."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo sử dụng chuẩn nghề nghiệp để làm gì?",
+   "pa": [
+    "Tự đánh giá; làm căn cứ đề nghị nâng lương, phụ cấp ưu đãi",
+    "Đánh giá đồng nghiệp; lập kế hoạch rèn luyện, phát triển nghề nghiệp",
+    "Tự đánh giá; làm hồ sơ đề nghị xét thăng hạng chức danh nghề nghiệp",
+    "Tự đánh giá; lập và thực hiện kế hoạch rèn luyện, phát triển nghề nghiệp liên tục"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 4 Điều 13: nhà giáo sử dụng chuẩn nghề nghiệp để tự đánh giá phẩm chất, năng lực; xây dựng và thực hiện kế hoạch rèn luyện, bồi dưỡng, phát triển nghề nghiệp liên tục."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong Thông tư 30/2026/TT-BGDĐT, tiêu chuẩn về đạo đức được quy định như thế nào giữa các cấp học?",
+   "pa": [
+    "Quy định riêng cho từng hạng chức danh",
+    "Dùng chung cho giáo viên tiểu học, THCS, THPT",
+    "Dùng chung cho tiểu học, THCS; riêng THPT",
+    "Quy định riêng cho từng cấp học"
+   ],
+   "dung": 1,
+   "giaiThich": "Điều 6 quy định tiêu chuẩn đạo đức chung; Điều 7 (tiểu học), Điều 10 (THCS), Điều 13 (THPT) đều dẫn chiếu Điều 6. Tiêu chuẩn trình độ và năng lực mới được quy định riêng theo cấp và hạng."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, chức danh giáo viên mỗi cấp học được chia thành những hạng nào?",
+   "pa": [
+    "Hạng II, hạng III, hạng IV",
+    "Hạng I và hạng II",
+    "Hạng I, hạng II, hạng III",
+    "Hạng I, hạng II, hạng III, hạng IV"
+   ],
+   "dung": 2,
+   "giaiThich": "Các Điều 3, 4, 5 quy định nhiệm vụ và các Điều 8–15 quy định tiêu chuẩn theo ba hạng: hạng III, hạng II, hạng I."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, nhiệm vụ của giáo viên được quy định theo những căn cứ nào?",
+   "pa": [
+    "Theo cấp học và theo môn học",
+    "Theo hạng chức danh và theo thâm niên",
+    "Theo cấp học và theo hạng chức danh",
+    "Theo môn học và theo vị trí việc làm"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều 3, 4, 5 lần lượt quy định nhiệm vụ của giáo viên tiểu học, THCS, THPT; trong mỗi điều chia theo hạng III, II, I."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THCS dạy môn Khoa học tự nhiên đạt chuẩn khi có cử nhân đào tạo giáo viên ngành nào?",
+   "pa": [
+    "Khoa học tự nhiên, Vật lý, Hóa học hoặc Địa lý",
+    "Khoa học tự nhiên, Vật lý, Hóa học hoặc Sinh học",
+    "Khoa học tự nhiên, Sinh học hoặc Kỹ thuật nông nghiệp",
+    "Vật lý, Hóa học, Sinh học hoặc Công nghệ"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm b khoản 2 Điều 17: giáo viên dạy Khoa học tự nhiên có cử nhân ngành đào tạo giáo viên về Khoa học tự nhiên hoặc Vật lý hoặc Hóa học hoặc Sinh học (hoặc chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên dạy Giáo dục kinh tế và pháp luật (THPT) đạt chuẩn khi có cử nhân đào tạo giáo viên ngành nào?",
+   "pa": [
+    "Giáo dục Công dân hoặc Luật học",
+    "Giáo dục Công dân hoặc Lịch sử",
+    "Giáo dục Chính trị hoặc Kinh tế học",
+    "Giáo dục Công dân hoặc Giáo dục Chính trị"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm b khoản 3 Điều 17: cử nhân ngành đào tạo giáo viên về Giáo dục Công dân hoặc Giáo dục Chính trị (hoặc chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, tiêu chuẩn trình độ đào tạo chung của giáo viên THPT hạng III là gì?",
+   "pa": [
+    "Cử nhân ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm",
+    "Cao đẳng sư phạm phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm",
+    "Thạc sĩ ngành đào tạo giáo viên phù hợp, hoặc thạc sĩ chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm",
+    "Cử nhân ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ chức danh nghề nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm a khoản 1 Điều 14: cử nhân trở lên ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ nghiệp vụ sư phạm. Thạc sĩ là yêu cầu của hạng I."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THPT hạng I phải có trình độ đào tạo tối thiểu nào?",
+   "pa": [
+    "Bằng cao đẳng sư phạm",
+    "Bằng thạc sĩ",
+    "Bằng tiến sĩ",
+    "Bằng cử nhân"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm a khoản 3 Điều 14: giáo viên THPT hạng I có bằng thạc sĩ trở lên (ngành đào tạo giáo viên phù hợp, hoặc chuyên ngành phù hợp kèm chứng chỉ nghiệp vụ sư phạm). Hạng II, III chỉ cần cử nhân."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, chứng chỉ nào giáo viên THPT ở cả ba hạng đều phải có?",
+   "pa": [
+    "Chứng chỉ bồi dưỡng theo tiêu chuẩn chức danh nghề nghiệp",
+    "Chứng chỉ bồi dưỡng thường xuyên giáo viên THPT",
+    "Chứng chỉ ngoại ngữ, tin học theo vị trí việc làm",
+    "Chứng chỉ bồi dưỡng chuẩn nghề nghiệp giáo viên THPT"
+   ],
+   "dung": 3,
+   "giaiThich": "Điều 14 yêu cầu cả hạng III, II, I có chứng chỉ bồi dưỡng chuẩn nghề nghiệp giáo viên THPT. Chứng chỉ bồi dưỡng theo tiêu chuẩn chức danh là loại cũ, chỉ được coi là tương đương theo Điều 16."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, chứng chỉ bồi dưỡng chức danh nghề nghiệp cấp trước ngày nào được coi là tương đương chứng chỉ chuẩn nghề nghiệp?",
+   "pa": [
+    "31/12/2026",
+    "30/6/2026",
+    "14/4/2026",
+    "10/5/2026"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 1 Điều 16: chứng chỉ bồi dưỡng theo tiêu chuẩn chức danh nghề nghiệp cấp trước ngày 31/12/2026 được xác định tương đương chứng chỉ bồi dưỡng chuẩn nghề nghiệp. 14/4/2026 là ngày Thông tư có hiệu lực."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, người được tuyển dụng sau khi Thông tư có hiệu lực mà chưa có chứng chỉ phải bổ sung trong thời hạn nào?",
+   "pa": [
+    "12 tháng kể từ ngày được tuyển dụng, tiếp nhận",
+    "24 tháng kể từ ngày chương trình bồi dưỡng chuẩn có hiệu lực",
+    "12 tháng kể từ ngày chương trình bồi dưỡng chuẩn có hiệu lực",
+    "6 tháng kể từ ngày được tuyển dụng, tiếp nhận"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm b khoản 3 Điều 16: phải có chứng chỉ bồi dưỡng chuẩn nghề nghiệp trong thời hạn 12 tháng kể từ ngày chương trình bồi dưỡng chuẩn nghề nghiệp có hiệu lực thi hành."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên được tuyển dụng trước ngày Thông tư có hiệu lực thì sao?",
+   "pa": [
+    "Phải có chứng chỉ bồi dưỡng chuẩn trước 31/12/2026",
+    "Không yêu cầu có chứng chỉ bồi dưỡng chuẩn nghề nghiệp",
+    "Phải có chứng chỉ bồi dưỡng chuẩn trong 12 tháng",
+    "Phải có chứng chỉ bồi dưỡng chuẩn khi xét thăng hạng"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 2 Điều 16: giáo viên được tuyển dụng, tiếp nhận trước ngày Thông tư có hiệu lực thì không yêu cầu đáp ứng tiêu chuẩn có chứng chỉ bồi dưỡng chuẩn nghề nghiệp."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Thông tư 30/2026/TT-BGDĐT về chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông có hiệu lực từ ngày nào?",
+   "pa": [
+    "07/9/2026",
+    "10/5/2026",
+    "01/01/2026",
+    "14/4/2026"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 20: hiệu lực từ 14/4/2026. 10/5/2026 là ngày Điều lệ trường (Thông tư 15/2026) có hiệu lực; 01/01/2026 là ngày Luật Nhà giáo có hiệu lực; 07/9/2026 là ngày Khung cơ cấu hệ thống giáo dục quốc dân mới có hiệu lực."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, việc đánh giá giáo viên theo Thông tư 20/2018 được tiếp tục đến khi nào?",
+   "pa": [
+    "Hết năm 2026",
+    "Ngày 14/4/2026",
+    "Hết năm học 2025–2026",
+    "Hết năm học 2026–2027"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 2 Điều 20: đánh giá giáo viên theo Thông tư 20/2018 (và hiệu trưởng theo Thông tư 14/2018) tiếp tục thực hiện cho đến hết năm học 2025–2026."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng III xây dựng được môi trường lớp học như thế nào?",
+   "pa": [
+    "Thân thiện, an toàn, khuyến khích học sinh chia sẻ, thể hiện cảm xúc",
+    "Dân chủ, đổi mới, sáng tạo, khuyến khích học sinh tự học",
+    "An toàn, lành mạnh, dân chủ, phòng chống bạo lực học đường",
+    "Thân thiện, dân chủ, an toàn vì sự phát triển của học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm e khoản 1 Điều 15 (hạng III): môi trường lớp học thân thiện, an toàn, khuyến khích học sinh chia sẻ và thể hiện cảm xúc. \"Thân thiện, dân chủ và an toàn\" là của hạng II; \"an toàn, lành mạnh, dân chủ\" là cách diễn đạt của chuẩn cũ."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THPT hạng III có biện pháp giáo dục nào phù hợp với học sinh?",
+   "pa": [
+    "Kỷ luật nghiêm minh",
+    "Khen thưởng tích cực",
+    "Kỷ luật tích cực",
+    "Tự quản tích cực"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm e khoản 1 Điều 15: có biện pháp giáo dục kỷ luật tích cực phù hợp với học sinh."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng III tạo dựng mối quan hệ thế nào với cha mẹ học sinh?",
+   "pa": [
+    "Thân thiện, dân chủ",
+    "Cởi mở, chia sẻ",
+    "Chặt chẽ, hợp tác",
+    "Lành mạnh, tin tưởng"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm g khoản 1 Điều 15: tạo dựng mối quan hệ lành mạnh, tin tưởng với cha mẹ hoặc người giám hộ của học sinh. \"Chặt chẽ\" là yêu cầu của hạng II (quan hệ nhà trường, gia đình, xã hội)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, yêu cầu ngoại ngữ, công nghệ đối với giáo viên THPT hạng III là gì?",
+   "pa": [
+    "Ứng dụng chuyển đổi số; khai thác học liệu số trong giảng dạy, sinh hoạt chuyên môn",
+    "Ứng dụng CNTT, công nghệ số; dùng ngoại ngữ hoặc tiếng dân tộc theo vị trí việc làm",
+    "Ứng dụng CNTT, công nghệ số; dùng ngoại ngữ hoặc tiếng dân tộc theo hạng chức danh",
+    "Hỗ trợ đồng nghiệp ứng dụng chuyển đổi số và khai thác học liệu số"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm h khoản 1 Điều 15: ứng dụng được CNTT, công nghệ số; sử dụng được ngoại ngữ hoặc tiếng dân tộc thiểu số theo yêu cầu vị trí việc làm. \"Ứng dụng chuyển đổi số, khai thác học liệu số\" là nhiệm vụ hạng II; \"hỗ trợ đồng nghiệp\" là nhiệm vụ hạng I."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng II cần thành tích thi đua, danh hiệu ở cấp nào trở lên?",
+   "pa": [
+    "Cấp cơ sở hoặc cấp trường",
+    "Cấp tỉnh",
+    "Cấp huyện",
+    "Cấp bộ, ngành"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm i khoản 2 Điều 15: chiến sĩ thi đua cơ sở, hoặc bằng khen, giấy khen từ cấp cơ sở, hoặc giáo viên dạy giỏi, chủ nhiệm lớp giỏi từ cấp trường trở lên. Hạng I yêu cầu từ cấp tỉnh."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng I làm báo cáo viên, dạy minh họa ở lớp tập huấn từ cấp nào trở lên?",
+   "pa": [
+    "Cấp xã",
+    "Cấp trường",
+    "Cấp tỉnh",
+    "Cấp quốc gia"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm b khoản 3 Điều 5: hạng I làm báo cáo viên, chia sẻ kinh nghiệm hoặc dạy minh họa ở các lớp tập huấn từ cấp tỉnh trở lên hoặc dạy học trên truyền hình. Hạng II làm việc này từ cấp trường."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng II tham gia ban giám khảo hội thi giáo viên giỏi từ cấp nào?",
+   "pa": [
+    "Cấp trường trở lên",
+    "Cấp tỉnh trở lên",
+    "Cấp quốc gia",
+    "Cấp huyện trở lên"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm d khoản 2 Điều 5: tham gia ban giám khảo hội thi giáo viên dạy giỏi hoặc giáo viên chủ nhiệm lớp giỏi cấp trường trở lên."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, nhiệm vụ theo hạng được giáo viên thực hiện từ khi nào?",
+   "pa": [
+    "Sau khi đủ thời gian giữ hạng thấp hơn liền kề",
+    "Sau khi được đánh giá đạt chuẩn cuối năm học",
+    "Sau khi có chứng chỉ bồi dưỡng chuẩn nghề nghiệp",
+    "Sau khi được bổ nhiệm chức danh ở hạng tương ứng"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 18: nhiệm vụ theo từng hạng là công việc giáo viên thực hiện sau khi được bổ nhiệm chức danh ở hạng tương ứng và trong suốt thời gian giữ hạng nếu được hiệu trưởng phân công."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, người đứng đầu cơ sở giáo dục phổ thông căn cứ chuẩn nghề nghiệp để làm gì?",
+   "pa": [
+    "Xếp lương, nâng ngạch và đề nghị khen thưởng giáo viên",
+    "Phân công, giao nhiệm vụ và đánh giá mức độ hoàn thành nhiệm vụ",
+    "Tuyển dụng, điều động và biệt phái giáo viên",
+    "Bổ nhiệm, miễn nhiệm tổ trưởng chuyên môn"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm a khoản 2 Điều 19: bố trí, phân công, giao nhiệm vụ và đánh giá mức độ hoàn thành nhiệm vụ theo vị trí việc làm; điểm b, c là kế hoạch đào tạo, bồi dưỡng và tham mưu phát triển đội ngũ."
+  }
+ ]
+}

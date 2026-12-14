@@ -1,0 +1,280 @@
+{
+  "id": "2-1_thanh-to-va-nhiem-vu-nghien-cuu-gdh",
+  "ten": "Các thành tố của hoạt động giáo dục và nhiệm vụ nghiên cứu của Giáo dục học",
+  "ngay": "2026-12-11",
+  "cau": [
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Thành tố nào đóng vai trò chủ đạo trong hoạt động giáo dục?",
+      "pa": [
+        "Chủ thể giáo dục (nhà giáo dục)",
+        "Nội dung giáo dục",
+        "Mục đích giáo dục",
+        "Đối tượng giáo dục (người được giáo dục)"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu: “Chủ thể giáo dục: nhà giáo dục là chủ thể đóng vai trò chủ đạo trong hoạt động giáo dục”. Mục đích giáo dục là “thành tố hàng đầu” định hướng – dễ nhầm nhưng không gọi là chủ đạo."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Thông hiểu",
+      "hoi": "Theo tài liệu, người được giáo dục có vị trí thế nào trong hoạt động giáo dục?",
+      "pa": [
+        "Vừa là đối tượng giáo dục vừa là chủ thể tự giáo dục",
+        "Vừa là đối tượng giáo dục vừa giữ vai trò chủ đạo",
+        "Là chủ thể giáo dục, còn nhà giáo dục là đối tượng hỗ trợ",
+        "Chỉ là đối tượng chịu tác động của nhà giáo dục"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu: “Người được giáo dục vừa là đối tượng giáo dục vừa là chủ thể tự giáo dục”. “Chỉ là đối tượng” bỏ vế chủ thể; vai trò chủ đạo thuộc nhà giáo dục."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Thành tố nào được tài liệu gọi là “thành tố hàng đầu” định hướng cho sự vận động, phát triển của toàn bộ hoạt động giáo dục?",
+      "pa": [
+        "Kết quả giáo dục",
+        "Mục đích giáo dục",
+        "Nội dung giáo dục",
+        "Chủ thể giáo dục"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu: mục đích giáo dục “là thành tố hàng đầu định hướng cho sự vận động và phát triển của toàn bộ hoạt động giáo dục”. Chủ thể giáo dục là thành tố chủ đạo."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, nội dung giáo dục là gì?",
+      "pa": [
+        "Toàn bộ kinh nghiệm lịch sử – xã hội loài người đã tích luỹ được",
+        "Hệ thống kinh nghiệm xã hội được chọn lọc từ kho tàng kinh nghiệm nhân loại",
+        "Hệ thống tri thức khoa học trình bày trong chương trình, sách giáo khoa",
+        "Mô hình nhân cách giáo dục cần đào tạo theo yêu cầu xã hội"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu: nội dung giáo dục là “hệ thống những kinh nghiệm xã hội được chọn lọc trong kho tàng kinh nghiệm của nhân loại”. “Toàn bộ kinh nghiệm” bỏ mất ý chọn lọc; mô hình nhân cách là mục đích giáo dục."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, kết quả giáo dục thể hiện tập trung nhất ở đâu?",
+      "pa": [
+        "Mức độ lĩnh hội tri thức, kĩ năng của người học sau mỗi bài học",
+        "Mức độ hoàn thành nhiệm vụ của nhà giáo dục sau mỗi hoạt động",
+        "Mức độ phát triển nhân cách người được giáo dục sau mỗi hoạt động",
+        "Mức độ đạt mục tiêu giáo dục của nhà trường sau mỗi năm học"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu: kết quả giáo dục “thể hiện tập trung nhất ở mức độ phát triển nhân cách của người được giáo dục sau mỗi hoạt động giáo dục nhất định”. Các phương án khác thu hẹp về tri thức, năm học hoặc chuyển sang nhà giáo dục."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, môi trường, điều kiện giáo dục bên trong là gì?",
+      "pa": [
+        "Môi trường nhà trường, gia đình",
+        "Môi trường gia đình, cộng đồng",
+        "Môi trường nhà trường, xã hội",
+        "Môi trường xã hội"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu: môi trường, điều kiện giáo dục bên ngoài là môi trường xã hội; bên trong là môi trường nhà trường, gia đình."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Thông hiểu",
+      "hoi": "Theo tài liệu, khi một thành tố của hoạt động giáo dục thay đổi thì điều gì xảy ra?",
+      "pa": [
+        "Chỉ kết quả giáo dục thay đổi theo",
+        "Các thành tố khác giữ nguyên vì độc lập tương đối",
+        "Chỉ mục đích giáo dục thay đổi theo",
+        "Kéo theo sự thay đổi của các thành tố khác"
+      ],
+      "dung": 3,
+      "giaiThich": "Tài liệu: các thành tố có mối quan hệ hệ thống, thống nhất, tác động biện chứng; “khi một thành tố thay đổi sẽ kéo theo sự thay đổi của các thành tố khác”. Các phương án còn lại sai hoặc thêm “chỉ”."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Nhiệm vụ nào là nhiệm vụ nghiên cứu cơ bản của Giáo dục học, không thuộc nhóm nhiệm vụ gắn với đổi mới giáo dục?",
+      "pa": [
+        "Nghiên cứu đổi mới hệ thống giáo dục quốc dân và quản lí giáo dục",
+        "Nghiên cứu lí luận và thực tiễn giáo dục trong những điều kiện mới",
+        "Hoàn thiện các vấn đề thuộc phạm trù phương pháp luận khoa học giáo dục",
+        "Nghiên cứu các quy luật của giáo dục"
+      ],
+      "dung": 3,
+      "giaiThich": "Ba nhiệm vụ cơ bản: bản chất giáo dục và quan hệ với xã hội; các quy luật của giáo dục; các thành tố của hoạt động giáo dục. Ba phương án còn lại thuộc nhóm nhiệm vụ “cùng với sự phát triển và đổi mới giáo dục”."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Giáo dục học nghiên cứu các thành tố của hoạt động giáo dục nhằm mục đích gì?",
+      "pa": [
+        "Xây dựng hệ thống khái niệm, phạm trù của Giáo dục học",
+        "Phát hiện quy luật chung của sự phát triển xã hội",
+        "Tìm tòi con đường nâng cao chất lượng và hiệu quả giáo dục",
+        "Đổi mới hệ thống giáo dục quốc dân và quản lí giáo dục"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu: nghiên cứu các thành tố (mục đích, nội dung, hình thức, phương pháp, phương tiện, đánh giá) “từ đó tìm tòi con đường nâng cao chất lượng và hiệu quả giáo dục”. Đổi mới hệ thống giáo dục quốc dân là một nhiệm vụ riêng trong nhóm đổi mới."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Thông hiểu",
+      "hoi": "Mâu thuẫn mà Giáo dục học góp phần giải quyết trong đổi mới giáo dục là gì?",
+      "pa": [
+        "Vừa nâng cao dân trí vừa đào tạo nhân lực khi kinh tế còn khó khăn",
+        "Vừa đổi mới nội dung vừa giữ ổn định chương trình khi đội ngũ còn thiếu",
+        "Vừa phát triển nhanh quy mô vừa nâng cao chất lượng khi điều kiện còn hạn chế",
+        "Vừa phổ cập giáo dục vừa bồi dưỡng nhân tài khi nguồn lực còn hạn chế"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu: góp phần giải quyết mâu thuẫn “giữa yêu cầu vừa phải phát triển nhanh quy mô giáo dục, vừa phải nâng cao chất lượng trong khi khả năng và điều kiện đáp ứng yêu cầu còn nhiều hạn chế”. Các cặp còn lại không phải mâu thuẫn được tài liệu nêu."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, ngoài nhà giáo dục, ai cũng chính là chủ thể giáo dục?",
+      "pa": [
+        "Người được giáo dục",
+        "Cha mẹ người học",
+        "Tập thể học sinh",
+        "Các lực lượng xã hội"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu (thành tố chủ thể giáo dục): nhà giáo dục là chủ thể đóng vai trò chủ đạo; “chủ thể giáo dục cũng chính là người được giáo dục”. Cha mẹ, tập thể học sinh, lực lượng xã hội không được nêu trong thành tố này."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, mục đích giáo dục được hiểu là gì?",
+      "pa": [
+        "Mô hình nhân cách con người mà giáo dục cần đào tạo đáp ứng yêu cầu xã hội",
+        "Mức độ phát triển nhân cách của người được giáo dục sau mỗi hoạt động",
+        "Hệ thống kinh nghiệm xã hội được chọn lọc trong kho tàng của nhân loại",
+        "Cách thức, công cụ hoạt động của nhà giáo dục và người được giáo dục"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu: mục đích giáo dục là mô hình nhân cách con người mà giáo dục cần đào tạo đáp ứng yêu cầu của xã hội trong từng giai đoạn phát triển. “Mức độ phát triển nhân cách sau mỗi hoạt động” là kết quả giáo dục; “hệ thống kinh nghiệm xã hội” là nội dung; “cách thức, công cụ hoạt động” là hình thức, phương pháp, phương tiện."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, nội dung giáo dục tạo nên điều gì cho nhà giáo dục và người được giáo dục?",
+      "pa": [
+        "Mối quan hệ giáo dục đặc biệt",
+        "Môi trường giáo dục bên trong",
+        "Nội dung hoạt động thống nhất",
+        "Động lực hoạt động tích cực"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu: nội dung giáo dục là hệ thống kinh nghiệm xã hội được chọn lọc, “tạo nên nội dung hoạt động thống nhất cho nhà giáo dục và người được giáo dục” nhằm đạt mục đích đã định. Quan hệ giáo dục là mối quan hệ giữa hai bên; môi trường bên trong là nhà trường, gia đình; tạo động lực là ý nghĩa của mục đích, mục tiêu giáo dục."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, hình thức, phương pháp, phương tiện giáo dục là gì?",
+      "pa": [
+        "Cách thức, phương tiện, công cụ hoạt động của riêng nhà giáo dục khi giảng dạy",
+        "Cách thức, phương tiện, công cụ hoạt động của nhà giáo dục và người được giáo dục",
+        "Hệ thống kinh nghiệm xã hội tạo nội dung hoạt động thống nhất cho hai bên",
+        "Không gian, hoàn cảnh, điều kiện vật chất và tinh thần của nhà trường"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu: hình thức, phương pháp, phương tiện giáo dục là cách thức, phương tiện, công cụ hoạt động của nhà giáo dục và người được giáo dục nhằm thực hiện nội dung và đạt mục đích giáo dục. Phương án “của riêng nhà giáo dục” bỏ mất người được giáo dục; “hệ thống kinh nghiệm xã hội” là nội dung; “không gian, hoàn cảnh…” là môi trường sư phạm ở Phần 1."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Thông hiểu",
+      "hoi": "Ngoài quan hệ với nhau, các thành tố của hoạt động giáo dục còn có quan hệ biện chứng với gì?",
+      "pa": [
+        "Các hoạt động xã hội khác ngoài nhà trường",
+        "Quá trình xã hội hình thành nhân cách",
+        "Môi trường bên ngoài và môi trường bên trong",
+        "Các khoa học khác nghiên cứu về con người"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu: các thành tố có mối quan hệ thống nhất, tác động biện chứng với nhau, đồng thời “còn có mối quan hệ biện chứng với môi trường bên ngoài và môi trường bên trong”. Quan hệ với các hoạt động xã hội khác là đặc trưng riêng của hoạt động giáo dục; giáo dục là bộ phận của quá trình hình thành nhân cách; quan hệ với các khoa học khác không phải ý ở đây."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Phủ định",
+      "hoi": "Yếu tố nào KHÔNG được tài liệu nêu là thành tố của hoạt động giáo dục?",
+      "pa": [
+        "Nguyên lí giáo dục",
+        "Kết quả giáo dục",
+        "Đối tượng giáo dục",
+        "Nội dung giáo dục"
+      ],
+      "dung": 0,
+      "giaiThich": "Các thành tố tài liệu nêu: chủ thể, đối tượng, mục đích, nội dung, hình thức – phương pháp – phương tiện, kết quả giáo dục, cùng môi trường, điều kiện bên ngoài và bên trong. Nguyên lí giáo dục là nội dung của mục Mục đích và nguyên lí giáo dục, không có trong danh sách thành tố."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Nhiệm vụ nghiên cứu bản chất của giáo dục gắn với việc nghiên cứu mối quan hệ giữa giáo dục với gì?",
+      "pa": [
+        "Sự phát triển của cá nhân",
+        "Các bộ phận khác của xã hội",
+        "Các khoa học về con người",
+        "Các hoạt động giáo dục bộ phận"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu: “Nghiên cứu bản chất của giáo dục và mối quan hệ giữa giáo dục với các bộ phận khác của xã hội”. Các phương án còn lại không phải vế đi kèm trong nhiệm vụ này."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Phủ định",
+      "hoi": "Trong nhiệm vụ nghiên cứu các thành tố của hoạt động giáo dục, thành tố nào KHÔNG được tài liệu liệt kê?",
+      "pa": [
+        "Phương tiện giáo dục",
+        "Đánh giá giáo dục",
+        "Hình thức giáo dục",
+        "Môi trường giáo dục"
+      ],
+      "dung": 3,
+      "giaiThich": "Nhiệm vụ này liệt kê: mục đích, nội dung, hình thức, phương pháp, phương tiện, đánh giá giáo dục. Môi trường, điều kiện giáo dục có trong phần cấu trúc hoạt động giáo dục nhưng không có trong ngoặc của nhiệm vụ nghiên cứu này."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Tài liệu nêu bao nhiêu nhiệm vụ của Giáo dục học gắn với sự phát triển và đổi mới giáo dục?",
+      "pa": [
+        "Ba",
+        "Bốn",
+        "Năm",
+        "Hai"
+      ],
+      "dung": 1,
+      "giaiThich": "Cùng với sự phát triển và đổi mới giáo dục, tài liệu nêu bốn nhiệm vụ: hoàn thiện phương pháp luận khoa học giáo dục; giải quyết mâu thuẫn quy mô – chất lượng; lí luận và thực tiễn trong điều kiện mới; đổi mới hệ thống giáo dục quốc dân và quản lí giáo dục, đào tạo. Ba là số nhiệm vụ nêu trước đó (bản chất, quy luật, thành tố)."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Giáo dục học nghiên cứu và hoàn thiện những vấn đề thuộc phạm trù nào trong bối cảnh đổi mới giáo dục?",
+      "pa": [
+        "Lí luận dạy học và lí luận giáo dục",
+        "Mục đích và nguyên lí giáo dục",
+        "Quản lí giáo dục và đào tạo",
+        "Phương pháp luận khoa học giáo dục"
+      ],
+      "dung": 3,
+      "giaiThich": "Tài liệu: “Nghiên cứu và hoàn thiện những vấn đề thuộc phạm trù phương pháp luận khoa học giáo dục”. Quản lí giáo dục và đào tạo nằm trong nhiệm vụ đổi mới hệ thống giáo dục quốc dân; mục đích, nguyên lí giáo dục là mục khác của Phần 2."
+    },
+    {
+      "muc": "2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Nhiệm vụ nghiên cứu lí luận và thực tiễn giáo dục trong điều kiện mới hướng vào những mặt nào?",
+      "pa": [
+        "Mục đích, nội dung, đánh giá kết quả giáo dục",
+        "Hệ thống giáo dục quốc dân và quản lí giáo dục",
+        "Quy mô, chất lượng và điều kiện đáp ứng giáo dục",
+        "Nội dung, phương pháp, hình thức tổ chức giáo dục"
+      ],
+      "dung": 3,
+      "giaiThich": "Tài liệu: “Nghiên cứu các vấn đề lý luận và thực tiễn giáo dục trong nội dung, phương pháp, hình thức tổ chức giáo dục trong những điều kiện mới”. Hệ thống giáo dục quốc dân và quản lí là nhiệm vụ khác; quy mô – chất lượng – điều kiện thuộc nhiệm vụ giải quyết mâu thuẫn."
+    }
+  ]
+}

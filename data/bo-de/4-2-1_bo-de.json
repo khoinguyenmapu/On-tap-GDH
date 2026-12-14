@@ -1,0 +1,254 @@
+{
+ "id": "4-2-1_bo-de",
+ "ten": "Tìm hiểu học sinh lớp chủ nhiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "4.2.1",
+   "mucDo": "Tình huống",
+   "hoi": "Khi được giao chủ nhiệm một lớp mới, việc đầu tiên cần làm là gì?",
+   "pa": [
+    "Tổ chức họp phụ huynh",
+    "Tìm hiểu tình hình học sinh một cách toàn diện",
+    "Xây dựng kế hoạch chủ nhiệm",
+    "Lựa chọn đội ngũ cán bộ lớp"
+   ],
+   "dung": 1,
+   "giaiThich": "Tìm hiểu học sinh là nội dung đầu tiên của công tác chủ nhiệm, làm căn cứ để xây dựng kế hoạch và chọn cán bộ lớp."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm có thể tìm hiểu tập thể học sinh thông qua cách nào sau đây?",
+   "pa": [
+    "Trao đổi, trò chuyện tâm tình với học sinh",
+    "Điều tra kĩ càng gia đình của học sinh",
+    "Hỏi sâu quá mức thông tin cá nhân của học sinh",
+    "Tìm hiểu tâm sinh lý của học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Cách thức tìm hiểu gồm nghiên cứu hồ sơ, trao đổi với học sinh, quan sát. Tâm sinh lý là nội dung tìm hiểu, không phải cách thức; hỏi quá mức hay điều tra kĩ gia đình là không phù hợp."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Phủ định",
+   "hoi": "Giáo viên chủ nhiệm có thể tìm hiểu đặc điểm học sinh KHÔNG THÔNG QUA nghiên cứu điều nào?",
+   "pa": [
+    "Học bạ",
+    "Sổ liên lạc",
+    "Lí lịch cơ bản",
+    "Đơn xin chuyển lớp"
+   ],
+   "dung": 3,
+   "giaiThich": "Tìm hiểu học sinh bằng nghiên cứu hồ sơ học sinh như sổ liên lạc, lí lịch cơ bản, học bạ; đơn xin chuyển lớp không phải hồ sơ dùng để tìm hiểu đặc điểm học sinh."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao giáo viên chủ nhiệm phải tìm hiểu, nắm vững học sinh lớp chủ nhiệm?",
+   "pa": [
+    "Để lựa chọn biện pháp tác động phù hợp, biến quá trình giáo dục của giáo viên thành quá trình tự giáo dục của học sinh",
+    "Để lựa chọn biện pháp tác động phù hợp, biến quá trình giáo dục của nhà trường thành quá trình quản lí của giáo viên",
+    "Để lựa chọn biện pháp xử lí kịp thời, biến quá trình tự giáo dục của học sinh thành quá trình giáo dục của giáo viên",
+    "Để lựa chọn biện pháp đánh giá phù hợp, biến quá trình giáo dục của giáo viên thành quá trình kiểm soát học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm tìm hiểu, nắm vững học sinh, từ đó lựa chọn những biện pháp tác động phù hợp, biến quá trình giáo dục của giáo viên thành quá trình tự giáo dục của học sinh với tư cách học sinh là chủ thể."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tìm hiểu và nắm vững đối tượng giáo dục là gì đối với công tác giáo dục?",
+   "pa": [
+    "Chỉ là điều kiện ban đầu để làm tốt công tác giáo dục",
+    "Chỉ là nội dung của công tác giáo dục",
+    "Là kết quả cuối cùng của công tác giáo dục",
+    "Vừa là nội dung, vừa là điều kiện để làm tốt công tác giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Tìm hiểu và nắm vững đối tượng giáo dục vừa là nội dung, vừa là điều kiện để làm tốt công tác giáo dục."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung tìm hiểu học sinh lớp chủ nhiệm gồm mấy phần chính?",
+   "pa": [
+    "Ba phần: tìm hiểu tập thể, cá nhân học sinh và gia đình học sinh",
+    "Hai phần: tìm hiểu tập thể học sinh và tìm hiểu cá nhân học sinh",
+    "Hai phần: tìm hiểu học sinh và tìm hiểu cha mẹ học sinh",
+    "Hai phần: tìm hiểu cá nhân học sinh và tìm hiểu môi trường lớp học"
+   ],
+   "dung": 1,
+   "giaiThich": "Tìm hiểu tập thể học sinh và tìm hiểu cá nhân học sinh, kèm theo cách thức tìm hiểu học sinh."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc nghiên cứu, tìm hiểu tập thể học sinh giúp giáo viên chủ nhiệm làm gì?",
+   "pa": [
+    "Nắm được điểm yếu của từng học sinh, có căn cứ để xếp loại hạnh kiểm học sinh cuối năm",
+    "Nắm được hoàn cảnh gia đình học sinh, có căn cứ để phối hợp với cha mẹ học sinh",
+    "Nắm được tình hình mọi mặt của lớp, có căn cứ khách quan để xây dựng kế hoạch chủ nhiệm phù hợp nhất",
+    "Nắm được kết quả học tập của lớp, có căn cứ để so sánh với các lớp khác trong trường"
+   ],
+   "dung": 2,
+   "giaiThich": "Việc tìm hiểu tập thể học sinh giúp giáo viên chủ nhiệm nắm được tình hình mọi mặt của lớp, từ đó có căn cứ khách quan để xây dựng kế hoạch chủ nhiệm với mục tiêu, nội dung, giải pháp phù hợp nhất."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung tìm hiểu tập thể học sinh gồm những gì?",
+   "pa": [
+    "Trình độ phát triển, truyền thống, bầu không khí, các mối quan hệ, sự phân hoá nhóm tự phát, thủ lĩnh tự phát, xu hướng chung, mặt mạnh, mặt yếu",
+    "Trình độ phát triển, truyền thống, bầu không khí, hoàn cảnh gia đình, sự phân hoá nhóm tự phát, xu hướng chung, mặt mạnh, mặt yếu",
+    "Trình độ phát triển, thành tích, bầu không khí, các mối quan hệ, sự phân hoá nhóm tự phát, thủ lĩnh tự phát, mặt mạnh, mặt yếu",
+    "Tâm sinh lí, truyền thống, bầu không khí, các mối quan hệ, sự phân hoá nhóm tự phát, thủ lĩnh tự phát, xu hướng chung"
+   ],
+   "dung": 0,
+   "giaiThich": "Tìm hiểu tập thể gồm trình độ phát triển, truyền thống của tập thể, bầu không khí, các mối quan hệ trong tập thể, sự phân hoá các nhóm tự phát, các thủ lĩnh tự phát, xu hướng chung của tập thể, mặt mạnh, mặt yếu."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung tìm hiểu cá nhân học sinh gồm những đặc điểm cơ bản nào?",
+   "pa": [
+    "Tâm sinh lí, tính cách, năng lực, sức khoẻ, trí tuệ, thành tích, nguyện vọng, xu hướng, năng khiếu, tư tưởng, phẩm chất đạo đức, hoàn cảnh sống",
+    "Tâm sinh lí, tính cách, năng lực, sức khoẻ, trí tuệ, sở thích, nguyện vọng, xu hướng, năng khiếu, tư tưởng, phẩm chất đạo đức, hoàn cảnh sống, quan hệ với tập thể và những người xung quanh",
+    "Tâm sinh lí, tính cách, năng lực, sức khoẻ, trí tuệ, sở thích, nguyện vọng, xu hướng, năng khiếu, tư tưởng, phẩm chất đạo đức, hạnh kiểm",
+    "Tâm sinh lí, tính cách, năng lực, sức khoẻ, sở thích, nguyện vọng, xu hướng, năng khiếu, tư tưởng, hoàn cảnh sống, quan hệ với gia đình"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên chủ nhiệm cần nắm vững các đặc điểm cơ bản về tâm sinh lí, tính cách, năng lực, sức khoẻ, trí tuệ, sở thích, nguyện vọng, xu hướng, năng khiếu, tư tưởng, phẩm chất đạo đức, hoàn cảnh sống, mối quan hệ với tập thể, bè bạn và những người xung quanh."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Qua tìm hiểu cá nhân học sinh, giáo viên chủ nhiệm cần làm gì?",
+   "pa": [
+    "Thấy mặt mạnh, mặt yếu của từng học sinh để xếp loại, phân nhóm; phát hiện các nhân tố tiêu cực để kịp thời xử lí",
+    "Thấy mặt mạnh, mặt yếu của tập thể để so sánh với các lớp khác; phát hiện thủ lĩnh tự phát để quản lí",
+    "Thấy mặt mạnh, mặt yếu của từng học sinh và tập thể để phát huy, khắc phục; phát hiện các nhân tố tích cực làm nòng cốt cho phong trào chung",
+    "Thấy mặt mạnh, mặt yếu của từng học sinh để phát huy, khắc phục; phát hiện học sinh giỏi để bồi dưỡng riêng"
+   ],
+   "dung": 2,
+   "giaiThich": "Qua đó giáo viên chủ nhiệm thấy được mặt mạnh, mặt yếu của từng học sinh, của tập thể lớp để phát huy và khắc phục; phát hiện những yếu tố mới, nhân tố tích cực làm nòng cốt cho phong trào chung."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Cách thức tìm hiểu học sinh nào được tài liệu nêu?",
+   "pa": [
+    "Nghiên cứu hồ sơ học sinh; trao đổi; quan sát; nghiên cứu sản phẩm hoạt động; kiểm tra bằng đề thi chuẩn hoá",
+    "Nghiên cứu hồ sơ học sinh; thực nghiệm; quan sát; nghiên cứu sản phẩm hoạt động; thu thập thông tin bằng phiếu hỏi",
+    "Nghiên cứu hồ sơ học sinh; trao đổi; quan sát; nghiên cứu sản phẩm hoạt động; phỏng vấn sâu cha mẹ học sinh",
+    "Nghiên cứu hồ sơ học sinh; trao đổi; quan sát; nghiên cứu sản phẩm hoạt động; thu thập thông tin bằng phiếu hỏi, phiếu khảo sát"
+   ],
+   "dung": 3,
+   "giaiThich": "Các cách thức: nghiên cứu hồ sơ học sinh (lí lịch, học bạ, sổ liên lạc...); trao đổi; quan sát có chủ định hoặc ngẫu nhiên; nghiên cứu sản phẩm hoạt động (bài làm, báo tường, nhật kí...); thu thập thông tin bằng phiếu hỏi, phiếu khảo sát."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Khi trao đổi để tìm hiểu học sinh, giáo viên chủ nhiệm trao đổi với những ai?",
+   "pa": [
+    "Học sinh, bạn bè, giáo viên chủ nhiệm, giáo viên bộ môn, cha mẹ học sinh và các lực lượng giáo dục khác",
+    "Học sinh, bạn bè, hiệu trưởng, giáo viên bộ môn, cha mẹ học sinh và chính quyền địa phương",
+    "Học sinh, bạn bè, giáo viên chủ nhiệm cũ, tổng phụ trách Đội, cha mẹ học sinh và ban đại diện",
+    "Học sinh, giáo viên chủ nhiệm, giáo viên bộ môn, cha mẹ học sinh và các cơ quan quản lí giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm trao đổi với học sinh, bạn bè, giáo viên chủ nhiệm, giáo viên bộ môn, cha mẹ học sinh và các lực lượng giáo dục khác về học sinh."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Quan sát học sinh để tìm hiểu có đặc điểm nào?",
+   "pa": [
+    "Quan sát có chủ định, qua kết quả học tập hoặc kiểm tra để học sinh bộc lộ chân thật điểm mạnh, điểm yếu",
+    "Quan sát ngẫu nhiên, qua tình huống tự nhiên hoặc nhân tạo để học sinh bộc lộ chân thật hoàn cảnh gia đình",
+    "Quan sát có chủ định hoặc ngẫu nhiên, qua hoạt động hoặc tình huống tự nhiên hay nhân tạo để học sinh bộc lộ chân thật thái độ, tình cảm, trình độ, năng lực",
+    "Quan sát có chủ định hoặc ngẫu nhiên, qua hồ sơ hoặc sản phẩm để học sinh bộc lộ chân thật thái độ, tình cảm"
+   ],
+   "dung": 2,
+   "giaiThich": "Quan sát có chủ định hoặc ngẫu nhiên học sinh thông qua hoạt động hoặc thông qua các tình huống tự nhiên hay nhân tạo, nơi học sinh có thể bộc lộ thái độ, tình cảm, trình độ, năng lực một cách chân thật nhất."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Hồ sơ học sinh dùng để tìm hiểu học sinh gồm những gì?",
+   "pa": [
+    "Lí lịch, nhật kí, báo tường",
+    "Học bạ, bài làm, sản phẩm lao động",
+    "Sổ liên lạc, phiếu hỏi, phiếu khảo sát",
+    "Lí lịch, học bạ, sổ liên lạc"
+   ],
+   "dung": 3,
+   "giaiThich": "Nghiên cứu hồ sơ học sinh gồm lí lịch, học bạ, sổ liên lạc... Bài làm, báo tường, nhật kí, sản phẩm lao động thuộc \"sản phẩm hoạt động\"; phiếu hỏi, phiếu khảo sát là cách thu thập thông tin riêng."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Sản phẩm hoạt động của học sinh dùng để tìm hiểu học sinh gồm những gì?",
+   "pa": [
+    "Lí lịch, học bạ, sổ liên lạc, bài làm",
+    "Bài làm, báo tường, nhật kí, các sản phẩm lao động, học tập",
+    "Bài làm, báo tường, phiếu hỏi, phiếu khảo sát",
+    "Nhật kí, học bạ, báo tường, sổ liên lạc"
+   ],
+   "dung": 1,
+   "giaiThich": "Nghiên cứu sản phẩm hoạt động của học sinh: bài làm, báo tường, nhật kí, các sản phẩm lao động, học tập..."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điều đặc biệt quan trọng đối với giáo viên chủ nhiệm khi tìm hiểu học sinh là gì?",
+   "pa": [
+    "Thu thập được thông tin chính xác, đồng thời phân tích được nguyên nhân của các hiện trạng để tìm biện pháp giáo dục",
+    "Thu thập được thông tin đầy đủ, đồng thời xếp loại được học sinh để tìm biện pháp quản lí",
+    "Thu thập được thông tin nhanh chóng, đồng thời báo cáo được hiện trạng để tìm sự hỗ trợ của nhà trường",
+    "Thu thập được thông tin từ cha mẹ, đồng thời phân tích được thành tích để tìm biện pháp khen thưởng"
+   ],
+   "dung": 0,
+   "giaiThich": "Điều đặc biệt quan trọng là thông qua các phương pháp nghiên cứu, thu thập được thông tin chính xác, đồng thời phân tích được nguyên nhân của các hiện trạng để tìm biện pháp giáo dục."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Để có \"bức tranh chung\" về học sinh, giáo viên chủ nhiệm cần làm gì?",
+   "pa": [
+    "Ghi chép, lưu giữ thông tin, phối hợp các cách thức tìm hiểu; phân tích, tổng hợp, so sánh, phân loại để rút ra kết luận chính xác, khách quan, khoa học",
+    "Chọn một cách thức tìm hiểu hiệu quả nhất; phân tích, tổng hợp để rút ra kết luận nhanh chóng, kịp thời",
+    "Ghi chép thông tin quan trọng; dựa vào kinh nghiệm để rút ra kết luận chính xác, khách quan",
+    "Phối hợp các cách thức tìm hiểu; so sánh với các lớp khác để rút ra kết luận khách quan, khoa học"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm cần ghi chép, lưu giữ lại thông tin, phối hợp các cách thức tìm hiểu để có \"bức tranh chung\" có hệ thống; phân tích, tổng hợp, so sánh, phân loại để rút ra kết luận chính xác, khách quan, khoa học, tránh hời hợt, chủ quan, thiên vị, cảm tính."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Việc tìm hiểu, nắm vững đối tượng giáo dục được thực hiện khi nào?",
+   "pa": [
+    "Chỉ trong giai đoạn đầu mới nhận lớp",
+    "Trong một, hai ngày đầu năm học",
+    "Thường xuyên, liên tục trong suốt năm học",
+    "Vào cuối mỗi học kì khi tổng kết"
+   ],
+   "dung": 2,
+   "giaiThich": "Việc tìm hiểu không phải là việc có thời hạn, chóng vánh trong một, hai ngày, cũng không chỉ ở giai đoạn đầu mới nhận lớp mà phải thường xuyên, liên tục trong suốt năm học."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Sau khi phân tích, xử lí thông tin, giáo viên chủ nhiệm phân loại học sinh theo những tiêu chí nào?",
+   "pa": [
+    "Mục tiêu giáo dục (học lực, hạnh kiểm), nguyên nhân, hoàn cảnh gia đình, sở thích, các đối tượng học sinh giỏi",
+    "Thành tích học tập, nguyên nhân, loại quan hệ xã hội, đặc điểm, tính cách, các đối tượng học sinh yếu kém",
+    "Mục tiêu giáo dục (học lực, hạnh kiểm), nguyên nhân, loại quan hệ xã hội, sức khoẻ, các đối tượng học sinh đặc biệt",
+    "Mục tiêu giáo dục (học lực, hạnh kiểm), nguyên nhân, loại quan hệ xã hội, đặc điểm, tính cách, các đối tượng học sinh đặc biệt"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên chủ nhiệm phân loại học sinh theo nhiều tiêu chí như theo mục tiêu giáo dục (học lực, hạnh kiểm), theo nguyên nhân, theo loại quan hệ xã hội, theo đặc điểm, tính cách hoặc theo các đối tượng học sinh đặc biệt, từ đó có kế hoạch theo dõi, tác động phù hợp."
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "id": "3-2-2_noi-dung-giao-duc",
+ "ten": "Nội dung giáo dục trong nhà trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung giáo dục trong hoạt động giáo dục ở trường phổ thông là gì?",
+   "pa": [
+    "Hệ thống tri thức khoa học, kĩ năng cơ bản được ghi trong sách giáo khoa của từng môn học",
+    "Hệ thống kinh nghiệm cá nhân của giáo viên được lựa chọn phù hợp mục tiêu giáo dục",
+    "Hệ thống giá trị xã hội, chuẩn mực đạo đức được quy định trong chương trình giáo dục",
+    "Hệ thống kinh nghiệm xã hội, giá trị xã hội, tri thức, kĩ năng khoa học được nhà giáo dục chọn lọc, gia công sư phạm"
+   ],
+   "dung": 3,
+   "giaiThich": "Nội dung giáo dục là hệ thống những kinh nghiệm xã hội, giá trị xã hội, hệ thống tri thức, kĩ năng khoa học mà loài người đã tích luỹ, được các nhà giáo dục chọn lọc, gia công sư phạm cho phù hợp với mục tiêu giáo dục và đặc điểm tâm lí học sinh."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nội dung giáo dục được chọn lọc, gia công sư phạm cho phù hợp với những gì?",
+   "pa": [
+    "Mục tiêu giáo dục và điều kiện của nhà trường",
+    "Mục tiêu giáo dục và đặc điểm tâm lí của học sinh",
+    "Nội dung môn học và đặc điểm của địa phương",
+    "Chương trình giáo dục và nhu cầu của xã hội"
+   ],
+   "dung": 1,
+   "giaiThich": "Nội dung giáo dục được chọn lọc, gia công sư phạm cho phù hợp với mục tiêu giáo dục cũng như đặc điểm tâm lí của học sinh."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Mối quan hệ giữa nội dung giáo dục và mục tiêu giáo dục được tài liệu mô tả thế nào?",
+   "pa": [
+    "Nội dung chịu sự quy định trực tiếp của mục tiêu nhưng ảnh hưởng trở lại việc thực hiện mục tiêu",
+    "Nội dung quy định trực tiếp mục tiêu, mục tiêu chỉ ảnh hưởng gián tiếp đến nội dung",
+    "Nội dung độc lập với mục tiêu, chỉ phụ thuộc vào đặc điểm tâm lí của học sinh",
+    "Nội dung chịu sự quy định trực tiếp của mục tiêu, không ảnh hưởng đến việc thực hiện mục tiêu"
+   ],
+   "dung": 0,
+   "giaiThich": "Nội dung là yếu tố chịu sự quy định trực tiếp của mục tiêu giáo dục, nhưng đồng thời có ảnh hưởng trở lại đối với việc thực hiện mục tiêu giáo dục."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu (Phạm Viết Vượng, 2005), điều gì quy định chất lượng hoạt động giáo dục?",
+   "pa": [
+    "Chất lượng phương pháp giáo dục",
+    "Chất lượng đội ngũ nhà giáo dục",
+    "Chất lượng môi trường giáo dục",
+    "Chất lượng nội dung giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Nếu không có nội dung giáo dục thì cũng sẽ không có hoạt động giáo dục; chất lượng nội dung giáo dục quy định chất lượng hoạt động giáo dục."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống: \"Giai đoạn giáo dục cơ bản gồm (1)……; thực hiện (2)……\"",
+   "pa": [
+    "Từ lớp 1 đến lớp 9; nội dung giáo dục phân hoá",
+    "Từ lớp 1 đến lớp 12; nội dung giáo dục toàn diện và tích hợp",
+    "Từ lớp 1 đến lớp 9; nội dung giáo dục toàn diện và tích hợp",
+    "Từ lớp 1 đến lớp 5; nội dung giáo dục toàn diện và tích hợp"
+   ],
+   "dung": 2,
+   "giaiThich": "Cấp tiểu học và THCS ở giai đoạn giáo dục cơ bản (lớp 1 đến lớp 9) thực hiện nội dung giáo dục toàn diện và tích hợp; THPT ở giai đoạn giáo dục định hướng nghề nghiệp (lớp 10 đến lớp 12) thực hiện nội dung giáo dục phân hoá."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống: \"Giai đoạn giáo dục định hướng nghề nghiệp gồm (1)……; thực hiện (2)……\"",
+   "pa": [
+    "Từ lớp 10 đến lớp 12; nội dung giáo dục toàn diện và tích hợp",
+    "Từ lớp 10 đến lớp 12; nội dung giáo dục phân hoá",
+    "Từ lớp 6 đến lớp 12; nội dung giáo dục phân hoá",
+    "Từ lớp 9 đến lớp 12; nội dung giáo dục phân hoá"
+   ],
+   "dung": 1,
+   "giaiThich": "Giai đoạn giáo dục định hướng nghề nghiệp từ lớp 10 đến lớp 12 thực hiện nội dung giáo dục phân hoá, bảo đảm phát triển năng lực học sinh theo sở trường, nguyện vọng."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nội dung giáo dục ở giai đoạn giáo dục cơ bản còn nhằm đáp ứng yêu cầu nào sau THCS?",
+   "pa": [
+    "Tuyển sinh vào trung học phổ thông",
+    "Hướng nghiệp trong trung học cơ sở",
+    "Phân luồng sau trung học cơ sở",
+    "Chuẩn bị học lên đại học"
+   ],
+   "dung": 2,
+   "giaiThich": "Nội dung giáo dục ở giai đoạn giáo dục cơ bản đáp ứng yêu cầu phân luồng sau trung học cơ sở."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Chương trình cấp tiểu học 2018 có bao nhiêu môn học và hoạt động giáo dục bắt buộc?",
+   "pa": [
+    "10 môn học và 01 hoạt động giáo dục",
+    "11 môn học và 01 hoạt động giáo dục",
+    "09 môn học và 02 hoạt động giáo dục",
+    "10 môn học và 02 hoạt động giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Chương trình cấp tiểu học 2018 gồm 10 môn học và 01 hoạt động giáo dục (Hoạt động trải nghiệm, tích hợp nội dung giáo dục của địa phương)."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Chương trình GDPT 2018 (Thông tư 32/2018/TT-BGDĐT), ở cấp tiểu học, Ngoại ngữ 1 là môn bắt buộc từ lớp nào?",
+   "pa": [
+    "Lớp 1",
+    "Lớp 2",
+    "Lớp 4",
+    "Lớp 3"
+   ],
+   "dung": 3,
+   "giaiThich": "Ngoại ngữ 1 là môn bắt buộc ở lớp 3, 4, 5; ở lớp 1, 2 là môn học tự chọn. Lưu ý điểm mới: Thông tư 101/2026/TT-BGDĐT (hiệu lực 15/01/2027) sửa CT GDPT 2018: lớp chọn tiếng Anh làm Ngoại ngữ 1 thì học bắt buộc từ lớp 1; lớp chọn ngoại ngữ khác vẫn bắt buộc từ lớp 3, tự chọn ở lớp 1, 2."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Môn Tự nhiên và xã hội được dạy ở những lớp nào của cấp tiểu học?",
+   "pa": [
+    "Lớp 1, 2",
+    "Lớp 1, 2, 3",
+    "Lớp 3, 4, 5",
+    "Lớp 4, 5"
+   ],
+   "dung": 1,
+   "giaiThich": "Tự nhiên và xã hội dạy ở lớp 1, 2, 3; còn Lịch sử và Địa lí, Khoa học dạy ở lớp 4, 5."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Môn Lịch sử và Địa lí và môn Khoa học ở cấp tiểu học được dạy ở những lớp nào?",
+   "pa": [
+    "Lớp 3, 4, 5",
+    "Lớp 1, 2, 3",
+    "Lớp 2, 3",
+    "Lớp 4, 5"
+   ],
+   "dung": 3,
+   "giaiThich": "Lịch sử và Địa lí (lớp 4, 5) và Khoa học (lớp 4, 5)."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Môn Tin học và Công nghệ ở cấp tiểu học được dạy ở những lớp nào?",
+   "pa": [
+    "Lớp 4, 5",
+    "Lớp 1, 2, 3",
+    "Lớp 3, 4, 5",
+    "Lớp 2, 3, 4"
+   ],
+   "dung": 2,
+   "giaiThich": "Tin học và Công nghệ dạy ở lớp 3, 4, 5."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Môn học nào KHÔNG thuộc các môn học và hoạt động giáo dục bắt buộc của cấp tiểu học 2018?",
+   "pa": [
+    "Tin học và Công nghệ",
+    "Khoa học tự nhiên",
+    "Giáo dục thể chất",
+    "Đạo đức"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoa học tự nhiên thuộc chương trình THCS; tiểu học có môn Khoa học (lớp 4, 5). Tin học và Công nghệ, Giáo dục thể chất, Đạo đức đều là môn bắt buộc ở tiểu học."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Chương trình GDPT 2018 (Thông tư 32/2018/TT-BGDĐT), các môn học tự chọn của cấp tiểu học là gì?",
+   "pa": [
+    "Tiếng dân tộc thiểu số (lớp 1 đến lớp 5) và Ngoại ngữ 1 (lớp 1, 2)",
+    "Tiếng dân tộc thiểu số (lớp 1 đến lớp 5) và Ngoại ngữ 2 (lớp 1, 2)",
+    "Tiếng dân tộc thiểu số (lớp 3 đến lớp 5) và Ngoại ngữ 1 (lớp 1, 2)",
+    "Ngoại ngữ 1 (lớp 3, 4, 5) và Tin học (lớp 1, 2)"
+   ],
+   "dung": 0,
+   "giaiThich": "Tự chọn ở tiểu học (nơi đủ điều kiện và phụ huynh có nguyện vọng): Tiếng dân tộc thiểu số (lớp 1–5) và Ngoại ngữ 1 (lớp 1, 2). Lưu ý điểm mới: Thông tư 101/2026/TT-BGDĐT (hiệu lực 15/01/2027) sửa CT GDPT 2018: lớp chọn tiếng Anh làm Ngoại ngữ 1 thì học bắt buộc từ lớp 1; lớp chọn ngoại ngữ khác vẫn bắt buộc từ lớp 3, tự chọn ở lớp 1, 2."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Các môn học tự chọn của cấp THCS 2018 là gì?",
+   "pa": [
+    "Tiếng dân tộc thiểu số, Ngoại ngữ 2",
+    "Tiếng dân tộc thiểu số, Ngoại ngữ 1",
+    "Ngoại ngữ 2, Tin học",
+    "Tiếng dân tộc thiểu số, Công nghệ"
+   ],
+   "dung": 0,
+   "giaiThich": "Cấp THCS 2018: môn học tự chọn gồm Tiếng dân tộc thiểu số, Ngoại ngữ 2; Ngoại ngữ 1 là môn bắt buộc."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Môn nào KHÔNG thuộc các môn học và hoạt động giáo dục bắt buộc của cấp THCS 2018?",
+   "pa": [
+    "Khoa học tự nhiên",
+    "Giáo dục công dân",
+    "Hoạt động trải nghiệm, hướng nghiệp",
+    "Giáo dục quốc phòng và an ninh"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo dục quốc phòng và an ninh là môn bắt buộc ở cấp THPT. THCS bắt buộc gồm Ngữ văn, Toán, Ngoại ngữ 1, Giáo dục công dân, Lịch sử và Địa lí, Khoa học tự nhiên, Công nghệ, Tin học, Giáo dục thể chất, Nghệ thuật, Hoạt động trải nghiệm, hướng nghiệp, Nội dung giáo dục của địa phương."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Các môn học và hoạt động giáo dục bắt buộc của cấp THPT 2018 gồm những gì?",
+   "pa": [
+    "Ngữ văn; Toán; Ngoại ngữ 1; Lịch sử; Giáo dục thể chất; Giáo dục công dân; Hoạt động trải nghiệm, hướng nghiệp",
+    "Ngữ văn; Toán; Ngoại ngữ 1; Lịch sử; Địa lí; Giáo dục thể chất; Giáo dục quốc phòng và an ninh",
+    "Ngữ văn; Toán; Ngoại ngữ 1; Lịch sử; Giáo dục thể chất; Giáo dục quốc phòng và an ninh; Hoạt động trải nghiệm, hướng nghiệp; Nội dung giáo dục của địa phương",
+    "Ngữ văn; Toán; Ngoại ngữ 1; Tin học; Giáo dục thể chất; Giáo dục quốc phòng và an ninh; Nội dung giáo dục của địa phương"
+   ],
+   "dung": 2,
+   "giaiThich": "THPT bắt buộc: Ngữ văn, Toán, Ngoại ngữ 1, Lịch sử, Giáo dục thể chất, Giáo dục quốc phòng và an ninh, Hoạt động trải nghiệm, hướng nghiệp, Nội dung giáo dục của địa phương. Địa lí, Tin học thuộc nhóm môn học lựa chọn."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Học sinh THPT chọn bao nhiêu môn học từ các môn học lựa chọn?",
+   "pa": [
+    "3 môn học",
+    "4 môn học",
+    "5 môn học",
+    "2 môn học"
+   ],
+   "dung": 1,
+   "giaiThich": "Học sinh chọn 4 môn học từ các môn học lựa chọn (Địa lí; Giáo dục kinh tế và pháp luật; Vật lí, Hoá học, Sinh học, Công nghệ, Tin học; Âm nhạc, Mĩ thuật). Số 3 là số cụm chuyên đề học tập."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Ở mỗi lớp 10, 11, 12, học sinh chọn bao nhiêu cụm chuyên đề học tập?",
+   "pa": [
+    "4 cụm chuyên đề học tập của 4 môn học",
+    "3 cụm chuyên đề học tập của 2 môn học",
+    "2 cụm chuyên đề học tập của 2 môn học",
+    "3 cụm chuyên đề học tập của 3 môn học"
+   ],
+   "dung": 3,
+   "giaiThich": "Ở mỗi lớp 10, 11, 12, học sinh chọn 3 cụm chuyên đề học tập của 3 môn học phù hợp với nguyện vọng và khả năng tổ chức của nhà trường."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Thời lượng dành cho mỗi chuyên đề học tập và tổng thời lượng cụm chuyên đề của một môn học là bao nhiêu?",
+   "pa": [
+    "Mỗi chuyên đề 10 tiết hoặc 15 tiết; cụm chuyên đề của một môn là 45 tiết/năm học",
+    "Mỗi chuyên đề 15 tiết hoặc 20 tiết; cụm chuyên đề của một môn là 35 tiết/năm học",
+    "Mỗi chuyên đề 10 tiết hoặc 15 tiết; cụm chuyên đề của một môn là 35 tiết/năm học",
+    "Mỗi chuyên đề 10 tiết hoặc 15 tiết; cụm chuyên đề của một môn là 70 tiết/năm học"
+   ],
+   "dung": 2,
+   "giaiThich": "Thời lượng mỗi chuyên đề học tập là 10 tiết hoặc 15 tiết; tổng thời lượng cụm chuyên đề học tập của một môn học là 35 tiết/năm học."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Các chuyên đề học tập của mỗi môn học nhằm thực hiện yêu cầu gì?",
+   "pa": [
+    "Phân hoá sâu, tăng cường kiến thức, kĩ năng thực hành, giải quyết vấn đề thực tiễn, định hướng nghề nghiệp",
+    "Tích hợp kiến thức liên môn, tăng cường kiến thức nền tảng, giải quyết vấn đề thực tiễn, hướng nghiệp",
+    "Phân hoá sâu, tăng cường kiến thức lí thuyết, chuẩn bị thi tốt nghiệp, định hướng nghề nghiệp",
+    "Phân hoá sâu, tăng cường kiến thức và kĩ năng thực hành, bổ sung nội dung địa phương"
+   ],
+   "dung": 0,
+   "giaiThich": "Cụm chuyên đề học tập nhằm thực hiện yêu cầu phân hoá sâu, giúp học sinh tăng cường kiến thức và kĩ năng thực hành, vận dụng kiến thức, kĩ năng đã học giải quyết những vấn đề của thực tiễn, đáp ứng yêu cầu định hướng nghề nghiệp."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trên cơ sở nội dung chương trình, nhà trường, tổ chuyên môn và giáo viên chủ động làm gì?",
+   "pa": [
+    "Điều chỉnh mục tiêu, nội dung chương trình môn học, sử dụng sách giáo khoa thống nhất của cả nước",
+    "Phát triển mạch nội dung, bài học, chủ đề giáo dục, sử dụng sách giáo khoa, học liệu phù hợp đối tượng học sinh, đặc điểm nhà trường, địa phương",
+    "Phát triển mạch nội dung, bài học, chủ đề giáo dục, sử dụng sách giáo khoa quy định cho từng cấp học",
+    "Xây dựng chương trình riêng, lựa chọn sách giáo khoa, học liệu phù hợp với đặc điểm địa phương"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhà trường, tổ chuyên môn và giáo viên chủ động phát triển mạch nội dung, bài học, chủ đề giáo dục, sử dụng sách giáo khoa, học liệu phù hợp với đối tượng học sinh, đặc điểm nhà trường, địa phương."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động trải nghiệm, hướng nghiệp được tổ chức bao nhiêu tiết trong một năm học?",
+   "pa": [
+    "35 tiết",
+    "140 tiết",
+    "105 tiết",
+    "70 tiết"
+   ],
+   "dung": 2,
+   "giaiThich": "Đề 3, câu 44. Tài liệu: hoạt động trải nghiệm (tiểu học) và hoạt động trải nghiệm, hướng nghiệp (THCS, THPT) là 105 tiết, tức 3 tiết/tuần trong 35 tuần thực học. 35 tiết là nội dung giáo dục địa phương."
+  }
+ ]
+}
